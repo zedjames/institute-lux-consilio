@@ -3,7 +3,7 @@ const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelect
 const palette=['#77d9c8','#eac284','#7eb8ea','#dca6ce'],paper='#ecf5f4',muted='#9bb5c2',line='#314e60',bg='#0a2335';
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const clamp=(x,a,b)=>Math.max(a,Math.min(b,x)),fmt=(x,n=3)=>Number(x).toFixed(n);
-function canvas(c,h=280){const w=Math.max(240,c.clientWidth||400),d=Math.min(2,devicePixelRatio||1);if(c.width!==Math.round(w*d)||c.height!==Math.round(h*d)){c.width=Math.round(w*d);c.height=Math.round(h*d)}const g=c.getContext('2d');g.setTransform(d,0,0,d,0,0);g.clearRect(0,0,w,h);g.fillStyle=bg;g.fillRect(0,0,w,h);return {g,w,h}}
+function canvas(c,h=280){const w=Math.max(160,c.clientWidth||400),d=Math.min(2,devicePixelRatio||1);if(c.width!==Math.round(w*d)||c.height!==Math.round(h*d)){c.width=Math.round(w*d);c.height=Math.round(h*d)}const g=c.getContext('2d');g.setTransform(d,0,0,d,0,0);g.clearRect(0,0,w,h);g.fillStyle=bg;g.fillRect(0,0,w,h);return {g,w,h}}
 function label(g,s,x,y,color=muted,size=11,align='left'){g.fillStyle=color;g.font=size+'px system-ui,sans-serif';g.textAlign=align;g.fillText(s,x,y);g.textAlign='left'}
 function seg(g,x,y,u,v,color=line,width=1){g.beginPath();g.moveTo(x,y);g.lineTo(u,v);g.strokeStyle=color;g.lineWidth=width;g.stroke()}
 function dot(g,x,y,r,color){g.fillStyle=color;g.beginPath();g.arc(x,y,r,0,TAU);g.fill()}
@@ -17,7 +17,7 @@ function register(id,tick,draw,reset,opts={}){
  const setRun=v=>{running=v;btn.textContent=v?'Pause':'Play';btn.setAttribute('aria-pressed',String(v))};
  btn.addEventListener('click',()=>setRun(!running));rst?.addEventListener('click',()=>{reset();draw();setRun(false)});
  const instrument={root,draw,step(dt){if(visible&&running){try{if(tick(dt)===false)setRun(false);draw()}catch(e){setRun(false);const out=$('[data-status]',root);if(out)out.textContent='Run stopped: '+e.message;else console.error(e)}}},setRun};
- instruments.push(instrument);if('IntersectionObserver'in window)new IntersectionObserver(es=>{visible=es[0].isIntersecting;}, {threshold:.05}).observe(root);else visible=true;
+ instruments.push(instrument);if('IntersectionObserver'in window)new IntersectionObserver(es=>{visible=es[0].isIntersecting;}, {threshold:0}).observe(root);else visible=true;
  if(opts.auto&&!reduced)setRun(true);
  draw();return instrument;
 }
@@ -148,14 +148,14 @@ $('#pause-all').addEventListener('click',()=>instruments.forEach(i=>i.setRun(fal
 // VI — exact finite independent two-state birth/death paths. Explicitly a
 // teaching model; not the original native guarded Kinetic finite-population law.
 {
- const root=$('#scales'),c=$('canvas',root),N=$('[data-n]',root),speed=$('[data-speed]',root);let o,t=0,trace=[],acc=0,seed=4801;
- function reset(){o=N.value==='inf'?null:countProcess(+N.value,seed);t=0;acc=0;trace=[[0,o?o.n/o.N:.25]]}
+ const root=$('#scales'),c=$('canvas',root),N=$('[data-n]',root),speed=$('[data-speed]',root);let o,t=0,trace=[],acc=0,seed=4801,stationaryProbability=1;
+ function reset(){o=N.value==='inf'?null:countProcess(+N.value,seed);stationaryProbability=o?bandProbability(o.N):1;t=0;acc=0;trace=[[0,o?o.n/o.N:.25]]}
  function draw(){const {g,w,h}=canvas(c,280),x=42,y=22,pw=w-60,ph=210,T=Math.max(12,t),start=Math.max(0,t-12),end=start+12;
   const yy=v=>y+ph*(1-v),xx=s=>x+pw*(s-start)/(end-start);g.fillStyle='#77d9c81d';g.fillRect(x,yy(.4),pw,yy(.1)-yy(.4));axes(g,x,y,pw,ph,'Occupied fraction',0,1,12,'rolling time window',2);seg(g,x,yy(.25),x+pw,yy(.25),palette[0]);label(g,'collective value 0.25',x+pw-3,yy(.25)-6,paper,10,'right');
   const p=trace.filter(a=>a[0]>=start);let step=[];for(let i=0;i<p.length;i++){if(i)step.push([xx(p[i][0]),yy(p[i-1][1])]);step.push([xx(p[i][0]),yy(p[i][1])])}plot(g,step,palette[1],2);if(p.length)dot(g,xx(p.at(-1)[0]),yy(p.at(-1)[1]),3,palette[1]);
   $('[data-time]',root).textContent=fmt(t,2);$('[data-value]',root).textContent=fmt(trace.at(-1)[1],3);
   $('[data-exit]',root).textContent=o?.exit!=null?'First exit at '+fmt(o.exit,3):o?'No exit observed yet':'Collective constant';
-  $('[data-prob]',root).textContent=o?fmt(100*bandProbability(o.N),3)+'%':'100%';
+  $('[data-prob]',root).textContent=o?fmt(100*stationaryProbability,3)+'%':'100%';
  }
  reset();const ctrl=register('scales',dt=>{acc+=dt*+speed.value;let n=Math.min(40,Math.floor(acc/.025));acc-=n*.025;while(n--){t+=.025;const v=o?advanceCount(o,t):.25;trace.push([t,v]);if(trace.length>650)trace.shift()}return true},draw,reset);
  N.addEventListener('change',()=>{ctrl.setRun(false);reset();draw()});$('[data-new]',root).addEventListener('click',()=>{seed++;ctrl.setRun(false);reset();draw()});
