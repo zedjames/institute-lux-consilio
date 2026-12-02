@@ -406,19 +406,20 @@ assertVersionedPublication(kineticIV,{concept:"10.5281/zenodo.23604747",minRecor
 assert.ok(kineticIV.summary.includes("compact attracting set")&&kineticIV.summary.includes("does not establish global point selection"),"Kinetic IV must retain local vs global stability boundary");
 assert.ok(kineticIV.summary.includes("limits do not commute"),"Kinetic IV finite/collective survival boundary missing");
 assert.ok(data.programDetails.kinetic.narrative.some(x=>x.startsWith("Paper IV examines")),"Kinetic IV trajectory absent");
-assert.ok(data.programDetails.kinetic.frontier.includes("Paper V proves A = {X*}")&&data.programDetails.kinetic.frontier.includes("Further work may investigate regenerative response"),"Kinetic V published frontier missing");
+assert.ok(data.programDetails.kinetic.frontier.includes("certificate is withdrawn")&&data.programDetails.kinetic.frontier.includes("conditional on the stated numerical premises"),"Kinetic V published frontier missing");
 assert.ok(data.programDetails.kinetic.artifacts.some(x=>x.href==="publication-kobf4.html"),"Kinetic IV artifact link absent");
 const kineticV=data.publications.find(x=>x.id==="kobf5");
 assert.ok(kineticV&&kineticV.order===5&&kineticV.program==="kinetic","Kinetic V publication not registered");
 assert.equal(kineticV.title,"Global Selection of Collective Kinetic Organization");
 assertVersionedPublication(kineticV,{concept:"10.5281/zenodo.23676335",minRecord:23676336,minDate:"2026-10-26",minVersion:"1.0"});
-assert.ok(kineticV.summary.includes("singleton {X*}")&&kineticV.summary.includes("uninterrupted charge-band survival"),"Global singleton and finite population/path limits missing");
+assert.ok(kineticV.summary.includes("singleton {X*}")&&kineticV.summary.includes("uninterrupted charge-band survival")&&kineticV.summary.includes("withdrawn")&&kineticV.summary.includes("remain conditional"),"Global singleton and finite population/path limits missing");
 assert.ok(kineticV.summary.includes("no universal numerical convergence rate")||kineticV.summary.includes("a universal convergence rate"),"Paper V qualitative convergence limitation missing");
-assert.ok(data.programDetails.kinetic.narrative.some(x=>x.startsWith("Paper V completes")),"Paper V trajectory missing");
-assert.ok(data.programDetails.kinetic.frontier.includes("A = {X*}")&&data.programDetails.kinetic.frontier.includes("do not provide a universal numerical convergence rate"),"Paper V mathematical scope missing from frontier");
+assert.ok(data.programDetails.kinetic.narrative.some(x=>x.startsWith("Paper V investigates")&&x.includes("invalidated")&&x.includes("conditional")),"Paper V trajectory missing");
+assert.ok(data.programDetails.kinetic.frontier.includes("A = {X*}")&&data.programDetails.kinetic.frontier.includes("does not provide a universal numerical convergence rate"),"Paper V mathematical scope missing from frontier");
 assert.ok(data.programDetails.kinetic.artifacts.some(x=>x.href==="publication-kobf5.html"),"Paper V scientific artifact link missing");
-assert.equal(kineticSeries?.status,"Papers I–V published; global-selection arc complete");
+assert.equal(kineticSeries?.status,"Papers I–V published; Paper V correction and revision in progress");
 const kineticVHtml=fs.readFileSync("publication-kobf5.html","utf8");
+assert.ok(kineticVHtml.includes('id="revision-notice"')&&kineticVHtml.includes("from-physical-response-to-global-selection.html"),"Paper V dated correction notice and briefing missing");
 assert.ok(kineticVHtml.includes('name="citation_doi" content="'+kineticV.doi+'"')&&kineticVHtml.includes(kineticV.pdf),"Kinetic V current scholarly metadata or PDF link missing");
 assert.ok(fs.readFileSync("publication-kobf4.html","utf8").includes('href="publication-kobf5.html"'),"Paper IV must link to Paper V");
 assert.ok(fs.readFileSync("publications.html","utf8").includes('href="publication-kobf5.html"'),"Homepage missing Kinetic Paper V");
@@ -475,9 +476,9 @@ assert.ok(fs.readFileSync("sitemap.xml","utf8").includes('<loc>https://institute
 const researchPage=fs.readFileSync("research.html","utf8");
 assert.ok(researchPage.includes("<!-- ILC_QUESTION_INDEX_START -->\n"+questionCards(data)+"\n<!-- ILC_QUESTION_INDEX_END -->"),"Research questions must be present in static HTML");
 const directions=loadDirections(process.cwd(),data);
-assert.equal(directions.length,5,"RDA-01 pilot register must include all five proposed public summaries");
-assert.deepStrictEqual(directions.map(d=>d.id),["QG-D01","QG-D02","KIN-D01","EPC-D01","CH-D01"],
- "Stable identity and editorial priority of the five pilot directions changed");
+assert.equal(directions.length,6,"RDA-01 register must include the five original public summaries and CPC");
+assert.deepStrictEqual(directions.map(d=>d.id),["QG-D01","QG-D02","KIN-D01","EPC-D01","CH-D01","CPC-D01"],
+ "Stable identity and editorial priority of registered directions changed");
 assert.ok(researchPage.includes(renderDirectionsSection(directions,data)),
  "Research Atlas section must be identical to generated canonical direction records");
 assert.ok(researchPage.includes('id="question-grid" data-static="1"')&&researchPage.includes('id="direction-grid" class="atlas-directions" data-static="1"'),
@@ -489,7 +490,7 @@ for(const d of directions){
  assert.ok(d.history[0].event==="registered"&&d.history.length>0,
   "Direction has lost its original scientific record");
 }
-for(const id of ["qg","kinetic","celestial"]){
+for(const id of ["qg","kinetic","celestial","formal"]){
  const program=data.programs.find(p=>p.id===id);
  const html=fs.readFileSync(program.href,"utf8");
  assert.ok(html.includes(renderProgramDirections(directions,data,id)),"Program direction section out of sync: "+id);
@@ -554,7 +555,7 @@ assert.ok(!directions.some(d=>d.publication_status==="published"),
  "Pilot research directions are not additional published papers");
 for(const file of ["research.html","research-relational-quantum-gravity.html",
  "research-kinetic-organization-biological-function.html","research-gaussian-celestial.html",
- "research-health-formally-defined.html","research-essence-physical-constitution.html"]){
+ "research-health-formally-defined.html","research-essence-physical-constitution.html","research-formal-infrastructure.html"]){
  assert.ok(fs.readFileSync(file,"utf8").includes('href="assets/css/research-atlas.css?v=3"'),
   "Missing Atlas design stylesheet: "+file);
 }

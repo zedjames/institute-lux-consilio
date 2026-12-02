@@ -9,7 +9,7 @@ const raw=fs.readFileSync("assets/data/research.js","utf8").trim();
 const catalog=JSON.parse(raw.replace(/^window\.ILC_DATA=/,"").replace(/;\s*$/,""));
 const directions=loadDirections(process.cwd(),catalog);
 const links=enumerateResearchConnections(directions);
-assert.equal(directions.length,5);
+assert.equal(directions.length,6);
 assert.equal(links.length,4);
 assert.deepStrictEqual(links.map(x=>x.edge.id).sort(),
  ["CH-D01-R0001","EPC-D01-R0001","QG-D01-R0001","QG-D02-R0001"]);
@@ -22,7 +22,7 @@ for(const x of links){
 }
 const html=renderRelationshipAtlas(directions,catalog);
 assert.equal((html.match(/class="atlas-rel-card"/g)||[]).length,4);
-assert.equal((html.match(/class="atlas-rel-group"/g)||[]).length,5);
+assert.equal((html.match(/class="atlas-rel-group"/g)||[]).length,directions.length);
 assert.ok(html.includes("No public cross-direction relationship has been registered"),
  "Directions without declared connections need a truthful representation");
 assert.ok(html.includes("No private Concordia source is exposed through this page"));
@@ -62,7 +62,7 @@ try{
  const extra=clone();
  extra.relationships.push({...extra.relationships[0],id:"QG-D01-R0002",target:"EPC-D01",scope:"A proposed additional research question has no verified cross-program bridge."});
  fs.writeFileSync(file,JSON.stringify(extra,null,2)+"\n");
- assert.equal(loadDirections(temp,catalog).length,5);
+ assert.equal(loadDirections(temp,catalog).length,directions.length);
  const edited=clone();edited.relationships.push(extra.relationships[1]);
  assert.throws(()=>checkDirectionRevision(current,edited),/scientific changes without an appended event/);
 }finally{fs.rmSync(temp,{recursive:true,force:true});}

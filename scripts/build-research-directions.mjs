@@ -242,7 +242,7 @@ export function renderProgramDirections(directions,catalog,programId){
 ${d.id==="CH-D01"?`  <p class="atlas-program-reference"><a href="what-must-a-celestial-dictionary-preserve.html">Research perspective: What Must a Celestial Dictionary Preserve? →</a></p>
 `:""}${["QG-D02","EPC-D01"].includes(d.id)?`  <p class="atlas-program-reference"><a href="physical-significance-of-a-boundary.html">Research perspective: The Physical Significance of a Boundary →</a></p>
 `:""}${d.id==="KIN-D01"?`  <p class="atlas-program-reference"><a href="persistent-functional-organization.html">Research perspective: Toward a Mathematical Theory of Persistent Functional Organization →</a></p>
-`:""}  ${renderDirectionEvidence(d,catalog)}
+`:""}${d.id==="CPC-D01"?`  <p class="atlas-program-reference"><a href="mathematical-economy-of-proof.html">Developing research: The Mathematical Economy of Proof →</a></p>\n  <p class="atlas-program-reference"><a href="from-physical-response-to-global-selection.html">Paper V scientific briefing →</a></p>\n`:""}  ${renderDirectionEvidence(d,catalog)}
 ${d.inquiries?.length?`  <p class="atlas-program-relations"><strong>Curated investigation:</strong> ${d.inquiries.map(i=>`<a href="research/quantum-gravity-formal-lineage/?path=${encodeURIComponent(i.path)}&amp;depth=idea#inquiry">${textSafe(i.label)}</a>`).join(" · ")} <span>(authored, source-scoped)</span></p>\n`:""}  ${links?`<p class="atlas-program-relations"><strong>Related inquiry:</strong> ${links} · <a href="research/atlas/#connections">Explore the relationship →</a></p>`:""}
   </article>`;
  }).join("\n");
