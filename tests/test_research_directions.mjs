@@ -7,7 +7,7 @@ import {loadDirections,renderDirectionsOverview,renderProgramDirections} from ".
 const raw=fs.readFileSync("assets/data/research.js","utf8").trim();
 const catalog=JSON.parse(raw.replace(/^window\.ILC_DATA=/,"").replace(/;\s*$/,""));
 const originals=loadDirections(process.cwd(),catalog);
-assert.equal(originals.length,5,"Expected five pilot directions");
+assert.ok(originals.length>=6&&originals.some(d=>d.id==="CPC-D01"),"Computational proof direction missing");
 
 const temp=fs.mkdtempSync(path.join(os.tmpdir(),"ilc-rda-01-"));
 const dir=path.join(temp,"research","directions");
@@ -28,7 +28,7 @@ try{
  delete sixth.inquiries; // A hypothetical sixth direction must not claim the already-authored QG paths.
  sixth.history=sixth.history.map(h=>({...h,id:h.id.replace("QG-D02","QG-D03")}));
  sixth.title="Hypothetical Sixth Research Direction";
- sixth.display.order=6;
+ sixth.display.order=Math.max(...originals.map(d=>d.display.order))+1;
  sixth.claims=sixth.claims.map(c=>({...c,id:c.id.replace("QG-D02","QG-D03")}));
  sixth.obligations=sixth.obligations.map(o=>({...o,id:o.id.replace("QG-D02","QG-D03")}));
  sixth.obstructions=sixth.obstructions.map(o=>({...o,id:o.id.replace("QG-D02","QG-D03")}));
@@ -36,7 +36,7 @@ try{
  put(sixth);
  updateManifest(m=>m.registered.push("QG-D03"));
  const expanded=loadDirections(temp,catalog);
- assert.equal(expanded.length,6,"Sixth record must be accepted from data only");
+ assert.equal(expanded.length,originals.length+1,"Sixth record must be accepted from data only");
  assert.ok(renderDirectionsOverview(expanded,catalog).includes('data-direction-id="QG-D03"'),
   "New direction must appear without manually editing the Research HTML");
  assert.ok(renderProgramDirections(expanded,catalog,"qg").includes('data-direction-id="QG-D03"'),
@@ -51,7 +51,7 @@ try{
  // Unapproved public records are not rendered, even though they remain registered.
  sixth.disclosure="withheld";put(sixth);
  const visible=loadDirections(temp,catalog);
- assert.equal(visible.length,5);
+ assert.equal(visible.length,originals.length);
  assert.ok(!renderDirectionsOverview(visible,catalog).includes("QG-D03"));
  sixth.disclosure="public_summary";put(sixth);
 

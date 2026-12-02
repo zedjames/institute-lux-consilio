@@ -75,8 +75,8 @@ window.ILC_DATA={
       "id": "kinetic-organization-biological-function",
       "label": "Kinetic Organization and Biological Function",
       "domain": "Biophysics and mathematical biology",
-      "description": "Five published papers trace the relationship between organized mechanochemical movement and accomplished transformation, from individual transport and shared-resource feedback to interacting stochastic populations, persistent stationary circulation and the globally selected collective kinetic organization. For the declared synthetic four-phase system, the final paper establishes a singleton global attractor and stationary population limits while preserving the distinction between maintained collective organization and eventual finite-population path exits.",
-      "status": "Papers I–V published; global-selection arc complete",
+      "description": "Five published papers trace organized mechanochemical movement from individual transport and shared-resource feedback to interacting stochastic populations and maintained stationary circulation. The fifth paper investigates global selection of the same collective kinetic organization; its original response certificate has been withdrawn and a replacement complete-history proof is under source certification. The research distinguishes maintained collective organization from eventual finite-population path exits.",
+      "status": "Papers I–V published; Paper V correction and revision in progress",
       "publishedCount": 5
     },
     {
@@ -1232,7 +1232,7 @@ window.ILC_DATA={
       "subtitle": "Nonautonomous kinetic response, attractor uniqueness, and stationary population limits",
       "doi": "10.5281/zenodo.23676336",
       "conceptDoi": "10.5281/zenodo.23676335",
-      "summary": "Paper V establishes global selection of the unique maintained stationary organization of the original nonlinear four-phase kinetic–chemical–electrical transporter system. The full position–momentum–phase law is coupled to finite shared inventories and a physical capacitor. An exact bulk–shape decomposition, uniform fifteen-pair bulk comparison, and nonautonomous twelve-input kinetic response give a strict rational four-current feedback bound below 17/20, excluding nonstationary bounded complete attractor trajectories. Consequently the compact global attractor is the singleton {X*}, attracting each bounded admissible positive finite-second-moment preparation class in the stated weighted density/resource topology. The selected state retains positive stationary material circulation, chemical regeneration and energetic turnover. In the stationary large-population limit, interacting empirical-state laws converge weakly to the point mass at X*, with convergence of selected charge, current and caloric observables. Iterated population/time limits commute for the stated bounded continuous state observables but remain noncommuting for uninterrupted charge-band survival. These results concern the specified synthetic physical source; they do not imply calibrated biological function, a universal convergence rate, or indefinite finite-population path survival.",
+      "summary": "Correction notice (December 2, 2026): the v1.0 numerical four-current physical-response enclosure and its 17/20 global-selection certificate are withdrawn as established results. The original four-phase physical source, exact bulk–shape identity and independent physical and population constructions retain their stated scopes. The replacement investigation uses three complete active-rate histories, signed causal response and full-state reconstruction. The singleton {X*} conclusion and dependent stationary-population selection and state-observable limits remain conditional on stationary source comparisons and twelve whole-age response inequalities. The uninterrupted charge-band survival distinction has its separate stationary-root hypotheses. The comparison margin is not a universal convergence rate. The original edition remains accessible; a corrected working revision and source-certification program are in development.",
       "program": "kinetic",
       "domains": [
         "Mathematical biophysics",
@@ -1785,21 +1785,24 @@ window.ILC_DATA={
         "ILC's formal scientific infrastructure supports multiple research programs with a large Lean 4 corpus, machine-checkable definitions and proofs, targeted verification surfaces, computational research, and explicit provenance records.",
         "Concordia's Formal World is deliberately more than a catalog of machine-checked results. It is designed as a living, versioned mathematical environment in which typed inheritance, explicit adapters and bridges, recorded obstructions, and research-history standing make mathematical constructions available for further inquiry. Links between distinct physical domains require established compatibility and separate physical justification.",
         "The November 28, 2026 recursive source inventory records 77,411 committed Lean files, 22,430,871 physical source lines, 976,144 lexical theorem declarations and 4,816 lexical lemma declarations (980,960 combined). ILC reports a successful full-repository Lean build for this snapshot. Lexical counts, build status, Runtime Formal World admission and scientific interpretation describe distinct aspects of the research corpus.",
-        "The verification framework tracks source presence, import reachability, canonical theorem-surface membership, successful compilation of specified targets, mathematical establishment under stated hypotheses and axioms, scientific interpretation, and empirical realization as distinct layers of the scientific record."
+        "The verification framework tracks source presence, import reachability, canonical theorem-surface membership, successful compilation of specified targets, mathematical establishment under stated hypotheses and axioms, scientific interpretation, and empirical realization as distinct layers of the scientific record.",
+        "Computational proof research arising from the Paper V revision examines how collective analytical bounds, signed spectral residuals and shared source certificates can reduce the verification workload while establishing the same original proposition. Local matched benchmarks and unsuccessful alternatives guide this continuing investigation; full-bank throughput and the final global-selection capstone remain open."
       ],
-      "frontier": "The formal-methods frontier is both compositional and evidentiary: determining when deliberately compatible mathematical structures can support new investigations, while tracing each resulting claim to exact definitions, theorem dependencies, build targets, axiom audits, frozen artifacts and cryptographic provenance. The presence of a relation or a successful compile does not establish a new physical realization.",
+      "frontier": "The formal-methods frontier is both compositional and evidentiary: determining when deliberately compatible mathematical structures can support new investigations, while tracing each resulting claim to exact definitions, theorem dependencies, build targets, axiom audits, frozen artifacts and cryptographic provenance. The presence of a relation or a successful compile does not establish a new physical realization. A developing research direction investigates the mathematical economy of proof through source-exact collective certification, measured complete-certificate costs and explicit error budgets.",
       "methods": [
         "Lean 4 formalization",
         "Targeted build and theorem checks",
         "Axiom and hypothesis auditing",
-        "Cryptographic provenance and frozen artifact records"
+        "Cryptographic provenance and frozen artifact records",
+        "Source-exact computational proof compression, shared analytical bounds and matched producer benchmarking"
       ],
       "openQuestions": [
         "How should theorem-level verification status be surfaced consistently across every publication?",
         "Which parts of the private formal corpus should receive frozen public verification artifacts?",
         "How can computational and empirical evidence be linked to formal claims while preserving the authority of each layer?",
         "What is the right long-term archival format for reproducible proof, code, data, and publication provenance?",
-        "Under what conditions do intentionally compatible formal constructions enable new scientific questions or results across research programs?"
+        "Under what conditions do intentionally compatible formal constructions enable new scientific questions or results across research programs?",
+        "How can many concrete numerical comparisons be established collectively without weakening their original physical meaning or formal trust standard?"
       ],
       "artifacts": [
         {
@@ -1821,6 +1824,11 @@ window.ILC_DATA={
           "label": "Relational Morphogenesis verification repository",
           "href": "https://github.com/zedjames/relational-morphogenesis",
           "kind": "Repository"
+        },
+        {
+          "label": "The Mathematical Economy of Proof",
+          "href": "mathematical-economy-of-proof.html",
+          "kind": "Developing research"
         }
       ],
       "metrics": [
@@ -1840,7 +1848,18 @@ window.ILC_DATA={
           "value": "2026-11-28",
           "label": "Recorded inventory snapshot"
         }
-      ]
+      ],
+      "exhibit": {
+        "eyebrow": "Developing computational research",
+        "heading": "The Mathematical Economy of Proof",
+        "description": "Explore the mathematical and computational principles through which families of original scientific proof obligations can be established collectively, including measured local benchmarks and remaining acceptance obligations.",
+        "href": "mathematical-economy-of-proof.html",
+        "label": "Explore the research direction →",
+        "inquiry": {
+          "href": "from-physical-response-to-global-selection.html",
+          "label": "Read the Paper V case study →"
+        }
+      }
     },
     "kinetic": {
       "question": "How does mechanochemical transport generate selected function through shared resources, and which kinetic information survives the passage from individual processes to collective dynamics?",
@@ -1850,9 +1869,9 @@ window.ILC_DATA={
         "Paper III moves to populations of momentum-bearing transporters interacting through common ionic and chemical resources and an inventory-derived capacitor. Finite-population generators converge on stated positive finite windows to a nonlinear measure-valued kinetic–chemical–electrical law, with conditional propagation of chaos and selected fluctuation laws preserving physical shared-event covariance.",
         "Collective prediction remains function-specific. Equal-energy population preparations with identical concentrations, phase fractions and voltage can produce different transport currents, and the actual loaded-rate generator has no invariant finite polynomial-momentum dictionary. A maintained Boltzmann-template projection retains an explicit discarded-kinetic residual, giving a reproducible strict finite-time charge-decrease certificate for a specified matched preparation. The series remains based on declared synthetic mechanisms; qìjī and qìhuà provide historical motivation without a claimed microscopic identification.",
         "Paper IV examines the long-time organization of the same full kinetic source. Exact stationary reduction and rigorous source-specific interval enclosures identify one maintained stationary law with sustained ionic/chemical circulation, nontrivial phase–mechanical correlations and an in-band capacitor charge. It distinguishes closed Gibbs equilibrium from maintained organization, proves full-kinetic local attraction, and establishes a compact long-time attracting set supporting positive invariant-mean currents and recurring charge-band occupation. The finite-population indefinite-survival probability vanishes for each fixed population while the stationary collective limit stays in-band over every fixed horizon. The research retains the interpretive distinction between 氣機 (qìjī, organized movement) and 氣化 (qìhuà, material transformation) without claiming a calibrated biological realization.",
-        "Paper V completes the global-selection analysis of this maintained kinetic source. The complete position–momentum–phase model is decomposed into shared-resource/bulk coordinates and kinetic shape; a fifteen-pair positive bulk comparison and uniform nonautonomous twelve-input kinetic response yield a strict four-current rational feedback certificate below 17/20. Every bounded complete attractor trajectory must therefore equal the previously certified maintained stationary state, giving the singleton global attractor A = {X*} and attraction of bounded admissible preparation classes. Stationary interacting-population empirical laws converge weakly to δX*, with selected charge, material-current, chemical-work and caloric observables. The population/time limits agree for the specified bounded continuous state observables, while uninterrupted finite-population charge-band survival retains different iterated limits. The selected state remains physically active, with positive circulation, regeneration and energetic turnover."
+        "Paper V investigates global selection of the maintained original four-phase source. A November 26–28 audit invalidated the physical enclosure underlying the v1.0 four-current gain below 17/20. The replacement working revision reconstructs the full physical state from three active rate histories, retains signed nonlinear causal response and exposes the reset-coordinate resource balances. Its strict complete-orbit comparison gives global selection conditional on an attained narrow stationary reference and twelve whole-age response inequalities. The historical edition remains accessible with a correction notice; the replacement is undergoing source certification and further review. Dependent population-selection conclusions retain this conditional standing."
       ],
-      "frontier": "The published five-paper investigation now gives a connected account of mechanochemical movement, reciprocal resource and electrical feedback, interacting-population kinetics, unique maintained stationary organization, and global selection for the specified synthetic four-phase system. Paper V proves A = {X*} and qualitative class-uniform attraction for covered bounded positive finite-second-moment preparations, together with stationary empirical-population selection and convergence of selected physical observables. The time/population limits commute for specified bounded continuous state observables, whereas uninterrupted charge-band survival remains pathwise noncommuting. These theorems do not provide a universal numerical convergence rate, assert survival forever for finite populations, or establish a calibrated biological realization. Further work may investigate regenerative response, disturbance recovery, and transfer to other kinetic or biological systems.",
+      "frontier": "The published five-paper investigation gives a connected account of mechanochemical movement, reciprocal resource and electrical feedback, interacting-population kinetics and maintained stationary organization. The v1.0 Paper V global-selection certificate is withdrawn. Its replacement targets A = {X*} on the unchanged nominal inventory leaf, with qualitative class-uniform attraction and dependent population limits conditional on the stated numerical premises. The separate uninterrupted path-survival distinction retains its own hypotheses. Further work investigates regenerative response, kinetic history, physical observability and source-exact computational certification; the narrow sufficient comparison does not provide a universal numerical convergence rate or a calibrated biological realization.",
       "methods": [
         "Momentum-bearing hybrid Langevin–jump transport with guarded shared inventories",
         "Eventwise conservation, electrical/capacitive work and pathwise energetic accounting",
@@ -1860,12 +1879,12 @@ window.ILC_DATA={
         "Nonlinear empirical-measure limits, kinetic martingales, conditional chaos and selected fluctuations",
         "Observation-fiber nonclosure and residual-controlled finite-time collective predictions",
         "Full kinetic stationary-response enclosures, semigroup stability, Hellinger dissipation, compact attractors and finite-population first-exit controls",
-        "Four-current global small-gain certificate from a fifteen-pair positive bulk comparison, source-specific nonautonomous kinetic hypocoercivity, and twelve-input finite-to-infinite response bounds",
-        "Singleton attractor reconstruction, invariant stationary interacting-population laws, and the differing limits for state versus uninterrupted path observables"
+        "Complete-history active-rate reconstruction, signed reciprocal kinetic response and reset-coordinate reservoir filters",
+        "Source-exact stationary and whole-age impulse certification, conditional weighted gain and population-limit analysis"
       ],
       "openQuestions": [
-        "Which components of the bulk–shape decomposition and strict four-current global-selection mechanism extend to other interacting kinetic systems with shared finite resources?",
-        "What quantitative disturbance recovery, regenerative capability and functional maintenance properties can be established around the selected organization X*?",
+        "How can the replacement source-exact complete-history comparison establish global selection of the original maintained organization, and which components transfer to related kinetic systems?",
+        "What quantitative disturbance recovery, regenerative capability and functional maintenance can be established around an attained maintained organization?",
         "Which physical observations can distinguish organized kinetic states and predict their responses when coarse phase, energy or concentration summaries lose kinetic information?",
         "What calibrated mechanisms, measurements and biological validation would be necessary to transfer this synthetic movement–transformation realization to physical living systems?"
       ],
@@ -1894,6 +1913,11 @@ window.ILC_DATA={
           "label": "Global Selection of Collective Kinetic Organization — Paper V",
           "href": "publication-kobf5.html",
           "kind": "Publication"
+        },
+        {
+          "label": "Paper V revision and scientific process briefing",
+          "href": "from-physical-response-to-global-selection.html",
+          "kind": "Research briefing"
         }
       ],
       "inquiry": {
@@ -1907,6 +1931,17 @@ window.ILC_DATA={
         ],
         "centralQuestion": "What makes a system's organization persist while matter and energy continue moving through it?",
         "closing": "The historical questions of qìjī (organized movement) and qìhuà (transformation through movement) motivate this inquiry. The mathematical conclusions are established for the declared physical model, with their assumptions and opportunities for further investigation preserved."
+      },
+      "exhibit": {
+        "eyebrow": "Scientific briefing · Paper V correction",
+        "heading": "From Physical Response to Global Selection",
+        "description": "Follow the physical-response correction, replacement complete-history argument, and outstanding source-certification requirements. The original edition and DOI remain available.",
+        "href": "from-physical-response-to-global-selection.html",
+        "label": "Read the dated research-process briefing →",
+        "inquiry": {
+          "href": "mathematical-economy-of-proof.html",
+          "label": "Explore computational proof research →"
+        }
       }
     }
   },
@@ -1972,7 +2007,7 @@ window.ILC_DATA={
       ]
     }
   ],
-  "updated": "2026-11-27",
+  "updated": "2026-12-02",
   "companionPublications": [
     {
       "id": "hfd-go",

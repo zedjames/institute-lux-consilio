@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "CPC-D01",
+  "title": "Source-Exact Computational Proof Compression",
+  "stream": "Formal Scientific Infrastructure · Kinetic research",
+  "program_ids": [
+    "formal",
+    "kinetic"
+  ],
+  "overview": "Investigate how the same original scientific propositions can be established with less independent computation through shared analytical and numerical certificates.",
+  "question": "Which collective mathematical relationships reduce the cost of source-exact certification while retaining its scope, error budgets and formal authority?",
+  "foundation": "The replacement Paper V complete-history argument supplies a demanding original-source certification setting. Local checked stationary and response certificates, exact transfer identities and matched producer benchmarks motivate reusable verification mathematics.",
+  "limits": "Local proof checks and measured component or cell benchmarks do not establish sustained whole-archive throughput or a premise-free global-selection theorem. Transfer to other physical programs requires its own source correspondence.",
+  "next": "Complete the stationary archive and twelve whole-age response bounds while comparing complete producer costs at a common reuse boundary.",
+  "claims": [
+    {
+      "id": "CPC-D01-C01",
+      "statement": "Source-exact collective verification methods have established selected original physical comparisons with reusable signed residual identities.",
+      "evidence": "formal_internal",
+      "scope": "Reported local Lean checks at their actual source propositions; full stationary and response assembly remains open."
+    },
+    {
+      "id": "CPC-D01-C02",
+      "statement": "A matched stationary-cell benchmark recorded 731.680 seconds for the baseline and 414.915 seconds for the registered shared-edge-band producer.",
+      "evidence": "research_in_progress",
+      "scope": "Single matched sample from pinned Fourier inputs; separate shared certificate preparation, no sustained production rate."
+    }
+  ],
+  "obligations": [
+    {
+      "id": "CPC-D01-O01",
+      "question": "Establish the complete narrow stationary archive and all twelve original-source whole-age impulse inequalities."
+    },
+    {
+      "id": "CPC-D01-O02",
+      "question": "Measure sustained complete-certificate throughput, including preparation, source binding, checking and assembly."
+    }
+  ],
+  "obstructions": [
+    {
+      "id": "CPC-D01-X01",
+      "summary": "Some coarse collective profiles and early low-degree or larger-time-block controls exceed the required residual and response budgets.",
+      "standing": "research_obligation"
+    }
+  ],
+  "relationships": [],
+  "history": [
+    {
+      "id": "CPC-D01-H0001",
+      "date": "2026-12-02",
+      "event": "registered",
+      "summary": "Registered the developing computational proof-compression inquiry arising from Paper V, with its local evidence and outstanding numerical obligations.",
+      "affects": []
+    }
+  ],
+  "publication_status": "unpublished_direction",
+  "source_access": "governed",
+  "disclosure": "public_summary",
+  "display": {
+    "featured": true,
+    "order": 6
+  }
+}

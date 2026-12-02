@@ -8,22 +8,28 @@
   ],
   "overview": "How can a functional process persist while the material structures supporting it undergo damage and renewal?",
   "question": "What dynamical constraints maintain organized transport, recovery and function through structural turnover?",
-  "foundation": "The published Kinetic Organization series develops coupled movement, resource constraints and globally selected collective organization. Further regenerative models examine structural turnover and quantitative persistent function.",
+  "foundation": "The published Kinetic Organization series develops coupled movement, resource constraints and maintained stationary organization. The Paper V global-selection certificate has been withdrawn; the replacement complete-history proof is under source certification. Further regenerative models examine structural turnover and quantitative persistent function.",
   "limits": "Developing regenerative bounds belong to specified synthetic physical sources and mathematical preparation classes; they do not establish general biological aging, clinical outcomes, or an experimentally calibrated mechanism.",
   "next": "Clarify attractor structure, causal kinetic lag, loss of regenerative capacity and the mathematical onset of non-maintainability.",
   "claims": [
     {
       "id": "KIN-D01-C01",
-      "statement": "The published Kinetic series establishes a foundation for coupled kinetic organization and global selection.",
+      "statement": "The published Kinetic series establishes a foundation for coupled kinetic organization and maintained stationary circulation.",
       "evidence": "published",
-      "publication_id": "kobf5",
-      "scope": "Source-specific four-phase collective construction."
+      "publication_id": "kobf4",
+      "scope": "Source-specific four-phase collective construction and compact attracting dynamics; global point selection is a separate inquiry."
     },
     {
       "id": "KIN-D01-C02",
       "statement": "Quantitative regenerative maintenance is a continuing internal manuscript and formalization direction.",
       "evidence": "research_in_progress",
       "scope": "Additional source-specific work; not represented here as a published or universally Lean-verified theorem."
+    },
+    {
+      "id": "KIN-D01-C03",
+      "statement": "The replacement Paper V investigation compares three complete active-rate histories and retains signed source response.",
+      "evidence": "research_in_progress",
+      "scope": "The nominal singleton conclusion remains conditional on the stationary archive and twelve whole-age impulse comparisons."
     }
   ],
   "obligations": [
@@ -36,7 +42,13 @@
       "question": "Formulate the onset of functional decline from explicitly evolving regenerative resources."
     }
   ],
-  "obstructions": [],
+  "obstructions": [
+    {
+      "id": "KIN-D01-X01",
+      "summary": "The historical four-current physical response enclosure is invalid for the intended physical port; its global-selection certificate is withdrawn.",
+      "standing": "formal_internal"
+    }
+  ],
   "relationships": [],
   "history": [
     {
@@ -45,6 +57,17 @@
       "event": "registered",
       "summary": "Published kinetic foundations and developing regenerative inquiry linked without premature publication claims.",
       "affects": []
+    },
+    {
+      "id": "KIN-D01-H0002",
+      "date": "2026-12-02",
+      "event": "correction",
+      "summary": "The published foundation is restricted to maintained stationary organization; the withdrawn Paper V selection certificate and replacement research scope are recorded.",
+      "affects": [
+        "foundation",
+        "claims",
+        "obstructions"
+      ]
     }
   ],
   "publication_status": "unpublished_direction",
