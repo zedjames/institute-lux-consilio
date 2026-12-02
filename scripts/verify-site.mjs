@@ -476,9 +476,9 @@ assert.ok(fs.readFileSync("sitemap.xml","utf8").includes('<loc>https://institute
 const researchPage=fs.readFileSync("research.html","utf8");
 assert.ok(researchPage.includes("<!-- ILC_QUESTION_INDEX_START -->\n"+questionCards(data)+"\n<!-- ILC_QUESTION_INDEX_END -->"),"Research questions must be present in static HTML");
 const directions=loadDirections(process.cwd(),data);
-assert.equal(directions.length,5,"RDA-01 pilot register must include all five proposed public summaries");
+assert.equal(directions.length,6,"RDA-01 register must include the five original public summaries and CPC");
 assert.deepStrictEqual(directions.map(d=>d.id),["QG-D01","QG-D02","KIN-D01","EPC-D01","CH-D01","CPC-D01"],
- "Stable identity and editorial priority of the five pilot directions changed");
+ "Stable identity and editorial priority of registered directions changed");
 assert.ok(researchPage.includes(renderDirectionsSection(directions,data)),
  "Research Atlas section must be identical to generated canonical direction records");
 assert.ok(researchPage.includes('id="question-grid" data-static="1"')&&researchPage.includes('id="direction-grid" class="atlas-directions" data-static="1"'),
@@ -490,7 +490,7 @@ for(const d of directions){
  assert.ok(d.history[0].event==="registered"&&d.history.length>0,
   "Direction has lost its original scientific record");
 }
-for(const id of ["qg","kinetic","celestial"]){
+for(const id of ["qg","kinetic","celestial","formal"]){
  const program=data.programs.find(p=>p.id===id);
  const html=fs.readFileSync(program.href,"utf8");
  assert.ok(html.includes(renderProgramDirections(directions,data,id)),"Program direction section out of sync: "+id);
@@ -555,7 +555,7 @@ assert.ok(!directions.some(d=>d.publication_status==="published"),
  "Pilot research directions are not additional published papers");
 for(const file of ["research.html","research-relational-quantum-gravity.html",
  "research-kinetic-organization-biological-function.html","research-gaussian-celestial.html",
- "research-health-formally-defined.html","research-essence-physical-constitution.html"]){
+ "research-health-formally-defined.html","research-essence-physical-constitution.html","research-formal-infrastructure.html"]){
  assert.ok(fs.readFileSync(file,"utf8").includes('href="assets/css/research-atlas.css?v=3"'),
   "Missing Atlas design stylesheet: "+file);
 }
