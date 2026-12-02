@@ -855,3 +855,9 @@ assert.ok(chBrief.includes("Original unit-coupling nonidentity")&&chBrief.includ
 assert.ok(siteSitemap.includes("when-gravitational-interaction-becomes-scattering.html"),"CH briefing missing sitemap");
 for(const page of ["research-gaussian-celestial.html","publication-gps9.html","research.html","what-must-a-celestial-dictionary-preserve.html","support/concordia/research/index.html","support/concordia/index.html"])assert.ok(fs.readFileSync(page,"utf8").includes("when-gravitational-interaction-becomes-scattering.html"),"CH briefing missing discovery link: "+page);
 assert.ok(chDirection.claims.find(c=>c.id==="CH-D01-C08").scope.includes("unitarity, nonidentity")&&chDirection.claims.find(c=>c.id==="CH-D01-C09").scope.includes("orthogonal complement"));
+
+const chObs=fs.readFileSync("research-ch-scattering-observatory.html","utf8");
+for(const id of ["spectral","operators","geometry","preparation","packet","carrier","source-record","model-definition"])assert.ok(chObs.includes('id="'+id+'"'),"Missing observatory panel "+id);
+assert.ok(chObs.includes("Independent continuum benchmark")&&chObs.includes("not a positive-energy gravitational Hamiltonian")&&chObs.includes("No private coefficient banks")&&chObs.includes("Original unit-coupling nonidentity remains open."));
+assert.ok(siteSitemap.includes("research-ch-scattering-observatory.html"),"CH observatory missing sitemap");
+for(const page of ["when-gravitational-interaction-becomes-scattering.html","research-gaussian-celestial.html","publication-gps9.html","research.html","support/concordia/research/index.html","support/index.html"])assert.ok(fs.readFileSync(page,"utf8").includes("research-ch-scattering-observatory.html"),"CH observatory missing discovery link: "+page);

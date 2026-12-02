@@ -13,6 +13,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - run: node --check assets/js/ch-observatory.mjs
+      - run: node tests/test_ch_observatory_models.mjs
       - run: node --check assets/js/ch-scattering.mjs
       - run: node tests/test_ch_scattering_models.mjs
       - run: node --check assets/js/kinetic-exhibit.mjs
@@ -50,6 +52,14 @@ jobs:
         run: |
           python3 -m pip install playwright
           python3 -m playwright install --with-deps chromium
+      - name: Exercise the integrated CH scattering observatory
+        run: python3 tests/test_ch_observatory_browser.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ch-observatory-browser-previews
+          path: /tmp/ch-observatory-screenshots
+          if-no-files-found: ignore
       - name: Exercise the five interactive CH scattering instruments
         run: python3 tests/test_ch_scattering_browser.py
       - uses: actions/upload-artifact@v4
