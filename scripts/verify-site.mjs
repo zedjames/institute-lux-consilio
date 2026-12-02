@@ -838,3 +838,12 @@ assert.ok(fs.readFileSync("scripts/build-publication-pages.mjs","utf8").includes
  "Sitemap generator must retain the curated exhibit");
 
 console.log("ILC research integrity checks passed: "+data.programs.length+" programs, "+data.publications.length+" papers, "+data.notes.length+" notes.");
+
+
+// The interactive Kinetic exhibit is a scientific discovery surface, not a publication.
+const kx=fs.readFileSync("research-kinetic-global-selection.html","utf8");
+for(const id of ["many-beginnings","competing","inside","history","comparison","scales","provenance"])assert.ok(kx.includes('id="'+id+'"'),"Missing kinetic instrument "+id);
+assert.ok(kx.includes("conditional on the required original-source numerical comparisons")&&kx.includes("not a certified attained narrow reference")&&kx.includes("not native Paper V charge"),"Interactive exhibit lost its evidence boundaries");
+assert.ok(kx.includes('src="assets/js/kinetic-exhibit.mjs?v=1"')&&kx.includes('href="assets/css/kinetic-exhibit.css?v=1"'));
+assert.ok(siteSitemap.includes("research-kinetic-global-selection.html"),"Kinetic exhibit missing sitemap");
+for(const page of ["research-kinetic-organization-biological-function.html","publication-kobf5.html","research.html","from-physical-response-to-global-selection.html","support/concordia/research/index.html","mathematical-economy-of-proof.html"])assert.ok(fs.readFileSync(page,"utf8").includes("research-kinetic-global-selection.html"),"Kinetic exhibit missing discovery link: "+page);

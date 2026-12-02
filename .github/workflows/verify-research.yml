@@ -13,6 +13,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - run: node --check assets/js/kinetic-exhibit.mjs
+      - run: node tests/test_kinetic_models.mjs
       - run: node --check assets/js/qg-exhibit.js
       - run: node --check assets/js/qg-inquiry.js
       - run: node --check scripts/build-research-directions.mjs
@@ -42,5 +44,17 @@ jobs:
       - run: node scripts/build-support-pages.mjs --check
       - run: node tests/test_support.mjs
       - run: node scripts/verify-site.mjs
+      - name: Install browser regression dependencies
+        run: |
+          python3 -m pip install playwright
+          python3 -m playwright install --with-deps chromium
+      - name: Exercise the six interactive Kinetic instruments
+        run: python3 tests/test_kinetic_browser.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: kinetic-exhibit-browser-previews
+          path: /tmp/kinetic-screenshots
+          if-no-files-found: ignore
       - run: python3 scripts/verify_health_zh.py
       - run: python3 -m unittest discover -s tests -p "test_zenodo_sync_*.py"
