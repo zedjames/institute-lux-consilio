@@ -14,16 +14,16 @@ assert.equal(ch.program_relation,"adjacent_research_stream");
 assert.deepStrictEqual(ch.program_ids,["celestial"]);
 assert.equal(ch.publication_status,"unpublished_direction");
 assert.equal(ch.source_access,"mixed");
-assert.equal(ch.claims.length,5);
-assert.ok(ch.claims.filter(c=>c.evidence==="formal_internal"&&!c.publication_id).length===4,
+assert.equal(ch.claims.length,9);
+assert.ok(ch.claims.filter(c=>c.evidence==="formal_internal"&&!c.publication_id).length===8,
  "CH P9-SA11 wave/scattering claims must retain internal formal standing");
 assert.ok(ch.claims.some(c=>c.id==="CH-D01-C05"&&c.evidence==="published"&&c.publication_id==="gps9"),
  "Published Paper IX must be represented as scoped nonlinear geometry, not scattering");
-assert.equal(ch.obstructions.length,2);
+assert.equal(ch.obstructions.length,3);
 assert.ok(ch.obstructions.every(o=>o.standing==="formal_internal"));
-assert.equal(ch.obligations.length,4);
-assert.equal(ch.history.at(-1).id,"CH-D01-H0004");
-assert.equal(ch.history.at(-1).event,"publication");
+assert.equal(ch.obligations.length,7);
+assert.equal(ch.history.at(-1).id,"CH-D01-H0005");
+assert.equal(ch.history.at(-1).event,"finding");
 assert.ok(ch.history.some(x=>x.id==="CH-D01-H0003"&&x.event==="finding"));
 assert.deepStrictEqual([...ch.history.find(x=>x.id==="CH-D01-H0003").affects].sort(),
  ["overview","foundation","limits","next","claims","obligations","obstructions"].sort());
@@ -37,8 +37,8 @@ assert.ok(ch.claims.find(c=>c.id==="CH-D01-C02").scope.includes("not a no-go the
 const evidence=renderDirectionEvidence(ch,catalog);
 assert.ok(evidence.startsWith('<details class="atlas-program-evidence"'));
 assert.ok(evidence.includes("<summary>Examine the scientific basis and open questions</summary>"));
-assert.equal((evidence.match(/class="atlas-evidence-type"/g)||[]).length,7,
- "Detailed CH disclosure must identify four internal claims, one published foundation and two obstructions");
+assert.equal((evidence.match(/class="atlas-evidence-type"/g)||[]).length,12,
+ "Detailed CH disclosure must identify eight internal claims, one published foundation and three obstructions");
 assert.ok(evidence.includes("source-dependent")&&evidence.includes("released middle-face")&&
  evidence.includes("Cartan flux")&&evidence.includes("Internal formal research"));
 assert.ok(evidence.includes("adjacent research stream"));

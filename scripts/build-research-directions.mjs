@@ -240,6 +240,7 @@ export function renderProgramDirections(directions,catalog,programId){
   <p><strong>Next question:</strong> ${textSafe(d.obligations[0].question)}</p>
   <p class="atlas-program-reference">${reference}</p>
 ${d.id==="CH-D01"?`  <p class="atlas-program-reference"><a href="what-must-a-celestial-dictionary-preserve.html">Research perspective: What Must a Celestial Dictionary Preserve? →</a></p>
+  <p class="atlas-program-reference"><a href="when-gravitational-interaction-becomes-scattering.html">Scientific briefing: When Gravitational Interaction Becomes Scattering →</a></p>
 `:""}${["QG-D02","EPC-D01"].includes(d.id)?`  <p class="atlas-program-reference"><a href="physical-significance-of-a-boundary.html">Research perspective: The Physical Significance of a Boundary →</a></p>
 `:""}${d.id==="KIN-D01"?`  <p class="atlas-program-reference"><a href="persistent-functional-organization.html">Research perspective: Toward a Mathematical Theory of Persistent Functional Organization →</a></p>
 `:""}${d.id==="CPC-D01"?`  <p class="atlas-program-reference"><a href="mathematical-economy-of-proof.html">Developing research: The Mathematical Economy of Proof →</a></p>\n  <p class="atlas-program-reference"><a href="from-physical-response-to-global-selection.html">Paper V scientific briefing →</a></p>\n`:""}  ${renderDirectionEvidence(d,catalog)}
