@@ -414,10 +414,10 @@ assert.equal(kineticV.title,"Global Selection of Collective Kinetic Organization
 assertVersionedPublication(kineticV,{concept:"10.5281/zenodo.23676335",minRecord:23676336,minDate:"2026-10-26",minVersion:"1.0"});
 assert.ok(kineticV.summary.includes("singleton {X*}")&&kineticV.summary.includes("uninterrupted charge-band survival")&&kineticV.summary.includes("withdrawn")&&kineticV.summary.includes("remain conditional"),"Global singleton and finite population/path limits missing");
 assert.ok(kineticV.summary.includes("no universal numerical convergence rate")||kineticV.summary.includes("a universal convergence rate"),"Paper V qualitative convergence limitation missing");
-assert.ok(data.programDetails.kinetic.narrative.some(x=>x.startsWith("Paper V completes")),"Paper V trajectory missing");
+assert.ok(data.programDetails.kinetic.narrative.some(x=>x.startsWith("Paper V investigates")&&x.includes("invalidated")&&x.includes("conditional")),"Paper V trajectory missing");
 assert.ok(data.programDetails.kinetic.frontier.includes("A = {X*}")&&data.programDetails.kinetic.frontier.includes("does not provide a universal numerical convergence rate"),"Paper V mathematical scope missing from frontier");
 assert.ok(data.programDetails.kinetic.artifacts.some(x=>x.href==="publication-kobf5.html"),"Paper V scientific artifact link missing");
-assert.equal(kineticSeries?.status,"Papers I–V published; global-selection arc complete");
+assert.equal(kineticSeries?.status,"Papers I–V published; Paper V correction and revision in progress");
 const kineticVHtml=fs.readFileSync("publication-kobf5.html","utf8");
 assert.ok(kineticVHtml.includes('id="revision-notice"')&&kineticVHtml.includes("from-physical-response-to-global-selection.html"),"Paper V dated correction notice and briefing missing");
 assert.ok(kineticVHtml.includes('name="citation_doi" content="'+kineticV.doi+'"')&&kineticVHtml.includes(kineticV.pdf),"Kinetic V current scholarly metadata or PDF link missing");
