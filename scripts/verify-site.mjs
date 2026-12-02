@@ -851,7 +851,7 @@ for(const page of ["research-kinetic-organization-biological-function.html","pub
 // December 2 CH scientific development, never a newly published paper.
 const chBrief=fs.readFileSync("when-gravitational-interaction-becomes-scattering.html","utf8");
 for(const id of ["wave-lab","dominance-lab","energy-lab","routes-lab","fock-lab"])assert.ok(chBrief.includes('id="'+id+'"'),"Missing CH instrument "+id);
-assert.ok(chBrief.includes("Original unit-coupling nonidentity")&&chBrief.includes("exact ambient interaction")&&chBrief.includes("not a gravitational calculation")&&chBrief.includes("does not establish a new")===false);
+assert.ok(chBrief.includes("Original unit-coupling nonidentity")&&chBrief.includes("exact ambient interaction")&&chBrief.includes("not a gravitational calculation")&&chBrief.includes("Surjectivity, equal wave ranges, unitarity and nonidentity have not yet been asserted")&&chBrief.includes("full normalized all-sector Bose interaction"));
 assert.ok(siteSitemap.includes("when-gravitational-interaction-becomes-scattering.html"),"CH briefing missing sitemap");
 for(const page of ["research-gaussian-celestial.html","publication-gps9.html","research.html","what-must-a-celestial-dictionary-preserve.html","support/concordia/research/index.html","support/concordia/index.html"])assert.ok(fs.readFileSync(page,"utf8").includes("when-gravitational-interaction-becomes-scattering.html"),"CH briefing missing discovery link: "+page);
 assert.ok(chDirection.claims.find(c=>c.id==="CH-D01-C08").scope.includes("unitarity, nonidentity")&&chDirection.claims.find(c=>c.id==="CH-D01-C09").scope.includes("orthogonal complement"));
