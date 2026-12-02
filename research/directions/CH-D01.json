@@ -7,11 +7,11 @@
     "celestial"
   ],
   "program_relation": "adjacent_research_stream",
-  "overview": "How far can an original gravitational action carry us from source-owned interactions and boundary data toward genuinely physical incoming and outgoing scattering states?",
-  "question": "What additional boundary, constraint and asymptotic structures turn a source-derived kinematic scattering calculation into a physical scattering system?",
-  "foundation": "Published Paper IX establishes the local nonlinear metric-response geometry derived from the same boundary-completed regulated gravitational action: the finite radiative packet observation has 21 new quadratic and 56 new cubic quotient directions, while a specified common Schwartz-profile observation achieves complete observed nonlinear response closure at second order. In parallel, the developing internal P9-SA11 scattering investigation constructs source-linked W6 one-particle and CH24 Bose-pair kinematic evolution, source-derived incoming/outgoing wave operators and a unitary kinematic comparison, with nonidentity proved for a small-coupling family.",
-  "limits": "Paper IX proves source-specific nonlinear gravitational reconstruction and boundary geometry in a prescribed finite regulator; it does not establish a physical S-matrix. The separately developing P9-SA11 kinematic nonidentity result concerns sufficiently small positive real couplings, with the original unit-coupling claim open. The nonlinear future-frame W6 readback obstruction and the original released-boundary variation require an enlarged action-derived physical carrier, appropriate Euler/Cartan flux, and coupled Bose-pair/gauge/BRST preservation before physical or celestial scattering amplitudes can be inferred.",
-  "next": "Develop a source-derived phase space with physically justified boundary equations and Cartan flux, incorporating any necessary extra geometric degrees of freedom; prove invariant W6/CH24 Bose-pair and gauge/BRST constraints; distinguish the original unit-coupling kinematic question from physical scattering, then test on-shell channels and celestial transform eligibility.",
+  "overview": "How does the original gravitational action generate asymptotic quantum scattering, and which additional nonlinear gravitational relationships survive in that scattering? The original affine and nonlinear reduced interaction routes now have actual wave comparisons on a common completed one/pair carrier.",
+  "question": "Which aspects of action-derived nonlinear gravitational interactions survive into asymptotic scattering, and what further constraint and boundary structures establish a fully physical celestial scattering system?",
+  "foundation": "Published Paper IX establishes the local nonlinear metric-response geometry derived from the same boundary-completed regulated gravitational action: the finite radiative packet observation has 21 new quadratic and 56 new cubic quotient directions, while a specified common Schwartz-profile observation achieves complete observed nonlinear response closure at second order. In parallel, the developing internal P9-SA11 scattering investigation constructs source-linked W6 one-particle and CH24 Bose-pair kinematic evolution, source-derived incoming/outgoing wave operators and a unitary kinematic comparison, with nonidentity proved for a small-coupling family. The December 2 internal research establishes a source-calibrated nonlinear reduced cubic/contact block, one/pair wave isometries, and whole-Fock wave isometries for its exact zero extension. The original unit-coupling comparison preserves every measurable free-energy event.",
+  "limits": "Paper IX proves source-specific nonlinear gravitational reconstruction and boundary geometry in a prescribed finite regulator; it does not establish a physical S-matrix. The separately developing P9-SA11 kinematic nonidentity result concerns sufficiently small positive real couplings, with the original unit-coupling claim open. The nonlinear future-frame W6 readback obstruction and the original released-boundary variation require an enlarged action-derived physical carrier, appropriate Euler/Cartan flux, and coupled Bose-pair/gauge/BRST preservation before physical or celestial scattering amplitudes can be inferred. The new reduced comparison is contractive; its completeness, unitarity, nonidentity and relation to the original comparison remain open. The ambient zero extension interacts only on the one/pair image. Full all-sector action interaction, on-shell amplitudes and celestial realization remain open.",
+  "next": "Compare the original and nonlinear reduced source interactions and scattering operators on the common carrier. Complete reduced wave ranges and unitarity, resolve the original unit-coupling nonidentity question and normalize same-energy transition matrix elements. Continue the source-derived phase space, Euler/Cartan flux, all-sector Bose interaction, physical gauge/BRST domain preservation, spacetime covariance and celestial transform eligibility.",
   "claims": [
     {
       "id": "CH-D01-C01",
@@ -43,6 +43,30 @@
       "evidence": "published",
       "publication_id": "gps9",
       "scope": "Original unit-coupling, finite-regulator six-control gravitational response and the declared radiative observation maps; the theorem concerns metric reconstruction and representation, not the existence of a physical gravitational scattering operator."
+    },
+    {
+      "id": "CH-D01-C06",
+      "statement": "The original unit-coupling scattering comparison commutes with every measurable free-energy event projection; its operator restriction between disjoint energy windows is zero.",
+      "evidence": "formal_internal",
+      "scope": "Original completed W6 one-graviton and CH24 Bose-pair carrier. The free-side energy decomposition is faithful across two one-leg and four pair helicity rows. Same-energy nonidentity and normalized stationary transition matrix elements remain open."
+    },
+    {
+      "id": "CH-D01-C07",
+      "statement": "The original action's nonlinear constraint/readback realization supplies a nonzero bounded self-adjoint finite-rank reduced cubic/contact interaction on the common one/pair Hilbert carrier.",
+      "evidence": "formal_internal",
+      "scope": "Third and fourth reduced action derivatives, coherent-pair source calibration and actual Hilbert adjoint with pair-exchange symmetry. The finite readback bank is not asserted a complete physical polarization basis or full BRST-reduced interaction."
+    },
+    {
+      "id": "CH-D01-C08",
+      "statement": "The literal nonlinear reduced source interaction has incoming and outgoing strong-limit wave isometries on the completed one/pair carrier; their relative comparison is contractive and free-time covariant.",
+      "evidence": "formal_internal",
+      "scope": "Source-bound dense Cook domain and exact free-generator domain. Reduced wave range equality, asymptotic completeness, unitarity, nonidentity and relation to the original comparison are not established in this dated record."
+    },
+    {
+      "id": "CH-D01-C09",
+      "statement": "The exact isometric zero extension of the reduced block has incoming and outgoing strong-limit wave isometries on every state of the completed radiative Fock space.",
+      "evidence": "formal_internal",
+      "scope": "The interaction vanishes on the orthogonal complement of the embedded one/pair carrier, whose free evolution is preserved. The whole-Fock comparison is contractive and commutes with the free time group. This is not a full action-derived all-occupation-sector interaction."
     }
   ],
   "obligations": [
@@ -61,6 +85,18 @@
     {
       "id": "CH-D01-O04",
       "question": "After obtaining an action-owned physical scattering carrier, test physical on-shell transitions, continuum translation/momentum covariance and eligibility for the published celestial transform."
+    },
+    {
+      "id": "CH-D01-O05",
+      "question": "Establish the reduced wave range equality and unitarity, treating the ambient Fock vacuum separately where absolutely continuous scattering theory is invoked."
+    },
+    {
+      "id": "CH-D01-O06",
+      "question": "Establish whether the original and nonlinear reduced interactions and their asymptotic comparisons agree, differ, or admit a qualified equivalence on the common carrier; identify the kernel and range of any difference."
+    },
+    {
+      "id": "CH-D01-O07",
+      "question": "Complete the source-normalized stationary same-energy wave transition identity; distinguish a nonzero off-shell finite transition from actual nonidentity of the original unit-coupling scattering operator."
     }
   ],
   "obstructions": [
@@ -72,6 +108,11 @@
     {
       "id": "CH-D01-X02",
       "summary": "An inhabited original-action source-matched interior family retains a nonzero released middle-face boundary variation. Dirichlet source matching alone does not supply the free-boundary Euler equation or physical scattering dynamics.",
+      "standing": "formal_internal"
+    },
+    {
+      "id": "CH-D01-X03",
+      "summary": "The nonlinear reduced cubic and contact share a nonzero invisible coherent pair. The finite readback-synthesized interaction has a common nontrivial kernel on that coherent class; this does not establish scattering equality or a full physical obstruction.",
       "standing": "formal_internal"
     }
   ],
@@ -130,6 +171,22 @@
         "limits",
         "claims",
         "source_access"
+      ]
+    },
+    {
+      "id": "CH-D01-H0005",
+      "date": "2026-12-02",
+      "event": "finding",
+      "summary": "Recorded original measurable energy-event covariance and disjoint-window zero law, nonlinear reduced coherent-pair source calibration and nonzero block, exact one/pair Cook waves and whole-Fock zero-extension Cook waves. Preserved original unit-coupling and reduced nonidentity, reduced completeness, all-sector and physical scattering boundaries; registered asymptotic distinguishability as an open question.",
+      "affects": [
+        "overview",
+        "question",
+        "foundation",
+        "limits",
+        "next",
+        "claims",
+        "obligations",
+        "obstructions"
       ]
     }
   ],

@@ -510,9 +510,9 @@ assert.ok(epcDirectionsMarkup.includes("<!-- ILC_EPC_DIRECTIONS_START -->\n"+
 // RDA-06: Qualified CH scientific progress is visible through a native
 // evidence disclosure without changing CH's scientific identity or paper standing.
 const chDirection=directions.find(d=>d.id==="CH-D01");
-assert.ok(chDirection&&chDirection.claims.length===5&&chDirection.obligations.length===4&&
- chDirection.obstructions.length===2,"CH scattering source record missing qualified new results and obligations");
-assert.ok(chDirection.claims.filter(c=>c.evidence==="formal_internal").length===4&&
+assert.ok(chDirection&&chDirection.claims.length===9&&chDirection.obligations.length===7&&
+ chDirection.obstructions.length===3,"CH scattering source record missing qualified new results and obligations");
+assert.ok(chDirection.claims.filter(c=>c.evidence==="formal_internal").length===8&&
  chDirection.claims.some(c=>c.id==="CH-D01-C05"&&c.evidence==="published"&&c.publication_id==="gps9")&&
  chDirection.publication_status==="unpublished_direction",
  "Published geometric Paper IX must support CH while separate kinematic scattering remains internal research");
@@ -847,3 +847,11 @@ assert.ok(kx.includes("conditional on the required original-source numerical com
 assert.ok(kx.includes('src="assets/js/kinetic-exhibit.mjs?v=1"')&&kx.includes('href="assets/css/kinetic-exhibit.css?v=1"'));
 assert.ok(siteSitemap.includes("research-kinetic-global-selection.html"),"Kinetic exhibit missing sitemap");
 for(const page of ["research-kinetic-organization-biological-function.html","publication-kobf5.html","research.html","from-physical-response-to-global-selection.html","support/concordia/research/index.html","mathematical-economy-of-proof.html"])assert.ok(fs.readFileSync(page,"utf8").includes("research-kinetic-global-selection.html"),"Kinetic exhibit missing discovery link: "+page);
+
+// December 2 CH scientific development, never a newly published paper.
+const chBrief=fs.readFileSync("when-gravitational-interaction-becomes-scattering.html","utf8");
+for(const id of ["wave-lab","dominance-lab","energy-lab","routes-lab","fock-lab"])assert.ok(chBrief.includes('id="'+id+'"'),"Missing CH instrument "+id);
+assert.ok(chBrief.includes("Original unit-coupling nonidentity")&&chBrief.includes("exact ambient interaction")&&chBrief.includes("not a gravitational calculation")&&chBrief.includes("does not establish a new")===false);
+assert.ok(siteSitemap.includes("when-gravitational-interaction-becomes-scattering.html"),"CH briefing missing sitemap");
+for(const page of ["research-gaussian-celestial.html","publication-gps9.html","research.html","what-must-a-celestial-dictionary-preserve.html","support/concordia/research/index.html","support/concordia/index.html"])assert.ok(fs.readFileSync(page,"utf8").includes("when-gravitational-interaction-becomes-scattering.html"),"CH briefing missing discovery link: "+page);
+assert.ok(chDirection.claims.find(c=>c.id==="CH-D01-C08").scope.includes("unitarity, nonidentity")&&chDirection.claims.find(c=>c.id==="CH-D01-C09").scope.includes("orthogonal complement"));
