@@ -34,3 +34,23 @@ for(const r of community.reports){
  const s=sourceMap.get(r.route+"index.html");assert.ok(s.includes(r.sourceRevision)&&s.includes(r.inventory.commit)&&s.includes("No zero values or achieved outcomes are inferred."));
 }
 console.log("Support section verified:",routes.length,"public routes, static navigation, internal links and source-qualified program states.");
+
+
+// The baseline is a frozen reporting edition, not an automatically live counter.
+const baseline=community.reports.find(r=>r.id==="2026-development-baseline");
+const baselinePage=sourceMap.get(baseline.route+"index.html");
+const inventory=JSON.parse(read("concordia/inventory/snapshots.json"));
+assert.deepEqual(baseline.inventory,inventory.snapshots.find(s=>s.commit===baseline.inventory.commit),"Baseline census must reproduce a documented inventory snapshot");
+assert.ok(baseline.revisionHistory.length>0,"Preserve prior baseline edition");
+for(const old of baseline.revisionHistory){
+ assert.ok(old.sourceRevision&&old.editionRevision&&old.catalog&&old.inventory);
+ assert.ok(baselinePage.includes(old.editionRevision)&&baselinePage.includes(old.period));
+}
+for(const [label,key] of [["Research publication records","researchRecords"],["Registered public research directions","directions"],["Schwarzschild Quantum Gravity papers","qgPapers"],["Foundational Symplocology principles","foundationalPrinciples"],["Qualified principle–research relationships","principleRelationships"],["External scientific interfaces","externalInterfaces"]]){
+ assert.ok(Number.isInteger(baseline.catalog[key])&&baseline.catalog[key]>=0);
+ assert.ok(baselinePage.includes('<th scope="row">'+label+'</th><td>'+baseline.catalog[key]+'</td>'));
+}
+assert.ok(baselinePage.includes("not counts of independently checked or scientifically established theorems"));
+if(baseline.inventory.fullLeanBuildPassed)assert.ok(baselinePage.includes("institution-reported successful full Lean build")&&baselinePage.includes("independent build log was not supplied"));
+assert.ok(baselinePage.includes("not established collaborations")&&baselinePage.includes("not a count of universal laws"));
+assert.ok(sourceMap.get("support/stewardship/index.html").includes(baseline.period));
