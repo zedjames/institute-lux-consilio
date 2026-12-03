@@ -932,3 +932,10 @@ assert.ok(symplocology.includes("The persistence of a physical entity through tr
 const leadershipMarkup=fs.readFileSync("institute.html","utf8");
 assert.ok(leadershipMarkup.includes('src="assets/img/zed-james-portrait.webp"')&&fs.existsSync("assets/img/zed-james-portrait.webp"),"Leadership portrait missing");
 for(const p of ["index.html","institute.html","methods.html","research.html","concordia/index.html","symplocology.html"])assert.ok(fs.readFileSync(p,"utf8").includes("Symplectic Architecture")&&!fs.readFileSync(p,"utf8").includes("Scientific Architecture"),"Institutional architecture terminology out of sync: "+p);
+
+// Program artwork is intentionally illustrative, distinct from formal theorem statements.
+const healthArtwork="assets/img/health-formally-defined.webp";
+assert.ok(fs.existsSync(healthArtwork),"Approved Health research artwork must be present before publication");
+assert.equal(crypto.createHash("sha256").update(fs.readFileSync(healthArtwork)).digest("hex"),"4c908be6d7331f157bf4252be55cd9cd1c43b70ba88aa74397ea8af8572ee926","Health artwork differs from the approved web asset");
+for(const page of ["index.html","research-health-formally-defined.html"]){const html=fs.readFileSync(page,"utf8");assert.ok(html.includes('src="'+healthArtwork+'"')&&html.includes("assets/css/research-visuals.css?v=1"),"Health visual missing: "+page);}
+assert.ok(fs.readFileSync("research-health-formally-defined.html","utf8").includes("The Hamiltonian flow and scalar threshold are illustrative"));
