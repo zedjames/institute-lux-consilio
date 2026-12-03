@@ -61,7 +61,7 @@ try:
         page.goto(origin+"institute.html", wait_until="domcontentloaded")
         assert "Founder & Lead Symplocist" in page.locator("#scientific-leadership").inner_text()
         assert page.locator("#scientific-leadership h3").inner_text()=="Dr. Zed James"
-        assert "doctorate in the health sciences" in page.locator("#scientific-leadership").inner_text()
+        assert "doctorate in Health Science" in page.locator("#scientific-leadership").inner_text()
         portrait=page.locator("#scientific-leadership img")
         portrait.scroll_into_view_if_needed()
         page.wait_for_function("document.querySelector(\'#scientific-leadership img\').naturalWidth === 320")
