@@ -146,3 +146,7 @@ The new catalog record and publication page preserve the actual scientific disti
 ## Future compatibility
 
 RDA-01 establishes stable identities, claims, relationships, obstructions, and dated events. RDA-02 provides revision and provenance tooling; RDA-03 supplies the qualified cross-direction relationship atlas; RDA-04 connects approved claims to authored Inquiry Explorers through public scoped metadata; governed Runtime access remains a future, independently qualified capability. These extensions do not require altering existing direction IDs.
+
+### Foundational principle relationships
+
+`research/symplocology-principles.json` registers stable public principle identities and source-qualified references. Add a new relationship only when a concrete research finding illuminates, realizes, refines, motivates, tests or challenges a principle. Link its registered claim, obstruction or obligation to the relevant article section and the existing principle anchor. Preserve earlier identifiers and distinguish contextual significance from an established cross-program bridge or universal theorem. `scripts/verify-site.mjs` checks the registry, basis records and reciprocal navigation. Scientific exposition remains the primary content of research articles; the foundational significance section is optional and concise.
