@@ -33,7 +33,7 @@ try:
         for width in (1440,1024,768,390,320):
             page.set_viewport_size({"width":width,"height":900})
             page.wait_for_timeout(100)
-            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+2"), f"Symplocology overflow at {width}px"
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+2"), f"Symplocology overflow at {width}px: "+str(page.evaluate("""Array.from(document.querySelectorAll('body *')).filter(e=>e.getBoundingClientRect().right>innerWidth+2).slice(0,12).map(e=>[e.tagName,e.className?.baseVal??e.className,e.getBoundingClientRect().right])"""))
         page.set_viewport_size({"width":1440,"height":950})
         page.evaluate("window.scrollTo(0,0)")
         page.screenshot(path=str(out/"discipline-desktop.png"))
