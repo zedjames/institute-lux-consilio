@@ -15,9 +15,9 @@ REPO = "zedjames/institute-lux-consilio"
 
 class AdmissionTests(unittest.TestCase):
     def setUp(self):
-        self.addCleanup(os.chdir, os.getcwd())
         self.tmp = tempfile.TemporaryDirectory()
         self.addCleanup(self.tmp.cleanup)
+        self.addCleanup(os.chdir, os.getcwd())
         os.chdir(self.tmp.name)
 
     def test_pending_is_lane_and_repository_specific(self):
@@ -86,6 +86,32 @@ class AdmissionTests(unittest.TestCase):
         calls,_=self.exercise(partial=True,untracked=".zenodo-sync-failures")
         pr=next(c.args for c in calls if c.args[:3]==("gh","pr","create"))
         self.assertIn("Partial source update",pr[pr.index("--body")+1])
+
+    def test_real_git_candidate_keeps_main_unchanged(self):
+        git = admission.run
+        git("git", "init", "--bare", "remote.git")
+        git("git", "init", "-b", "main", "work")
+        os.chdir("work")
+        git("git", "config", "user.name", "Test")
+        git("git", "config", "user.email", "test@example.invalid")
+        git("git", "remote", "add", "origin", "../remote.git")
+        Path("catalog.json").write_text("old")
+        git("git", "add", "catalog.json")
+        git("git", "commit", "-m", "Initial")
+        original = git("git", "rev-parse", "HEAD")
+        git("git", "push", "origin", "main")
+        Path("catalog.json").write_text("new")
+        git("git", "add", "catalog.json")
+        def command(*args):
+            if args[0] == "gh":
+                return "[]" if args[1] == "api" else "https://example.invalid/pull/1"
+            return git(*args)
+        with patch.object(admission, "run", side_effect=command):
+            admission.submit("zenodo", REPO, "123", "1")
+        self.assertEqual(git("git", "ls-remote", "origin", "refs/heads/main").split()[0], original)
+        candidate = git("git", "ls-remote", "origin", "refs/heads/auto-publications/zenodo/123-1").split()[0]
+        self.assertNotEqual(candidate, original)
+        self.assertEqual(git("git", "show", f"{candidate}:catalog.json"), "new")
 
     def test_invalid_run_identifier_rejected(self):
         with self.assertRaises(ValueError):
