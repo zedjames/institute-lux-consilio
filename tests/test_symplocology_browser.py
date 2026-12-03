@@ -25,7 +25,12 @@ try:
         page.locator(".hero-stage a[href='symplocology.html']").click()
         assert page.locator("h1").inner_text()=="Symplocology"
         assert page.locator(".sy-definitions article").count()==2
-        assert page.locator(".sy-principles article").count()==6
+        page.locator(".sy-nav a[href='#scientific-principles']").click()
+        assert page.locator("#scientific-principles .sy-principles article").count()==8
+        assert page.locator("#principles .sy-principles article").count()==6
+        assert "preservation of those fundamental structures and relationships that constitute its physical identity" in page.locator("#physical-identity").inner_text()
+        assert page.locator("#scientific-principles article a").count()==8
+        assert "broader applicability is itself a subject of research" in page.locator("#scientific-principles").inner_text()
         assert page.locator(".sy-skills article").count()==8
         page.locator(".sy-reference summary").click()
         assert page.locator(".sy-reference").get_attribute("open") is not None
@@ -38,6 +43,7 @@ try:
         page.evaluate("window.scrollTo(0,0)")
         page.screenshot(path=str(out/"discipline-desktop.png"))
         page.locator("#discipline").screenshot(path=str(out/"definitions.png"))
+        page.locator("#scientific-principles").screenshot(path=str(out/"foundational-principles.png"))
         page.locator("#fellowship a[href='support/fellowships/']").click()
         assert page.locator("h1").inner_text()=="ILC Fellowship in Symplocology"
         assert "applications are not open" in page.locator("#program").inner_text().casefold()
