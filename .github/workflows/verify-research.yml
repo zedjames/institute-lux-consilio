@@ -52,6 +52,8 @@ jobs:
         run: |
           python3 -m pip install playwright
           python3 -m playwright install --with-deps chromium
+      - name: Verify the three research visuals in the actual browser
+        run: python3 tests/test_research_visuals_browser.py
       - name: Verify Symplocology and prospective fellowship presentation
         run: python3 tests/test_symplocology_browser.py
       - uses: actions/upload-artifact@v4

@@ -105,6 +105,12 @@ export function updateFiles(root=process.cwd()){
  }
  healthOut=replaceDirectionBlock(healthOut,"ILC_HEALTH_DIRECTIONS",
   renderProgramDirections(visible,data,"health"),"</main>");
+ // Health uses a curated static page. Never allow the generic client renderer
+ // to replace its authored research sequence, artwork or download controls.
+ healthOut=healthOut.replace('id="program-detail"','id="health-program-content"')
+  .replace('<body data-program-id="health">','<body>')
+  .replace(/<script src="assets\/data\/research\.js(?:\?[^"]*)?"><\/script>/g,"");
+ if(healthOut.includes('id="program-detail"'))throw Error("Client-side Health program route remains");
  fs.writeFileSync(healthFile,healthOut);
  const epcPath="research-essence-physical-constitution.html";
  const epcFile=path.join(root,epcPath);

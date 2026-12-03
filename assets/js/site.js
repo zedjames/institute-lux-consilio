@@ -88,6 +88,9 @@ function wirePublicationFilters(){
  filters.forEach(b=>b.addEventListener('click',()=>{filters.forEach(x=>x.classList.remove('active'));b.classList.add('active');active=b.dataset.filter;apply()}));
 }
 function renderProgram(){
+ // The generic renderer belongs only to the legacy query-string route.
+ // Authored static research pages must never be replaced at runtime.
+ if(!location.pathname.endsWith('/program.html'))return;
  const el=$('#program-detail');if(!el||!D.programs)return;
  const id=document.body.dataset.programId||new URLSearchParams(location.search).get('id')||'health';
  const p=D.programs.find(x=>x.id===id)||D.programs[0], detail=(D.programDetails||{})[p.id]||{};
