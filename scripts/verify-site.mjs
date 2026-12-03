@@ -943,3 +943,16 @@ assert.equal(healthArtworkBytes.readUInt32BE(20),1024,"Health artwork height dif
 assert.equal(crypto.createHash("sha1").update("blob "+healthArtworkBytes.length+"\0").update(healthArtworkBytes).digest("hex"),"87ac7ba0912a154d120ea64ca66eed56d20fcc76","Health artwork differs from the user-uploaded Git blob");
 for(const page of ["index.html","research-health-formally-defined.html"]){const html=fs.readFileSync(page,"utf8");assert.ok(html.includes('src="'+healthArtwork+'"')&&html.includes("assets/css/research-visuals.css?v=1"),"Health visual missing: "+page);}
 assert.ok(fs.readFileSync("research-health-formally-defined.html","utf8").includes("The Hamiltonian flow and scalar threshold are illustrative"));
+
+// The Kinetic image uses the approved web-optimized artwork. Keep its standing
+// distinct from the withdrawn v1.0 selection certificate and open Paper VI.
+const kineticArtwork="assets/img/kinetic-global-selection.webp";
+assert.ok(fs.existsSync(kineticArtwork),"Approved Kinetic research artwork must be present before publication");
+const kineticArtworkBytes=fs.readFileSync(kineticArtwork);
+assert.equal(kineticArtworkBytes.subarray(0,4).toString("ascii"),"RIFF","Kinetic artwork must be WebP");
+assert.equal(kineticArtworkBytes.subarray(8,12).toString("ascii"),"WEBP","Kinetic artwork must be WebP");
+assert.equal(crypto.createHash("sha256").update(kineticArtworkBytes).digest("hex"),"a8503ae41c3dd343828801f299dd2ef0d4b5020e9079b03e1a16d24762c402c7","Kinetic artwork differs from the approved web asset");
+for(const page of ["index.html","research-kinetic-organization-biological-function.html"]){const html=fs.readFileSync(page,"utf8");assert.ok(html.includes('src="'+kineticArtwork+'"')&&html.includes("assets/css/research-visuals.css?v=1"),"Kinetic visual missing: "+page);}
+const kineticVisualHome=fs.readFileSync("index.html","utf8");
+assert.ok(kineticVisualHome.includes('<a class="feature-card" href="research-kinetic-organization-biological-function.html">')&&kineticVisualHome.includes('href="research-relational-morphogenesis.html"'),"Feature Kinetic without removing the morphogenesis program");
+assert.ok(fs.readFileSync("research-kinetic-organization-biological-function.html","utf8").includes("replacement singleton selection result remains conditional"));
