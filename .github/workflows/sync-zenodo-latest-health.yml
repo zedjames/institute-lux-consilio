@@ -3,11 +3,17 @@ on:
   schedule:
     - cron: '15 07 * * *'
   workflow_dispatch:
+    inputs:
+      preview_only:
+        description: Validate candidate without creating a pull request
+        type: boolean
+        default: false
   # Run once when the synchronizer is first installed or updated, and
-  # every day thereafter. Generated manuscript commits do not retrigger it.
+  # every day thereafter. Generated publication merges do not retrigger it.
   push:
     branches: [main]
     paths:
+      - scripts/submit_publication_pr.py
       - scripts/zenodo_latest_sync.py
       - scripts/audit-zenodo-families.py
       - scripts/build-publication-pages.mjs
@@ -18,6 +24,7 @@ on:
       - .github/workflows/sync-zenodo-latest-health.yml
   pull_request:
     paths:
+      - scripts/submit_publication_pr.py
       - scripts/zenodo_latest_sync.py
       - scripts/audit-zenodo-families.py
       - scripts/build-publication-pages.mjs
@@ -31,11 +38,7 @@ on:
       - .github/workflows/sync-zenodo-latest-health.yml
 
 permissions:
-  contents: write
-
-concurrency:
-  group: zenodo-published-all-series-${{ github.ref }}
-  cancel-in-progress: false
+  contents: read
 
 jobs:
   probe:
@@ -60,7 +63,13 @@ jobs:
           node scripts/verify-site.mjs
 
   update:
-    if: github.event_name != 'pull_request'
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+      pull-requests: write
+    concurrency:
+      group: ilc-publication-candidate-writes
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -79,38 +88,21 @@ jobs:
       - name: Validate complete updated scholarly state
         run: |
           node scripts/verify-site.mjs
-      - name: Commit and push an atomic scholarly mirror update
+      - name: Submit atomic scholarly mirror candidate for review
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PREVIEW_ONLY: ${{ inputs.preview_only }}
         shell: bash
         run: |
           set -euo pipefail
-          git config user.name "scholarly-zenodo-version-bot"
-          git config user.email "contact@instituteluxconsilio.org"
           git add -- research/catalog.json research/site-pdfs.json assets/data/research.js
           git add -- support/index.html support/concordia/index.html support/concordia/research/index.html support/concordia/brief/index.html support/patrons/index.html support/partnerships/index.html support/fellowships/index.html support/stewardship/index.html support/stewardship/2026-baseline/index.html
           git add -- papers/*.pdf 'publication-*.html' publications.html sitemap.xml index.html research.html research-*.html
-          if git diff --cached --quiet; then
-            echo "No newly published Zenodo versions."
-            if [ -s .zenodo-sync-failures ]; then
-              cat .zenodo-sync-failures
-              echo "::error::One or more Zenodo families failed verification."
-              exit 1
-            fi
-            exit 0
+          args=()
+          if [[ "$PREVIEW_ONLY" == true ]]; then args+=(--preview); fi
+          python3 scripts/submit_publication_pr.py zenodo "${args[@]}"
+          if [ -s .zenodo-sync-failures ]; then
+            cat .zenodo-sync-failures
+            echo "::error::One or more Zenodo families were quarantined. Any candidate contains only verified changes."
+            exit 1
           fi
-          git commit -m "Sync latest published scholarly paper versions from Zenodo"
-          for attempt in 1 2 3; do
-            git fetch origin main
-            git rebase origin/main
-            if git push origin HEAD:main; then
-              echo "Published verified Zenodo versions on main."
-              if [ -s .zenodo-sync-failures ]; then
-                cat .zenodo-sync-failures
-                echo "::error::Some Zenodo families were quarantined; the verified papers were published."
-                exit 1
-              fi
-              exit 0
-            fi
-            sleep 4
-          done
-          echo "Could not push the scholarly version update after three attempts."
-          exit 1
