@@ -1,0 +1,9 @@
+/* ILC research artwork: shared, scale-independent conceptual imagery. */
+.feature-card__art--illustrated{background:#06232e;isolation:isolate;}
+.feature-card__art--illustrated:before{display:none;}
+.feature-card__art--illustrated img{display:block;width:100%;height:100%;object-fit:contain;}
+.feature-card__art--illustrated span{z-index:1;background:#06232ee8;padding:5px 8px;left:12px;bottom:10px;border-radius:2px;}
+.program-research-visual{margin:32px 0 0;max-width:1080px;}
+.program-research-visual img{display:block;width:100%;height:auto;border:1px solid #204552;}
+.program-research-visual figcaption{max-width:920px;font-size:13px;line-height:1.55;color:#496270;margin:12px 0 0;}
+@media(max-width:600px){.program-research-visual{margin-top:24px;}.program-research-visual figcaption{font-size:12px;}}
