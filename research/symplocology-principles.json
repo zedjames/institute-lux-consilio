@@ -119,6 +119,33 @@
       "kind": "motivates",
       "href": "limits-of-representation.html#convergence-topology",
       "scope": "Proposed compactness extension motivates investigation of convergence topology and physical covariance."
+    },
+    {
+      "id": "SY-R0010",
+      "date": "2026-12-03",
+      "principle_id": "SY-P01",
+      "basis_id": "QG-D02-C06",
+      "kind": "illustrates",
+      "href": "physical-significance-of-a-boundary.html#paper-xi-mode-continuation",
+      "scope": "Local same-data continuation preserves original indexed scalar modes on their proved overlap; coupled quantum identity remains open."
+    },
+    {
+      "id": "SY-R0011",
+      "date": "2026-12-03",
+      "principle_id": "SY-P06",
+      "basis_id": "QG-D02-C05",
+      "kind": "scoped_realization",
+      "href": "physical-significance-of-a-boundary.html#paper-xi-material-response",
+      "scope": "Fixed constitutive stress separates admitted coherent constant-shift means with equal bulk Einstein source; the full tensor junction selects zero shift at fixed geometry."
+    },
+    {
+      "id": "SY-R0012",
+      "date": "2026-12-03",
+      "principle_id": "SY-P07",
+      "basis_id": "QG-D02-C04",
+      "kind": "scoped_realization",
+      "href": "physical-significance-of-a-boundary.html#paper-xi-boundary-response",
+      "scope": "A regular joined history supports seam cancellation while independently free external traces obstruct stationarity of the specified unaugmented action."
     }
   ],
   "policy": "Public scientific context only. Principle links do not assert universal physical laws or cross-program formal bridges. Preserve stable IDs and add qualified evidence as research develops."

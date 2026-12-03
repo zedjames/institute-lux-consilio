@@ -83,9 +83,9 @@ window.ILC_DATA={
       "id": "schwarzschild-qg",
       "label": "Schwarzschild Quantum Gravity",
       "domain": "Quantum gravity",
-      "description": "A quantum scalar excitation is followed through a hierarchy of increasingly demanding mathematical and physical constraints, with each stage establishing what survives, what changes, what becomes identifiable, and what encounters an obstruction. Through Paper X v2.0 the sequence develops Schwarzschild quantum dynamics, Einstein–real-scalar sourcing, BV and BRST structures, relational gravitational identity, a source-owned moving interface, and a coherent classical Einstein–scalar history continued across its first marginal seed boundary. The joined spacetime supports a nontrivial local scalar-wave pairing, while full quantum transport and free-edge evolution remain further problems.",
-      "status": "Current published sequence: 10 papers",
-      "publishedCount": 10
+      "description": "A quantum scalar excitation is followed through a hierarchy of increasingly demanding mathematical and physical constraints, with each stage establishing what survives, what changes, what becomes identifiable, and what encounters an obstruction. Papers I–X develop Schwarzschild quantum dynamics, Einstein–real-scalar sourcing, BV and BRST structures, relational gravitational identity, a moving material interface and a regular joined classical history. Paper XI derives the moving action response, invariant free-boundary obstruction, material reconstruction and local original-mode continuation. Coupled transmission and full quantum identity are the Paper XII frontier.",
+      "status": "Current published sequence: 11 papers",
+      "publishedCount": 11
     },
     {
       "id": "gaussian",
@@ -171,6 +171,31 @@ window.ILC_DATA={
     }
   ],
   "publications": [
+    {
+      "id": "sqg11",
+      "date": "2026-12-03",
+      "seriesId": "schwarzschild-qg",
+      "series": "Schwarzschild Quantum Gravity",
+      "order": 11,
+      "title": "Geometric Boundary Response and Physical Continuation in a Moving Einstein–Scalar Quantum Sector",
+      "subtitle": "Covariant action, material response classification, and invariant free-boundary obstruction",
+      "doi": "10.5281/zenodo.24794988",
+      "conceptDoi": "10.5281/zenodo.24794987",
+      "summary": "Paper XI v1.0 determines the boundary variation of the two-region Einstein–real-scalar history continued through a finite positive-radius marginal event in Paper X. The geometrically normalized moving action has a positive first shortening coefficient on the selected phase-zero, clock-zero positive-mass branch; a relative four-axis differential retains graph, clock, metric and scalar responses. Independent free scalar and induced-metric traces obstruct stationarity on the specified regular cuts, with a uniform spherical response gap, while matched regular seams cancel and fixed-cut action additivity depends on corner data. On the expanding material branch, fixed constitutive stress reconstructs the scalar value, distinguishes admitted coherent constant-shift means with equal Einstein sources, and excludes nonzero shifts at fixed geometry. Original indexed scalar modes admit local same-data extensions, common symplectic current limits and surface Hessian reciprocity. Coupled transmission, physical constraint reduction including the negative-kinetic surface sector, complete symplectic continuation and quantum implementation remain Paper XII questions.",
+      "program": "qg",
+      "domains": [
+        "Quantum gravity",
+        "Mathematical physics"
+      ],
+      "themes": [
+        "boundary",
+        "identity",
+        "continuation"
+      ],
+      "version": "1.0",
+      "pdf": "https://zenodo.org/api/records/24794988/files/Geometric%20Boundary%20Response%20and%20Physical%20Continuation%20in%20a%20Moving%20Einstein-Scalar%20Quantum%20Sector%20v1.0.pdf/content",
+      "pdfSha256": "4891d9bcd60e682de8c85961e63933bedf3e65c03ed6691c7e56aeddfe3ffb51"
+    },
     {
       "id": "hfd8",
       "date": "2026-11-27",
@@ -1653,9 +1678,10 @@ window.ILC_DATA={
         "Paper VII v2.0 constructs finite BV odd Laplacians while exhibiting an obstruction to the projected classical master and explicit nonzero Gaussian-shell density-transport and Hamiltonian traces. The retained exact kernel and restricted physical complex preserve the original Fock evolution and a positive-coupling Einstein source. They do not establish an unrestricted renormalized quantum master equation.",
         "Paper VIII v2.0 classifies the resulting relational geometry. The represented quantum class, the full tensor source on its physical domain, and the metric up to physical isometry are different carriers of information. Physical-quantum and tensor-source quotients are globally incomparable; at a fixed geometric anchor, full-source equivalence coincides with physical-isometry equivalence. Exact stress calculation, source-germ recovery, curvature-image rigidity and global isometry classification establish this result. A fixed-geometry bounded-stress obstruction and the continued classical character of the metric delimit its interpretation.",
         "Paper IX v1.0 continues the coherent positive-coupling Einstein–real-scalar owner from Papers IV and VIII into a constructed local retarded exterior and a moving timelike junction. The same physical scalar source determines the transmitted boundary data, the nontrivial effective surface stress, and the complete two-region action. The selected outward branch has negative proper-time surface energy and positive angular pressure. On a specified finite collar, every admitted edge-flat height has vanishing first right-sided shape derivative; independent metric–scalar joint first-order stationarity is proved for a selected height. Neither result supplies a global exterior or maximal physical history.",
-        "Paper X v2.0 proves that independently reanchored, source-matched retarded Einstein–scalar exteriors agree on their complete common earned domains and assemble into a coherent C² physical-past spacetime. The complete two-region action and admitted independent metric–scalar variations agree on source-earned finite collars. A regular marginal crossing is identified with the past history on its full common existence domain. An exact positive discriminant transport law permits a physical clock through the pre-turning interval, where separately constructed Einstein–scalar exterior patches glue into a source-owned classical history. A restricted open equality collar joins these fields across the first positive-radius marginal clock, producing a time-oriented C² solution that strictly extends the selected post-edge history. The joined geometry also supports a conserved scalar-wave action current and a normalized nondegenerate alternating pairing on a specified two-dimensional real on-shell wave plane. These results are classical and source-scoped; full joined quantum-state transport, global one-particle/Fock structure, and terminal free-edge variation are separate inquiries."
+        "Paper X v2.0 proves that independently reanchored, source-matched retarded Einstein–scalar exteriors agree on their complete common earned domains and assemble into a coherent C² physical-past spacetime. The complete two-region action and admitted independent metric–scalar variations agree on source-earned finite collars. A regular marginal crossing is identified with the past history on its full common existence domain. An exact positive discriminant transport law permits a physical clock through the pre-turning interval, where separately constructed Einstein–scalar exterior patches glue into a source-owned classical history. A restricted open equality collar joins these fields across the first positive-radius marginal clock, producing a time-oriented C² solution that strictly extends the selected post-edge history. The joined geometry also supports a conserved scalar-wave action current and a normalized nondegenerate alternating pairing on a specified two-dimensional real on-shell wave plane. These results are classical and source-scoped; full joined quantum-state transport, global one-particle/Fock structure, and terminal free-edge variation are separate inquiries.",
+        "Paper XI v1.0 determines the boundary variation of the two-region Einstein–real-scalar history continued through a finite positive-radius marginal event in Paper X. The geometrically normalized moving action has a positive first shortening coefficient on the selected phase-zero, clock-zero positive-mass branch; a relative four-axis differential retains graph, clock, metric and scalar responses. Independent free scalar and induced-metric traces obstruct stationarity on the specified regular cuts, with a uniform spherical response gap, while matched regular seams cancel and fixed-cut action additivity depends on corner data. On the expanding material branch, fixed constitutive stress reconstructs the scalar value, distinguishes admitted coherent constant-shift means with equal Einstein sources, and excludes nonzero shifts at fixed geometry. Original indexed scalar modes admit local same-data extensions, common symplectic current limits and surface Hessian reciprocity. Coupled transmission, physical constraint reduction including the negative-kinetic surface sector, complete symplectic continuation and quantum implementation remain Paper XII questions."
       ],
-      "frontier": "Paper X v2.0 establishes a coherent, source-normalized physical-past Einstein–scalar history and an explicit classical continuation through its first transverse positive-radius marginal clock. The original crossing and past fields agree throughout their earned overlap; a globally constructed pre-turning exterior is joined through an open equality collar to yield a time-oriented C² Einstein–scalar history on the stated restricted domain. The joined metric supports a conserved real scalar-wave current and a nondegenerate alternating pairing on a two-dimensional represented on-shell wave plane. This is not a maximal spacetime continuation or a global quantum owner: establishing an admissible joined one-particle and Fock representation, physical quantum-state transport and stress, complete terminal free-edge variation, and any further global causal or endpoint classification remain distinct problems.",
+      "frontier": "Paper X v2.0 establishes the earned regular joined classical Einstein–scalar history. Published Paper XI v1.0 establishes its geometric first variation, scoped invariant free-boundary obstruction, regular seam and corner composition conditions, material refinement of Einstein-source equivalence, and local original-mode continuation. Paper XII investigates coupled regional, surface and embedding transmission, physical constraint reduction (including the negative-kinetic surface sector), a complete nondegenerate symplectic phase space and the identity and quantum implementation of the original excitation. Global causal classification and continuation beyond the earned domain remain separate questions.",
       "methods": [
         "Critical radial domains, deficiency indices and Friedrichs selection",
         "Action-derived real-scalar Cauchy/Fock dynamics and local quantum stress",
@@ -1666,17 +1692,20 @@ window.ILC_DATA={
         "Source-preserving Einstein mass transport, two-arrival nonlinear characteristic overlap uniqueness and global physical-past field gluing",
         "Finite-collar complete-action descent, independent metric–scalar derivative transport and sign-flexible local marginal crossing",
         "Source-owned pre-turning characteristic continuation, discriminant transport, and restricted open-collar gluing",
-        "Conserved scalar-wave action current, compact spacelike wave pairing and explicit wall-flux balance"
+        "Conserved scalar-wave action current, compact spacelike wave pairing and explicit wall-flux balance",
+        "Covariant moving-boundary action differentiation, canonical metric/scalar momenta and invariant spherical response gap",
+        "Material stress reconstruction, fixed-geometry junction rigidity and constitutive reference covariance",
+        "Local same-data mode extension, radial current balance and surface Hessian reciprocity"
       ],
       "openQuestions": [
-        "Which operator domains and quantum representations admit a physical one-particle space and unitary Fock transport on the joined classical Einstein–scalar spacetime?",
-        "How does the complete Einstein–scalar action, including interface, Gibbons–Hawking–York and corner terms, behave under admitted free-edge variation on the extended history?",
+        "Which coupled regional and surface dynamics, physical phase-space reduction and positive one-particle structures permit complete symplectic continuation and unitary Fock transport of the original excitation?",
+        "Does the negative-kinetic material scalar sector remain an independent propagating degree of freedom after the coupled gravitational and material constraints are reduced, and what are the corresponding stability conditions?",
         "Which further causal, asymptotic or endpoint structures arise from continuing the source-owned joined history beyond its present domain?",
         "Which regulator, BRST and quantum-master constructions survive the known finite BV obstructions and remain compatible with the extended gravitational history?"
       ],
       "artifacts": [
         {
-          "label": "Schwarzschild Quantum Gravity — Ten-paper series",
+          "label": "Schwarzschild Quantum Gravity — Eleven-paper series",
           "href": "research-relational-quantum-gravity.html",
           "kind": "Series"
         },
@@ -1693,6 +1722,11 @@ window.ILC_DATA={
         {
           "label": "Paper X v2.0 — coherent classical continuation and physical scalar-wave pairing",
           "href": "publication-sqg10.html",
+          "kind": "Publication"
+        },
+        {
+          "label": "Paper XI v1.0 — geometric boundary response and physical continuation",
+          "href": "publication-sqg11.html",
           "kind": "Publication"
         }
       ],
@@ -2007,7 +2041,7 @@ window.ILC_DATA={
       ]
     }
   ],
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "companionPublications": [
     {
       "id": "hfd-go",

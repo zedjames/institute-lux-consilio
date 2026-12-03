@@ -29,7 +29,7 @@ try:
         assert page.locator("#scientific-principles .sy-principles article").count()==9
         assert page.locator("#principles .sy-principles article").count()==6
         assert "preservation of those fundamental structures and relationships that constitute its physical identity" in page.locator("#physical-identity").inner_text()
-        assert page.locator("#scientific-principles article a").count()==17
+        assert page.locator("#scientific-principles article a").count()==20
         assert "broader applicability is itself a subject of research" in page.locator("#scientific-principles").inner_text()
         assert page.locator(".sy-skills article").count()==8
         page.locator(".sy-reference summary").click()

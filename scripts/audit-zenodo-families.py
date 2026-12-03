@@ -8,6 +8,7 @@ import urllib.request
 # The Kinetic record blocks the entire updater; quantum-gravity titles may also
 # have changed between v1 and v2. Read actual Zenodo provenance before pin edits.
 RECORDS = [
+    ("qg-paper-xi-v1", "24794988"),
     ("kinetic-version", "23405911"),
     ("kinetic-reported-concept", "23405912"),
     ("kinetic-paper-ii-first-doi", "23512024"),
@@ -29,6 +30,7 @@ RECORDS = [
 # Check the immutable first-published versions against author-supplied PDFs.
 # Existing record IDs are immutable, so later versions remain independently discoverable.
 PDF_MD5 = {
+    "24794988": "3418a24c672e89d5b1470ff5a0bac232",
     "23545548": "a2ead8799eb8454121aa091034aa32a1",
     "23651438": "81d5c976b82f79f319f7bba9dc1a6ab1",
     "23547074": "2cc2e7a07e3d554d9fbcde8030ba7463",
@@ -62,6 +64,14 @@ for label, record_id in RECORDS:
             raise ValueError("Zenodo PDF checksum differs from author-uploaded file: "+label+" "+actual)
         print("ZENODO_PDF_MD5_MATCH",label,actual,flush=True)
     meta=doc.get("metadata") or {}
+    if label == "qg-paper-xi-v1":
+        if (doc.get("doi") != "10.5281/zenodo.24794988"
+                or not doc.get("conceptdoi")
+                or meta.get("title") != "Geometric Boundary Response and Physical Continuation in a Moving Einstein–Scalar Quantum Sector"
+                or meta.get("publication_date") != "2026-12-03"
+                or str(meta.get("version") or "").lstrip("v") != "1.0"
+                or str(doc.get("status") or "") != "published"):
+            raise ValueError("Paper XI published metadata differs from supplied manuscript")
     if label == "celestial-paper-viii-v1":
         if (doc.get("doi") != "10.5281/zenodo.23651438"
                 or doc.get("conceptdoi") != "10.5281/zenodo.23651437"

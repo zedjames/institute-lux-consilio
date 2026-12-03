@@ -136,7 +136,10 @@
       (hasProvenance?origins.find(x=>x.dataset.inquirySourceFor===selectedPath)?.dataset.inquiryDirectionId:
         "Curated exhibit; source classification in the exhibit"),
       "",
-      "Paper XI research notes are in progress and are not yet a public scholarly publication."
+      "Paper XI, Geometric Boundary Response and Physical Continuation in a Moving Einstein–Scalar Quantum Sector",
+      "https://doi.org/10.5281/zenodo.24794988",
+      "https://instituteluxconsilio.org/publication-sqg11.html",
+      "Paper XII investigates coupled transmission and quantum identity; full quantum transport remains open."
     ].join("\n");
     const mailto="mailto:research@instituteluxconsilio.org?subject="+
       encodeURIComponent(subject)+"&body="+encodeURIComponent(body);
