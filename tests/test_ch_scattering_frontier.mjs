@@ -14,16 +14,16 @@ assert.equal(ch.program_relation,"adjacent_research_stream");
 assert.deepStrictEqual(ch.program_ids,["celestial"]);
 assert.equal(ch.publication_status,"unpublished_direction");
 assert.equal(ch.source_access,"mixed");
-assert.equal(ch.claims.length,11);
-assert.ok(ch.claims.filter(c=>c.evidence==="formal_internal"&&!c.publication_id).length===10,
+assert.equal(ch.claims.length,15);
+assert.ok(ch.claims.filter(c=>c.evidence==="formal_internal"&&!c.publication_id).length===14,
  "CH P9-SA11 wave/scattering claims must retain internal formal standing");
 assert.ok(ch.claims.some(c=>c.id==="CH-D01-C05"&&c.evidence==="published"&&c.publication_id==="gps9"),
  "Published Paper IX must be represented as scoped nonlinear geometry, not scattering");
 assert.equal(ch.obstructions.length,5);
 assert.ok(ch.obstructions.every(o=>o.standing==="formal_internal"));
-assert.equal(ch.obligations.length,9);
-assert.equal(ch.history.at(-1).id,"CH-D01-H0006");
-assert.equal(ch.history.at(-1).event,"obstruction");
+assert.equal(ch.obligations.length,13);
+assert.equal(ch.history.at(-1).id,"CH-D01-H0007");
+assert.equal(ch.history.at(-1).event,"finding");
 assert.ok(ch.history.some(x=>x.id==="CH-D01-H0003"&&x.event==="finding"));
 assert.deepStrictEqual([...ch.history.find(x=>x.id==="CH-D01-H0003").affects].sort(),
  ["overview","foundation","limits","next","claims","obligations","obstructions"].sort());
@@ -37,11 +37,15 @@ assert.ok(ch.claims.find(c=>c.id==="CH-D01-C02").scope.includes("not a no-go the
 assert.ok(ch.claims.find(c=>c.id==="CH-D01-C10").scope.includes("no nonzero finite-dimensional invariant subspace"));
 assert.ok(ch.claims.find(c=>c.id==="CH-D01-C11").scope.includes("No uniform positive energy gap"));
 assert.ok(ch.history.some(e=>e.id==="CH-D01-H0005"&&e.event==="finding"));
+assert.ok(ch.history.some(e=>e.id==="CH-D01-H0006"&&e.event==="obstruction"));
+assert.ok(ch.claims.find(c=>c.id==="CH-D01-C12").scope.includes("Bare kernel"));
+assert.ok(ch.claims.find(c=>c.id==="CH-D01-C13").scope.includes("quartic alone"));
+assert.ok(ch.claims.find(c=>c.id==="CH-D01-C14").scope.includes("remain undecided"));
 const evidence=renderDirectionEvidence(ch,catalog);
 assert.ok(evidence.startsWith('<details class="atlas-program-evidence"'));
 assert.ok(evidence.includes("<summary>Examine the scientific basis and open questions</summary>"));
-assert.equal((evidence.match(/class="atlas-evidence-type"/g)||[]).length,16,
- "Detailed CH disclosure must identify ten internal claims, one published foundation and five obstructions");
+assert.equal((evidence.match(/class="atlas-evidence-type"/g)||[]).length,20,
+ "Detailed CH disclosure must identify fourteen internal claims, one published foundation and five obstructions");
 assert.ok(evidence.includes("source-dependent")&&evidence.includes("released middle-face")&&
  evidence.includes("Cartan flux")&&evidence.includes("Internal formal research"));
 assert.ok(evidence.includes("adjacent research stream"));
