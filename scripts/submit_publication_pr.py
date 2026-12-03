@@ -31,6 +31,9 @@ def submit(lane, repo, run_id, attempt, preview=False):
         raise RuntimeError("Cannot inspect staged changes")
     if subprocess.run(["git", "diff", "--quiet"]).returncode != 0:
         raise RuntimeError("Unstaged tracked changes: candidate is incomplete")
+    unexpected = set(run("git", "ls-files", "--others", "--exclude-standard").splitlines()) - {".zenodo-sync-failures"}
+    if unexpected:
+        raise RuntimeError("Unstaged generated files: " + ", ".join(sorted(unexpected)))
     if staged == 0:
         print("No publication changes to submit.")
         return
