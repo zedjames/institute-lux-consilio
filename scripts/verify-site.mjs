@@ -510,9 +510,9 @@ assert.ok(epcDirectionsMarkup.includes("<!-- ILC_EPC_DIRECTIONS_START -->\n"+
 // RDA-06: Qualified CH scientific progress is visible through a native
 // evidence disclosure without changing CH's scientific identity or paper standing.
 const chDirection=directions.find(d=>d.id==="CH-D01");
-assert.ok(chDirection&&chDirection.claims.length===11&&chDirection.obligations.length===9&&
+assert.ok(chDirection&&chDirection.claims.length===15&&chDirection.obligations.length===13&&
  chDirection.obstructions.length===5,"CH scattering source record missing qualified new results and obligations");
-assert.ok(chDirection.claims.filter(c=>c.evidence==="formal_internal").length===10&&
+assert.ok(chDirection.claims.filter(c=>c.evidence==="formal_internal").length===14&&
  chDirection.claims.some(c=>c.id==="CH-D01-C05"&&c.evidence==="published"&&c.publication_id==="gps9")&&
  chDirection.publication_status==="unpublished_direction",
  "Published geometric Paper IX must support CH while separate kinematic scattering remains internal research");
@@ -886,8 +886,28 @@ for(const r of principleRegistry.relationships){
  const principle=principleRegistry.principles.find(p=>p.id===r.principle_id);
  assert.ok(page.includes('href="'+principle.href+'"'),"Missing article principle link: "+r.id);
 }
+const externalRegistry=JSON.parse(fs.readFileSync("research/scientific-correspondences.json","utf8"));
+assert.equal(externalRegistry.schema_version,1);
+assert.ok(externalRegistry.interfaces.length>=8);
+assert.equal(new Set(externalRegistry.interfaces.map(x=>x.id)).size,externalRegistry.interfaces.length);
+const correspondencePage=fs.readFileSync("what-must-a-celestial-dictionary-preserve.html","utf8");
+const externalStandings=new Set(["scoped_obstruction","proposed_benchmark","active_inquiry","prospective_interface","research_question"]);
+for(const x of externalRegistry.interfaces){
+ assert.match(x.id,/^[A-Z]+-EXT-[0-9]{2,}$/);
+ assert.ok(externalStandings.has(x.standing)&&x.next.length>20&&x.interface.length>15);
+ const source=directions.find(d=>d.id===x.direction_id);
+ assert.ok(source&&x.basis_ids.length>0&&x.basis_ids.every(id=>[...source.claims,...source.obstructions,...source.obligations].some(b=>b.id===id)));
+ assert.ok(x.references.length>0&&x.references.every(u=>u.startsWith("https://doi.org/")));
+ const start=correspondencePage.indexOf('data-interface-id="'+x.id+'"');
+ const end=correspondencePage.indexOf("</article>",start);
+ const card=correspondencePage.slice(start,end);
+ assert.ok(start>=0&&end>start&&card.includes(x.standing.replaceAll("_"," "))&&x.references.every(u=>card.includes('href="'+u+'"')));
+}
+const scatteringInterfaces=fs.readFileSync("when-gravitational-interaction-becomes-scattering.html","utf8");
+for(const id of ["physical-scattering-interfaces","massless-selection","scattering-equivalence","uncut-fock-dynamics"])assert.ok(scatteringInterfaces.includes('id="'+id+'"'));
+assert.ok(scatteringInterfaces.includes("bare source result")&&scatteringInterfaces.includes("deduction is proposed for formalization")&&scatteringInterfaces.includes("square-summable infinite occupation tail"));
 const representationBrief=fs.readFileSync("limits-of-representation.html","utf8");
-for(const id of ["continuum-obstruction","kinetic-obstruction","continuing-inquiry","foundational-significance","scientific-standing"])assert.ok(representationBrief.includes('id="'+id+'"'));
+for(const id of ["continuum-obstruction","kinetic-obstruction","convergence-topology","continuing-inquiry","foundational-significance","scientific-standing"])assert.ok(representationBrief.includes('id="'+id+'"'));
 assert.ok(representationBrief.includes("no uniform positive energy gap")&&representationBrief.includes("no independent replay")&&representationBrief.includes("CH-D01-X04/X05"));
 assert.ok(siteSitemap.includes("limits-of-representation.html"));
 for(const page of ["research.html","research-gaussian-celestial.html","when-gravitational-interaction-becomes-scattering.html","what-must-a-celestial-dictionary-preserve.html","symplocology.html"])assert.ok(fs.readFileSync(page,"utf8").includes("limits-of-representation.html"),"Missing new research discovery link: "+page);
