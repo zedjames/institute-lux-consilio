@@ -855,3 +855,12 @@ assert.ok(chBrief.includes("Original unit-coupling nonidentity")&&chBrief.includ
 assert.ok(siteSitemap.includes("when-gravitational-interaction-becomes-scattering.html"),"CH briefing missing sitemap");
 for(const page of ["research-gaussian-celestial.html","publication-gps9.html","research.html","what-must-a-celestial-dictionary-preserve.html","support/concordia/research/index.html","support/concordia/index.html"])assert.ok(fs.readFileSync(page,"utf8").includes("when-gravitational-interaction-becomes-scattering.html"),"CH briefing missing discovery link: "+page);
 assert.ok(chDirection.claims.find(c=>c.id==="CH-D01-C08").scope.includes("unitarity, nonidentity")&&chDirection.claims.find(c=>c.id==="CH-D01-C09").scope.includes("orthogonal complement"));
+
+// Symplocology is the discipline; Scientific Architecture is its constructive practice.
+const symplocology=fs.readFileSync("symplocology.html","utf8");
+for(const id of ["discipline","origins","orientation","principles","interweaving","architecture","research-practice","competencies","fellowship"])assert.ok(symplocology.includes('id="'+id+'"'),"Missing Symplocology section "+id);
+assert.ok(symplocology.includes("The science of interwoven structures.")&&symplocology.includes("A scientist specializing in the discovery, construction and integration")&&symplocology.includes("Scientific Architecture is the constructive practice")&&symplocology.includes("An emerging scientific specialization")&&symplocology.includes("Fellowship applications are not open."));
+assert.ok(siteSitemap.includes("symplocology.html"),"Symplocology declaration missing sitemap");
+for(const page of ["index.html","institute.html","methods.html","research.html","concordia/index.html","concordia/runtime/index.html","collaborate.html","support/index.html","support/fellowships/index.html"])assert.ok(fs.readFileSync(page,"utf8").includes('href="symplocology.html"'),"Symplocology discovery link missing: "+page);
+assert.ok(fs.readFileSync("institute.html","utf8").includes("Founder &amp; Lead Symplocist"));
+for(const page of ["collaborate.html","concordia/runtime/index.html","support/fellowships/index.html","support/concordia/index.html"])assert.ok(fs.readFileSync(page,"utf8").includes("ILC Fellowship in Symplocology"),"Fellowship identity missing: "+page);
