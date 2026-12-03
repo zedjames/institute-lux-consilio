@@ -1,6 +1,6 @@
 {
   "schema": "ilc-scholarly-catalog/v1",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "editor": "Institute Lux Consilio",
   "purpose": "Canonical public scholarly index for cross-disciplinary research programs, publications, and notes.",
   "provenance": "The scholarly catalog preserves original authorship, DOI identifiers, archival links, and source provenance for each publication.",
@@ -168,6 +168,31 @@
     }
   ],
   "publications": [
+    {
+      "id": "sqg11",
+      "date": "2026-12-03",
+      "seriesId": "schwarzschild-qg",
+      "series": "Schwarzschild Quantum Gravity",
+      "order": 11,
+      "title": "Geometric Boundary Response and Physical Continuation in a Moving Einstein–Scalar Quantum Sector",
+      "subtitle": "Covariant action, material response classification, and invariant free-boundary obstruction",
+      "doi": "10.5281/zenodo.24794988",
+      "conceptDoi": "10.5281/zenodo.24794987",
+      "summary": "Paper XI v1.0 determines the boundary variation of the two-region Einstein–real-scalar history continued through a finite positive-radius marginal event in Paper X. The geometrically normalized moving action has a positive first shortening coefficient on the selected phase-zero, clock-zero positive-mass branch; a relative four-axis differential retains graph, clock, metric and scalar responses. Independent free scalar and induced-metric traces obstruct stationarity on the specified regular cuts, with a uniform spherical response gap, while matched regular seams cancel and fixed-cut action additivity depends on corner data. On the expanding material branch, fixed constitutive stress reconstructs the scalar value, distinguishes admitted coherent constant-shift means with equal Einstein sources, and excludes nonzero shifts at fixed geometry. Original indexed scalar modes admit local same-data extensions, common symplectic current limits and surface Hessian reciprocity. Coupled transmission, physical constraint reduction including the negative-kinetic surface sector, complete symplectic continuation and quantum implementation remain Paper XII questions.",
+      "program": "qg",
+      "domains": [
+        "Quantum gravity",
+        "Mathematical physics"
+      ],
+      "themes": [
+        "boundary",
+        "identity",
+        "continuation"
+      ],
+      "version": "1.0",
+      "pdf": "https://zenodo.org/api/records/24794988/files/Geometric%20Boundary%20Response%20and%20Physical%20Continuation%20in%20a%20Moving%20Einstein-Scalar%20Quantum%20Sector%20v1.0.pdf/content",
+      "pdfSha256": "4891d9bcd60e682de8c85961e63933bedf3e65c03ed6691c7e56aeddfe3ffb51"
+    },
     {
       "id": "hfd8",
       "date": "2026-11-27",
