@@ -40,7 +40,7 @@ try:
         page.locator("#discipline").screenshot(path=str(out/"definitions.png"))
         page.locator("#fellowship a[href='support/fellowships/']").click()
         assert page.locator("h1").inner_text()=="ILC Fellowship in Symplocology"
-        assert "Applications are not open" in page.locator("#program").inner_text()
+        assert "applications are not open" in page.locator("#program").inner_text().casefold()
         assert page.locator("#journey .support-steps article").count()==7
         assert page.locator("#capacities .pathway-grid article").count()==4
         assert page.locator("#evaluation .pathway-grid article").count()==6
