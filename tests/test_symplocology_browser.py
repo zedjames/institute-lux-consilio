@@ -54,6 +54,11 @@ try:
         page.screenshot(path=str(out/"fellowship-mobile.png"))
         page.goto(origin+"institute.html", wait_until="domcontentloaded")
         assert "Founder & Lead Symplocist" in page.locator("#scientific-leadership").inner_text()
+        portrait=page.locator("#scientific-leadership img")
+        portrait.scroll_into_view_if_needed()
+        page.wait_for_function("document.querySelector(\'#scientific-leadership img\').naturalWidth === 320")
+        page.set_viewport_size({"width":1440,"height":950})
+        page.locator("#scientific-leadership").screenshot(path=str(out/"scientific-leadership.png"))
         assert not errors, errors
         browser.close()
 finally:
