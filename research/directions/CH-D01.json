@@ -7,11 +7,11 @@
     "celestial"
   ],
   "program_relation": "adjacent_research_stream",
-  "overview": "How does the original gravitational action generate asymptotic quantum scattering, and which additional nonlinear gravitational relationships survive in that scattering? The original affine and nonlinear reduced interaction routes now have actual wave comparisons on a common completed one/pair carrier.",
+  "overview": "How does the original gravitational action generate asymptotic quantum scattering, and which additional nonlinear gravitational relationships survive in that scattering? The original affine and nonlinear reduced interaction routes now have actual wave comparisons on a common completed one/pair carrier. Two new obstructions identify the representational capacity required for a continuum interaction and the information required for kinetic reconstruction.",
   "question": "Which aspects of action-derived nonlinear gravitational interactions survive into asymptotic scattering, and what further constraint and boundary structures establish a fully physical celestial scattering system?",
-  "foundation": "Published Paper IX establishes the local nonlinear metric-response geometry derived from the same boundary-completed regulated gravitational action: the finite radiative packet observation has 21 new quadratic and 56 new cubic quotient directions, while a specified common Schwartz-profile observation achieves complete observed nonlinear response closure at second order. In parallel, the developing internal P9-SA11 scattering investigation constructs source-linked W6 one-particle and CH24 Bose-pair kinematic evolution, source-derived incoming/outgoing wave operators and a unitary kinematic comparison, with nonidentity proved for a small-coupling family. The December 2 internal research establishes a source-calibrated nonlinear reduced cubic/contact block, one/pair wave isometries, and whole-Fock wave isometries for its exact zero extension. The original unit-coupling comparison preserves every measurable free-energy event.",
-  "limits": "Paper IX proves source-specific nonlinear gravitational reconstruction and boundary geometry in a prescribed finite regulator; it does not establish a physical S-matrix. The separately developing P9-SA11 kinematic nonidentity result concerns sufficiently small positive real couplings, with the original unit-coupling claim open. The nonlinear future-frame W6 readback obstruction and the original released-boundary variation require an enlarged action-derived physical carrier, appropriate Euler/Cartan flux, and coupled Bose-pair/gauge/BRST preservation before physical or celestial scattering amplitudes can be inferred. The new reduced comparison is contractive; its completeness, unitarity, nonidentity and relation to the original comparison remain open. The ambient zero extension interacts only on the one/pair image. Full all-sector action interaction, on-shell amplitudes and celestial realization remain open.",
-  "next": "Compare the original and nonlinear reduced source interactions and scattering operators on the common carrier. Complete reduced wave ranges and unitarity, resolve the original unit-coupling nonidentity question and normalize same-energy transition matrix elements. Continue the source-derived phase space, Euler/Cartan flux, all-sector Bose interaction, physical gauge/BRST domain preservation, spacetime covariance and celestial transform eligibility.",
+  "foundation": "Published Paper IX establishes the local nonlinear metric-response geometry derived from the same boundary-completed regulated gravitational action: the finite radiative packet observation has 21 new quadratic and 56 new cubic quotient directions, while a specified common Schwartz-profile observation achieves complete observed nonlinear response closure at second order. In parallel, the developing internal P9-SA11 scattering investigation constructs source-linked W6 one-particle and CH24 Bose-pair kinematic evolution, source-derived incoming/outgoing wave operators and a unitary kinematic comparison, with nonidentity proved for a small-coupling family. The December 2 internal research establishes a source-calibrated nonlinear reduced cubic/contact block, one/pair wave isometries, and whole-Fock wave isometries for its exact zero extension. The original unit-coupling comparison preserves every measurable free-energy event. December 3 internal SA12 research establishes a fixed finite output-bank translation-covariance obstruction and exact local nonidentifiability of radiative kinetic charge from the retained action, metric and six-boundary data.",
+  "limits": "Paper IX proves source-specific nonlinear gravitational reconstruction and boundary geometry in a prescribed finite regulator; it does not establish a physical S-matrix. The separately developing P9-SA11 kinematic nonidentity result concerns sufficiently small positive real couplings, with the original unit-coupling claim open. The nonlinear future-frame W6 readback obstruction and the original released-boundary variation require an enlarged action-derived physical carrier, appropriate Euler/Cartan flux, and coupled Bose-pair/gauge/BRST preservation before physical or celestial scattering amplitudes can be inferred. The new reduced comparison is contractive; its completeness, unitarity, nonidentity and relation to the original comparison remain open. The ambient zero extension interacts only on the one/pair image. Full all-sector action interaction, on-shell amplitudes and celestial realization remain open. The fixed-bank limit obstruction is conditional on the declared convergence and physical translation representation; the kinetic obstruction concerns the specified finite observation map and energy domain. Neither excludes enlarged representations or independent kinetic data.",
+  "next": "Compare the original and nonlinear reduced source interactions and scattering operators on the common carrier. Complete reduced wave ranges and unitarity, resolve the original unit-coupling nonidentity question and normalize same-energy transition matrix elements. Continue the source-derived phase space, Euler/Cartan flux, all-sector Bose interaction, physical gauge/BRST domain preservation, spacetime covariance and celestial transform eligibility. Develop a source-derived expanding packet bank or unprojected continuum interaction and independent action-consistent kinetic provenance.",
   "claims": [
     {
       "id": "CH-D01-C01",
@@ -67,6 +67,18 @@
       "statement": "The exact isometric zero extension of the reduced block has incoming and outgoing strong-limit wave isometries on every state of the completed radiative Fock space.",
       "evidence": "formal_internal",
       "scope": "The interaction vanishes on the orthogonal complement of the embedded one/pair carrier, whose free evolution is preserved. The whole-Fock comparison is contractive and commutes with the free time group. This is not a full action-derived all-occupation-sector interaction."
+    },
+    {
+      "id": "CH-D01-C10",
+      "statement": "A strongly convergent family of cubic interaction maps with range in the same fixed finite-dimensional output bank has zero limit if that limit intertwines the declared continuous physical spatial translations.",
+      "evidence": "formal_internal",
+      "scope": "Fixed common closed finite-dimensional output space, the established strong convergence conditions and the actual one-graviton translation representation with no nonzero finite-dimensional invariant subspace. The statement excludes a nonzero covariant limit in that bank, not a continuum interaction on an enlarged carrier."
+    },
+    {
+      "id": "CH-D01-C11",
+      "statement": "For every positive radius around the source center in the declared energy domain there is a nonzero radiative state with exactly the same original mixed action value, finite metric readback and six-boundary coordinates as the center, but strictly positive radiative kinetic charge.",
+      "evidence": "formal_internal",
+      "scope": "The specified source observation map and norm on the declared energy domain; no reconstruction function of those data alone can recover the kinetic charge, even locally. No uniform positive energy gap or computed waveform is asserted."
     }
   ],
   "obligations": [
@@ -97,6 +109,14 @@
     {
       "id": "CH-D01-O07",
       "question": "Complete the source-normalized stationary same-energy wave transition identity; distinguish a nonzero off-shell finite transition from actual nonidentity of the original unit-coupling scattering operator."
+    },
+    {
+      "id": "CH-D01-O08",
+      "question": "Construct a source-derived expanding packet bank or unprojected continuum interaction and establish its convergence, domain and spatial translation covariance."
+    },
+    {
+      "id": "CH-D01-O09",
+      "question": "Identify independent source-justified kinetic information and establish its compatibility with action-derived geometry, dynamics and physical constraints."
     }
   ],
   "obstructions": [
@@ -113,6 +133,16 @@
     {
       "id": "CH-D01-X03",
       "summary": "The nonlinear reduced cubic and contact share a nonzero invisible coherent pair. The finite readback-synthesized interaction has a common nontrivial kernel on that coherent class; this does not establish scattering equality or a full physical obstruction.",
+      "standing": "formal_internal"
+    },
+    {
+      "id": "CH-D01-X04",
+      "summary": "A fixed finite output bank cannot support a nonzero strong-limit cubic intertwining the actual continuous spatial translations, because the physical output representation has no nonzero finite-dimensional invariant subspace.",
+      "standing": "formal_internal"
+    },
+    {
+      "id": "CH-D01-X05",
+      "summary": "The original mixed action value, finite metric readback and six-boundary coordinate have a fiber through the source center containing arbitrarily nearby nonzero radiative states of positive kinetic charge. The charge does not factor through these observations.",
       "standing": "formal_internal"
     }
   ],
@@ -181,6 +211,21 @@
       "affects": [
         "overview",
         "question",
+        "foundation",
+        "limits",
+        "next",
+        "claims",
+        "obligations",
+        "obstructions"
+      ]
+    },
+    {
+      "id": "CH-D01-H0006",
+      "date": "2026-12-03",
+      "event": "obstruction",
+      "summary": "Registered the SA12 fixed-bank translation-covariance obstruction and exact local kinetic nonidentifiability. These scoped internal theorem results redirect the continuum and kinetic reconstruction inquiries; the physical scattering and enlarged source construction remain open.",
+      "affects": [
+        "overview",
         "foundation",
         "limits",
         "next",
