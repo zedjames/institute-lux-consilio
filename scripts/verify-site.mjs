@@ -266,6 +266,9 @@ for(const phrase of ["Objects, relationships, and physical exchange",
  assert.ok(methodsContent.includes(phrase),"ILC Methods page omitted foundational research rationale: "+phrase);
 }
 const healthInquiryHtml=fs.readFileSync(inquiryProgramPages.health,"utf8");
+assert.ok(healthInquiryHtml.includes('id="health-program-content"')&&!healthInquiryHtml.includes('id="program-detail"'),"Health must retain its static curated content");
+assert.ok(!/<script src="assets\/data\/research\.js/.test(healthInquiryHtml),"Health must not load the legacy client catalog");
+assert.ok(healthInquiryHtml.includes("Published papers I–VIII")&&healthInquiryHtml.includes("Download complete series (ZIP)")&&healthInquiryHtml.includes('id="health-go-companion"'),"Preserve Health's publication sequence, download and companion research");
 const healthInquiryStart="<!-- ILC_HEALTH_INQUIRY_START -->",healthInquiryEnd="<!-- ILC_HEALTH_INQUIRY_END -->";
 const hi=healthInquiryHtml.indexOf(healthInquiryStart),hj=healthInquiryHtml.indexOf(healthInquiryEnd,hi+healthInquiryStart.length);
 assert.ok(hi>=0&&hj>hi,"Health inquiry must remain regenerable");
