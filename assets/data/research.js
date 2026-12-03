@@ -83,7 +83,7 @@ window.ILC_DATA={
       "id": "schwarzschild-qg",
       "label": "Schwarzschild Quantum Gravity",
       "domain": "Quantum gravity",
-      "description": "A quantum scalar excitation is followed through increasingly demanding mathematical and physical constraints. Papers I–X develop Schwarzschild quantum dynamics, Einstein–real-scalar sourcing, BV and BRST structures, relational gravitational identity, a moving material interface and a regular joined classical history. Paper XI derives the moving action response, invariant free-boundary obstruction, material reconstruction and local original-mode continuation. Coupled transmission and full quantum identity are the Paper XII frontier.",
+      "description": "A quantum scalar excitation is followed through a hierarchy of increasingly demanding mathematical and physical constraints, with each stage establishing what survives, what changes, what becomes identifiable, and what encounters an obstruction. Papers I–X develop Schwarzschild quantum dynamics, Einstein–real-scalar sourcing, BV and BRST structures, relational gravitational identity, a moving material interface and a regular joined classical history. Paper XI derives the moving action response, invariant free-boundary obstruction, material reconstruction and local original-mode continuation. Coupled transmission and full quantum identity are the Paper XII frontier.",
       "status": "Current published sequence: 11 papers",
       "publishedCount": 11
     },
