@@ -204,26 +204,38 @@
       "id": "2026-development-baseline",
       "route": "support/stewardship/2026-baseline/",
       "title": "Scientific Discovery and Institutional Development — 2026 Baseline",
-      "period": "Snapshot as of November 28, 2026",
+      "period": "Revised snapshot as of December 3, 2026",
       "type": "Public-record development baseline; not an annual financial or audited impact report",
-      "sourceRevision": "f384f4b9987a3c641fba3dff9c53790eb81a8c69",
+      "sourceRevision": "216a313996734c0f9c180de821e5fa0f16b925de",
       "catalog": {
-        "researchRecords": 41,
+        "researchRecords": 42,
         "companionRecords": 1,
         "translationRecords": 7,
         "programs": 7,
         "emergingPrograms": 1,
         "celestialPapers": 9,
-        "directions": 5
+        "qgPapers": 11,
+        "directions": 6,
+        "foundationalPrinciples": 9,
+        "principleRelationships": 12,
+        "externalInterfaces": 8
       },
       "inventory": {
-        "date": "2026-10-17",
-        "commit": "b0054d4773b4e76a6efce3e0b998494bb770678a",
-        "files": 44808,
-        "lines": 18935259,
-        "theorems": 888350,
-        "lemmas": 4718,
-        "fullLeanBuildRun": false
+        "date": "2026-11-28",
+        "commit": "b45107337ee47bc293d59773dc9551bb928aeec9",
+        "branch": "research/hfd-bmc-epc-path-01",
+        "files": 77411,
+        "lines": 22430871,
+        "nonblankLines": 20683539,
+        "theorems": 976144,
+        "lemmas": 4816,
+        "theoremsAndLemmas": 980960,
+        "sourceBytes": 1701264577,
+        "tracked": true,
+        "localMainLeanTreeIdentical": true,
+        "fullLeanBuildRun": true,
+        "fullLeanBuildPassed": true,
+        "buildEvidence": "Institution-reported full-repository green build; independent build log not supplied."
       },
       "runtime": {
         "status": "Alpha Testing",
@@ -236,6 +248,58 @@
         "Independent closed-beta participation, completed external inquiries and accepted participant contributions",
         "Fellowship admissions, cohort sizes, funding commitments and stipends",
         "Independent platform-wide reproducibility or measured improvements in research productivity"
+      ],
+      "revisionHistory": [
+        {
+          "period": "Snapshot as of November 28, 2026",
+          "sourceRevision": "f384f4b9987a3c641fba3dff9c53790eb81a8c69",
+          "editionRevision": "216a313996734c0f9c180de821e5fa0f16b925de",
+          "catalog": {
+            "researchRecords": 41,
+            "companionRecords": 1,
+            "translationRecords": 7,
+            "programs": 7,
+            "emergingPrograms": 1,
+            "celestialPapers": 9,
+            "directions": 5
+          },
+          "inventory": {
+            "date": "2026-10-17",
+            "commit": "b0054d4773b4e76a6efce3e0b998494bb770678a",
+            "files": 44808,
+            "lines": 18935259,
+            "theorems": 888350,
+            "lemmas": 4718,
+            "fullLeanBuildRun": false
+          },
+          "summary": "Original baseline retained at its published source; the revised edition updates the portfolio, formal census and scientific capacity indicators."
+        }
+      ],
+      "scientificDevelopments": [
+        {
+          "title": "Schwarzschild Quantum Gravity · Paper XI",
+          "description": "The eleven-paper series now establishes the moving Einstein–scalar action response, scoped invariant free-boundary obstruction, material reconstruction and local same-data continuation of original indexed scalar modes. Coupled transmission and complete quantum identity remain Paper XII inquiries.",
+          "href": "publication-sqg11.html",
+          "label": "Published Paper XI"
+        },
+        {
+          "title": "Celestial holography and scattering",
+          "description": "The developing CH investigation records source-derived scattering comparisons, continuum and kinetic reconstruction obstructions, and the mathematical interfaces with wider celestial holography. Full physical continuum scattering and celestial amplitude construction remain open.",
+          "href": "when-gravitational-interaction-becomes-scattering.html",
+          "label": "CH scientific exhibit"
+        },
+        {
+          "title": "Foundational scientific principles",
+          "description": "Nine developing principles are linked to twelve qualified scientific relationships. The register distinguishes scoped realizations and illustrations from proposed tests and motivations; it is not a count of universal physical laws.",
+          "href": "symplocology.html",
+          "label": "Symplocology"
+        },
+        {
+          "title": "External scientific correspondences",
+          "description": "Eight registered research interfaces connect CH source-side findings and open obligations to external literature and next mathematical questions. Registration does not imply collaboration, external endorsement or a completed mathematical bridge.",
+          "href": "what-must-a-celestial-dictionary-preserve.html#scientific-correspondences",
+          "label": "Scientific correspondences"
+        }
       ]
     }
   ]
