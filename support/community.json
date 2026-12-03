@@ -2,13 +2,14 @@
   "version": 1,
   "fellowship": {
     "route": "support/fellowships/",
-    "title": "Concordia Scientific Discovery Fellowship",
+    "title": "ILC Fellowship in Symplocology",
     "status": "In development · Applications are not open",
     "intro": [
-      "The future Concordia Scientific Discovery Fellowship is intended to enable researchers to pursue original scientific questions within an interconnected mathematical environment. The intellectual direction belongs to the fellow. Concordia’s formal constructions, research histories, counterexamples and qualified dependencies would provide resources for continuing inquiry.",
-      "The proposed program will explore how researchers can inherit existing scientific capacity, develop their mathematical expertise and contribute new, appropriately qualified discoveries. Launch, participation arrangements, eligibility, duration and funding depend on institutional resources, program design and Runtime qualification."
+      "The ILC Fellowship in Symplocology is a developing research initiative intended to cultivate scientists specializing in the discovery, construction and integration of the fundamental structures and relationships through which natural phenomena become intelligible.",
+      "Fellows would pursue original scientific questions within Concordia's interconnected mathematical environment, drawing upon established constructions and developing the additional mathematics, physical understanding and empirical relationships required by their investigations. The intellectual direction of each inquiry belongs to the researcher; its scientific standing develops through evidence, mathematical validity, physical relevance and appropriate independent examination.",
+      "The fellowship is intended to support both scientific discovery and the development of its participants as Symplocists. Launch, participation arrangements, eligibility, duration and funding depend on institutional resources, program design and Runtime qualification. No accredited academic or professional qualification is announced."
     ],
-    "participants": "The intended audience includes researchers in mathematics, physics, computational science, biological organization, engineering and measurement science, including early-career researchers and qualified graduate students. Final eligibility, selection and support arrangements will be published only when approved.",
+    "participants": "The intended audience includes established scientists, early-career researchers and suitably qualified graduate researchers in mathematics, physics, computational science, biological organization, engineering, measurement science and other relevant fields. The scientific potential of a proposed inquiry and the researcher's capacity to develop its mathematical and evidentiary foundations would inform the selection process. Final eligibility, selection and support arrangements will be published only when approved.",
     "components": [
       [
         "Researcher-directed inquiry",
@@ -37,23 +38,79 @@
     ],
     "phases": [
       [
-        "Define the question",
-        "Agree on a feasible scientific scope and the source materials needed to begin."
+        "Scientific conception",
+        "Formulate a fundamental question and establish its significance and feasible scope."
       ],
       [
-        "Inherit and examine",
-        "Reconstruct representative results or examine their evidence and established boundaries."
+        "Scientific inheritance",
+        "Examine relevant mathematical, physical and empirical knowledge within authorized Concordia access and the wider scientific record."
       ],
       [
-        "Develop the inquiry",
-        "Investigate a construction, extension, obstruction or qualified cross-program relationship."
+        "Structural investigation",
+        "Identify relationships, missing interfaces, assumptions and scientific boundaries."
       ],
       [
-        "Review and retain",
-        "Submit results and evidence for appropriate review. Record what is established, what remains open and what may be reusable."
+        "Original construction",
+        "Develop new mathematics, physical models, measurement methods or precise obstructions."
+      ],
+      [
+        "Scientific examination",
+        "Establish evidentiary standing through appropriate verification and specialist review."
+      ],
+      [
+        "Scientific contribution",
+        "Document qualified findings, mathematical constructions and research history for further inquiry."
+      ],
+      [
+        "Continuing development",
+        "Pursue the questions made possible by the accumulated knowledge."
       ]
     ],
-    "contribution": "The proposed pathway begins with a scientific question or contribution submitted through the research mailbox. A prospective arrangement would identify provenance, authorship, access, publication and intellectual property conditions before source work begins. A result would be considered for admission only after its mathematical scope, dependencies, evidence and applicable permissions are examined. This description does not establish automatic intake or admission."
+    "contribution": "The proposed pathway begins with a scientific question or contribution submitted through the research mailbox. A prospective arrangement would identify provenance, authorship, access, publication and intellectual property conditions before source work begins. A result would be considered for admission only after its mathematical scope, dependencies, evidence and applicable permissions are examined. This description does not establish automatic intake or admission.",
+    "capacities": [
+      [
+        "Discernment",
+        "Recognize significant underlying structures and relationships."
+      ],
+      [
+        "Construction",
+        "Develop the mathematics and scientific frameworks necessary to investigate them."
+      ],
+      [
+        "Judgment",
+        "Establish the validity, limitations and scientific authority of the resulting knowledge."
+      ],
+      [
+        "Continuity",
+        "Preserve the construction so future investigations can legitimately inherit it."
+      ]
+    ],
+    "evaluation": [
+      [
+        "Scientific conception",
+        "Significance and coherence of the research question."
+      ],
+      [
+        "Structural understanding",
+        "Quality of relationships identified and investigated."
+      ],
+      [
+        "Mathematical development",
+        "Validity and depth of new constructions."
+      ],
+      [
+        "Evidentiary integrity",
+        "Clarity of assumptions, results, limits and supporting evidence."
+      ],
+      [
+        "Scientific contribution",
+        "Knowledge made available through the investigation, including precise negative findings."
+      ],
+      [
+        "Continuing capacity",
+        "Opportunities for further inquiry created by the work."
+      ]
+    ]
   },
   "reporting": {
     "route": "support/stewardship/",

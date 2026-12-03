@@ -855,3 +855,18 @@ assert.ok(chBrief.includes("Original unit-coupling nonidentity")&&chBrief.includ
 assert.ok(siteSitemap.includes("when-gravitational-interaction-becomes-scattering.html"),"CH briefing missing sitemap");
 for(const page of ["research-gaussian-celestial.html","publication-gps9.html","research.html","what-must-a-celestial-dictionary-preserve.html","support/concordia/research/index.html","support/concordia/index.html"])assert.ok(fs.readFileSync(page,"utf8").includes("when-gravitational-interaction-becomes-scattering.html"),"CH briefing missing discovery link: "+page);
 assert.ok(chDirection.claims.find(c=>c.id==="CH-D01-C08").scope.includes("unitarity, nonidentity")&&chDirection.claims.find(c=>c.id==="CH-D01-C09").scope.includes("orthogonal complement"));
+
+// Symplocology is the discipline; Symplectic Architecture is its constructive practice.
+const symplocology=fs.readFileSync("symplocology.html","utf8");
+for(const id of ["discipline","origins","orientation","scientific-principles","principles","interweaving","architecture","research-practice","competencies","fellowship","physical-identity","relational-constitution","dynamical-maintenance","lawful-interweaving","conditioned-emergence","relational-distinguishability","physical-continuation","prospective-capacity"])assert.ok(symplocology.includes('id="'+id+'"'),"Missing Symplocology section "+id);
+assert.ok(symplocology.includes("The science of interwoven structures.")&&symplocology.includes("A scientist specializing in the discovery, construction and integration")&&symplocology.includes("Symplectic Architecture is the constructive practice")&&symplocology.includes("An emerging scientific specialization")&&symplocology.includes("Fellowship applications are not open."));
+assert.ok(siteSitemap.includes("symplocology.html"),"Symplocology declaration missing sitemap");
+for(const page of ["index.html","institute.html","methods.html","research.html","concordia/index.html","concordia/runtime/index.html","collaborate.html","support/index.html","support/concordia/index.html","support/fellowships/index.html"])assert.ok(fs.readFileSync(page,"utf8").includes('href="symplocology.html"'),"Symplocology discovery link missing: "+page);
+assert.ok(fs.readFileSync("institute.html","utf8").includes("Founder &amp; Lead Symplocist"));
+for(const page of ["collaborate.html","concordia/runtime/index.html","support/fellowships/index.html","support/concordia/index.html"])assert.ok(fs.readFileSync(page,"utf8").includes("ILC Fellowship in Symplocology"),"Fellowship identity missing: "+page);
+
+assert.ok(symplocology.includes("closed, nondegenerate two-form"),"Distinguish institutional and mathematical meanings of symplectic");
+assert.ok(symplocology.includes("The persistence of a physical entity through transformation may be characterized not by the invariance of its individual configuration, but by the preservation of those fundamental structures and relationships that constitute its physical identity.")&&symplocology.includes("Their broader applicability is itself a subject of research")&&symplocology.includes("Principles of scientific practice"),"Preserve foundational statement, scientific scope and practice distinction");
+const leadershipMarkup=fs.readFileSync("institute.html","utf8");
+assert.ok(leadershipMarkup.includes('src="assets/img/zed-james-portrait.webp"')&&fs.existsSync("assets/img/zed-james-portrait.webp"),"Leadership portrait missing");
+for(const p of ["index.html","institute.html","methods.html","research.html","concordia/index.html","symplocology.html"])assert.ok(fs.readFileSync(p,"utf8").includes("Symplectic Architecture")&&!fs.readFileSync(p,"utf8").includes("Scientific Architecture"),"Institutional architecture terminology out of sync: "+p);

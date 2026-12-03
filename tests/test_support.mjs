@@ -22,6 +22,11 @@ for(const route of routes){
 }
 assert.equal(demo.exhibit.records.length,9);
 assert.equal(community.fellowship.status,"In development · Applications are not open");
+assert.equal(community.fellowship.title,"ILC Fellowship in Symplocology");
+assert.equal(community.fellowship.phases.length,7);
+assert.equal(community.fellowship.capacities.length,4);
+assert.equal(community.fellowship.evaluation.length,6);
+assert.equal(shared.participationRoutes.find(x=>x.path==="support/fellowships/").title,community.fellowship.title);
 assert.ok(sourceMap.get("support/fellowships/index.html").includes("not applications, selections or beta invitations"));
 assert.ok(sourceMap.get("support/stewardship/index.html").includes("not numerical targets or achieved outcomes"));
 for(const r of community.reports){
