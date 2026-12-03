@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "policy": "External literature supplies context and mathematical benchmarks. No collaboration, endorsement, established cross-program bridge, or priority claim is implied. Standing qualifies the ILC interface, not the external publication.",
+  "interfaces": [
+    {
+      "id": "CH-EXT-01",
+      "date": "2026-12-03",
+      "direction_id": "CH-D01",
+      "topic": "Momentum conservation",
+      "references": [
+        "https://doi.org/10.1103/PhysRevD.96.065026"
+      ],
+      "basis_ids": [
+        "CH-D01-X04",
+        "CH-D01-O08"
+      ],
+      "standing": "scoped_obstruction",
+      "interface": "Fixed-bank covariance obstruction",
+      "next": "Construct nonzero continuum interaction with full momentum covariance."
+    },
+    {
+      "id": "CH-EXT-02",
+      "date": "2026-12-03",
+      "direction_id": "CH-D01",
+      "topic": "Three-point and connected four-point scattering",
+      "references": [
+        "https://doi.org/10.1103/PhysRevD.96.065026"
+      ],
+      "basis_ids": [
+        "CH-D01-C12",
+        "CH-D01-O11"
+      ],
+      "standing": "proposed_benchmark",
+      "interface": "Exact bare low-energy cubic; proposed massless spectral selection",
+      "next": "Establish ordinary Hilbert-sector selection and source-derived exchange/contact amplitude."
+    },
+    {
+      "id": "CH-EXT-03",
+      "date": "2026-12-03",
+      "direction_id": "CH-D01",
+      "topic": "Scattering equivalence",
+      "references": [
+        "https://doi.org/10.1103/PhysRev.117.1590"
+      ],
+      "basis_ids": [
+        "CH-D01-O06"
+      ],
+      "standing": "active_inquiry",
+      "interface": "Affine and reduced wave comparisons",
+      "next": "Test domain-compatible asymptotically trivial unitary equivalence or a separating witness."
+    },
+    {
+      "id": "CH-EXT-04",
+      "date": "2026-12-03",
+      "direction_id": "CH-D01",
+      "topic": "Multiparticle celestial OPE and correlation functions",
+      "references": [
+        "https://doi.org/10.1007/JHEP08(2025)091",
+        "https://doi.org/10.1007/JHEP07(2025)178",
+        "https://doi.org/10.1103/PhysRevLett.133.241601"
+      ],
+      "basis_ids": [
+        "CH-D01-C15",
+        "CH-D01-O13"
+      ],
+      "standing": "prospective_interface",
+      "interface": "Faithful Bose-state and covariance-observable source representation",
+      "next": "Derive both celestial transformations and test recoverability from the operator algebra or correlators."
+    },
+    {
+      "id": "CH-EXT-05",
+      "date": "2026-12-03",
+      "direction_id": "CH-D01",
+      "topic": "Celestial bootstrap",
+      "references": [
+        "https://doi.org/10.1103/PhysRevD.111.025017"
+      ],
+      "basis_ids": [
+        "CH-D01-C13",
+        "CH-D01-C14",
+        "CH-D01-O12"
+      ],
+      "standing": "active_inquiry",
+      "interface": "Uncut generator and deficiency equations",
+      "next": "Establish physical wave operators and scattering unitarity before testing partial-wave identities."
+    },
+    {
+      "id": "CH-EXT-06",
+      "date": "2026-12-03",
+      "direction_id": "CH-D01",
+      "topic": "Canonical gravity and boundary flux",
+      "references": [
+        "https://doi.org/10.1103/qv17-ks32"
+      ],
+      "basis_ids": [
+        "CH-D01-C02",
+        "CH-D01-O01"
+      ],
+      "standing": "prospective_interface",
+      "interface": "Source-derived local boundary Cartan geometry",
+      "next": "Complete constraint propagation and identify continuum flux and charge structures."
+    },
+    {
+      "id": "CH-EXT-07",
+      "date": "2026-12-03",
+      "direction_id": "CH-D01",
+      "topic": "Infrared scattering",
+      "references": [
+        "https://doi.org/10.1007/JHEP11(2026)084"
+      ],
+      "basis_ids": [
+        "CH-D01-X04",
+        "CH-D01-X05",
+        "CH-D01-O04"
+      ],
+      "standing": "research_question",
+      "interface": "Representational requirements for source scattering",
+      "next": "Test ordinary Fock adequacy, modified asymptotics and boundary degrees of freedom; no infrared theorem claimed."
+    },
+    {
+      "id": "CH-EXT-08",
+      "date": "2026-12-03",
+      "direction_id": "CH-D01",
+      "topic": "Celestial topology and convergence",
+      "references": [
+        "https://doi.org/10.1007/JHEP07(2024)120",
+        "https://doi.org/10.1007/JHEP09(2026)049"
+      ],
+      "basis_ids": [
+        "CH-D01-X04",
+        "CH-D01-O10"
+      ],
+      "standing": "prospective_interface",
+      "interface": "Fixed-bank obstruction and proposed compactness extension; earlier strict interaction topology",
+      "next": "Compare test spaces and regular-amplitude prescription under source-specific convergence hypotheses."
+    }
+  ]
+}

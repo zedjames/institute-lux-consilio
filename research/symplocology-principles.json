@@ -83,6 +83,42 @@
       "kind": "motivates",
       "href": "limits-of-representation.html#kinetic-obstruction",
       "scope": "Informational adequacy through constancy of a target on observation fibers."
+    },
+    {
+      "id": "SY-R0006",
+      "date": "2026-12-03",
+      "principle_id": "SY-P01",
+      "basis_id": "CH-D01-O06",
+      "kind": "tests",
+      "href": "when-gravitational-interaction-becomes-scattering.html#scattering-equivalence",
+      "scope": "Test equivalence of affine and nonlinear reduced scattering comparisons without inferring full physical identity."
+    },
+    {
+      "id": "SY-R0007",
+      "date": "2026-12-03",
+      "principle_id": "SY-P05",
+      "basis_id": "CH-D01-O11",
+      "kind": "tests",
+      "href": "when-gravitational-interaction-becomes-scattering.html#massless-selection",
+      "scope": "Proposed spectral selection and higher-point exchange benchmark; no completed source selection or exchange theorem."
+    },
+    {
+      "id": "SY-R0008",
+      "date": "2026-12-03",
+      "principle_id": "SY-P06",
+      "basis_id": "CH-D01-C15",
+      "kind": "scoped_realization",
+      "href": "what-must-a-celestial-dictionary-preserve.html#state-observable-interface",
+      "scope": "Faithful joint state/observable source readback with distinct transformation laws; celestial correspondence remains open."
+    },
+    {
+      "id": "SY-R0009",
+      "date": "2026-12-03",
+      "principle_id": "SY-P09",
+      "basis_id": "CH-D01-O10",
+      "kind": "motivates",
+      "href": "limits-of-representation.html#convergence-topology",
+      "scope": "Proposed compactness extension motivates investigation of convergence topology and physical covariance."
     }
   ],
   "policy": "Public scientific context only. Principle links do not assert universal physical laws or cross-program formal bridges. Preserve stable IDs and add qualified evidence as research develops."
