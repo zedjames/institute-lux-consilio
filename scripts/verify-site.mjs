@@ -214,7 +214,7 @@ const completeSeriesDownloads={
  kinetic:["research-kinetic-organization-biological-function.html","kinetic-organization-biological-function",5],
  rmmo:["research-relational-morphogenesis.html","rmmo",3],
  celestial:["research-gaussian-celestial.html","gaussian",9],
- qg:["research-relational-quantum-gravity.html","schwarzschild-qg",10],
+ qg:["research-relational-quantum-gravity.html","schwarzschild-qg",11],
  ns:["research-navier-stokes.html","navier-stokes",4],
 };
 for(const [program,[page,seriesId,count]] of Object.entries(completeSeriesDownloads)){
@@ -273,8 +273,8 @@ assert.equal(healthInquiryHtml.slice(hi+healthInquiryStart.length,hj),"\n"+rende
  "Health series inquiry differs from canonical research data");
 
 const qgPapersV2=data.publications.filter(x=>x.program==="qg");
-assert.equal(qgPapersV2.length,10,"QG must retain the ten-paper sequence");
-assert.deepStrictEqual(qgPapersV2.map(p=>p.order).sort((a,b)=>a-b),[1,2,3,4,5,6,7,8,9,10],"Schwarzschild Paper X must extend the complete sequence");
+assert.equal(qgPapersV2.length,11,"QG must retain the eleven-paper sequence");
+assert.deepStrictEqual(qgPapersV2.map(p=>p.order).sort((a,b)=>a-b),[1,2,3,4,5,6,7,8,9,10,11],"Schwarzschild Paper XI must extend the complete sequence");
 for(const id of ["sqg3","sqg4","sqg5","sqg6","sqg7"])assert.ok(Number.parseFloat(qgPapersV2.find(p=>p.id===id)?.version||"0")>=2,"QG v2 or newer edition marker missing: "+id);
 assert.ok(data.programDetails.qg.narrative.some(s=>s.startsWith("Paper VIII v2.0 classifies")),"Paper VIII v2.0 scientific result is missing");
 const qgVIII=qgPapersV2.find(p=>p.id==="sqg8");
@@ -289,7 +289,7 @@ assert.equal(qgIX.title,"Causal Exterior Ownership for a Moving Einstein–Scala
 assertVersionedPublication(qgIX,{concept:"10.5281/zenodo.23604371",minRecord:23604372,minDate:"2026-10-23",minVersion:"1.0"});
 assert.ok(qgIX.summary.includes("negative proper-time surface energy")&&qgIX.summary.includes("Global exterior continuation"),"Paper IX scientific result or physical scope missing");
 assert.ok(data.programDetails.qg.narrative.some(p=>p.startsWith("Paper IX v1.0 continues")),"Paper IX research trajectory missing");
-assert.equal(data.series.find(x=>x.id==="schwarzschild-qg")?.publishedCount,10,"QG series published count incorrect");
+assert.equal(data.series.find(x=>x.id==="schwarzschild-qg")?.publishedCount,11,"QG series published count incorrect");
 const qgIXPage=fs.readFileSync("publication-sqg9.html","utf8");
 assert.ok(qgIXPage.includes('name="citation_doi" content="'+qgIX.doi+'"')&&qgIXPage.includes(qgIX.pdf),"Paper IX static page missing scholarly DOI or PDF");
 assert.ok(fs.readFileSync("publications.html","utf8").includes('href="publication-sqg9.html"'),"Schwarzschild IX must remain discoverable in archive");
@@ -311,6 +311,15 @@ assert.ok(fs.readFileSync("sitemap.xml","utf8").includes("publication-sqg10.html
 const qgCurrentPage=fs.readFileSync("research-relational-quantum-gravity.html","utf8");
 assert.ok(!qgCurrentPage.includes("earlier version-specific Zenodo DOI"),"Stale Paper VIII publication warning remains");
 assert.ok(qgCurrentPage.includes("Paper VIII v2.0 classifies"),"Paper VIII v2.0 scientific conclusion must be explicit");
+const qgXI=qgPapersV2.find(p=>p.id==="sqg11");
+assert.ok(qgXI&&qgXI.order===11&&qgXI.seriesId==="schwarzschild-qg");
+assertVersionedPublication(qgXI,{concept:"10.5281/zenodo.24794987",minRecord:24794988,minDate:"2026-12-03",minVersion:"1.0"});
+if(qgXI.doi==="10.5281/zenodo.24794988")assert.equal(qgXI.pdfSha256,"4891d9bcd60e682de8c85961e63933bedf3e65c03ed6691c7e56aeddfe3ffb51","Paper XI published bytes must match author PDF");
+assert.ok(qgXI.summary.includes("negative-kinetic surface sector")&&qgXI.summary.includes("fixed geometry"));
+for(const p of ["index.html","publications.html","sitemap.xml","publication-sqg10.html","research-relational-quantum-gravity.html","research/quantum-gravity-formal-lineage/index.html"])assert.ok(fs.readFileSync(p,"utf8").includes("publication-sqg11.html"),"Paper XI discovery missing: "+p);
+const qgXIHtml=fs.readFileSync("publication-sqg11.html","utf8");
+assert.ok(qgXIHtml.includes('name="citation_doi" content="'+qgXI.doi+'"')&&qgXIHtml.includes(qgXI.pdf));
+assert.ok(data.programDetails.qg.frontier.includes("Paper XII"));
 const qgSequenceDescription="A quantum scalar excitation is followed through a hierarchy of increasingly demanding mathematical and physical constraints, with each stage establishing what survives, what changes, what becomes identifiable, and what encounters an obstruction.";
 const qgSeries=data.series.find(x=>x.id==="schwarzschild-qg");
 assert.ok(qgSeries?.description.startsWith(qgSequenceDescription),
@@ -753,11 +762,11 @@ assert.ok(qgExhibitJs.includes('document.addEventListener("click"'),
 const qgExhibitCss=fs.readFileSync("assets/css/qg-exhibit.css","utf8");
 assert.ok(qgExhibitCss.includes("overflow-x:clip")&&!qgExhibitCss.includes("overflow-x:hidden"),
  "Exhibit body must not establish an unintended scrolling container");
-assert.ok(qgExhibit.includes('qg-exhibit.css?v=4')&&qgExhibit.includes('qg-exhibit.js?v=3'),
+assert.ok(qgExhibit.includes('qg-exhibit.css?v=4')&&qgExhibit.includes('qg-exhibit.js?v=4'),
  "Navigation fix assets need refreshed browser cache keys");
 
 // A public, source-constrained interactive experience must be readable without JavaScript,
-// and must not present in-progress Paper XI as a completed scholarly publication.
+// and distinguishes published XI from the continuing XII inquiry.
 assert.ok(qgExhibit.includes('id="qx-inquiry-panels"')&&qgExhibit.includes('id="qx-inquiry-controls"'),
  "Curated inquiry reader and progressive enhancement controls are missing");
 assert.equal((qgExhibit.match(/class="qx-inquiry-panel" data-inquiry-path=/g)||[]).length,12,
@@ -776,10 +785,7 @@ assert.ok(qgExhibit.includes("Internal formally developed mathematical result")&
  qgExhibit.includes("not a published manuscript")&&
  qgExhibit.includes("strictly local")&&qgExhibit.includes("QGCO-07"),
  "Instrument pathway must distinguish a formal mathematical model from physical or published claims");
-assert.ok(qgExhibit.includes("Paper XI research notes in progress")&&
- qgExhibit.includes("No Paper XI publication, DOI")&&
- qgExhibit.includes("not yet a public scholarly publication"),
- "In-progress Paper XI status is not explicit");
+assert.ok(qgExhibit.includes("published Paper XI")&&qgExhibit.includes("https://doi.org/10.5281/zenodo.24794988")&&qgExhibit.includes("Paper XII investigates")&&!qgExhibit.includes("Paper XI research notes in progress"),"Published XI and continuing XII status must be explicit");
 assert.ok(qgExhibit.includes("https://doi.org/10.5281/zenodo.23990050"),
  "Guided inquiry missing published Paper X reference");
 assert.ok(qgExhibit.includes('id="qx-propose-form"')&&
@@ -793,7 +799,7 @@ assert.ok(qgExhibit.includes("It does not submit data to the site")&&
 assert.ok(qgExhibit.includes("Stage 2 · In development")&&
  qgExhibit.includes("not a publicly available conversational service"),
  "Stage-two capability must be clearly labeled in development");
-assert.ok(qgExhibit.includes("qg-inquiry.js?v=3"),
+assert.ok(qgExhibit.includes("qg-inquiry.js?v=4"),
  "Interactive controls require a versioned independently maintained client script");
 const publicInquiryIndex=JSON.parse(fs.readFileSync("research/atlas/inquiry-index.json","utf8"));
 assert.equal(publicInquiryIndex.schema_version,1,"Public inquiry index schema changed");
