@@ -16,6 +16,50 @@ The FFB website focuses on measurement technology and commercial applications. M
 
 GitHub Pages deploys from `main`. The canonical site domain is `https://instituteluxconsilio.org/`, configured through the root `CNAME` file. `www.instituteluxconsilio.org` redirects to the apex once both DNS records are live. The original GitHub Pages project address is retained as the deployment origin.
 
+## Protected production branch and publication admission
+
+The production branch is `main`. Human-directed work and automated publication
+changes enter it through reviewed squash merges. The Zenodo version synchronizer
+and exact-byte PDF mirror prepare candidates from main, verify the complete
+site, and submit new run-scoped branches under `auto-publications/zenodo/` or
+`auto-publications/pdf-mirror/`. They never push to main or force-push. A shared
+writer concurrency group serializes the workflows; each lane allows one open
+candidate at a time. An existing candidate is left untouched for review.
+If main advances during generation, the job fails safely; rerun against current main.
+After a stale candidate is closed, the next scheduled or manual run can regenerate
+it. The exact-byte mirror also retries daily at 09:30 UTC.
+
+Initial setup (repository administrator, before merging the workflow migration):
+in Settings → Actions → General → Workflow permissions, enable **Allow GitHub
+Actions to create and approve pull requests**. The workflows request only
+contents and pull-requests write permissions in the main-branch writer jobs;
+the code never approves or merges pull requests. PR preview jobs have read-only
+permissions. The built-in Actions token creates PRs whose CI runs require
+explicit approval by a repository writer; use **Approve workflows to run** on
+the candidate, then review the diff and squash merge after checks pass. No
+long-lived token or branch-rule bypass is required. This is deliberately a
+review-gated initial rollout; fully unattended validation/merging would require
+a separate scoped GitHub App and explicit policy approval.
+
+Before requiring pull requests and status checks on main, dispatch both source
+workflows from main with `preview_only: true`, then exercise a real changed
+candidate and confirm the approval, archive validation and merge/deployment path.
+Require the always-run `verify` job from **Validate public scholarly archive**,
+and keep required approving reviews at zero for the current collaboration
+model. Do not require path-filtered checks on every PR. Keep non-fast-forward
+updates and deletions blocked, linear history enabled and the bypass list empty.
+A preview runs generation and validation but creates no ref or pull request.
+It does not test write permissions. If there are no changes, no PR is created.
+
+Partial Zenodo failures remain visible in the source workflow and PR description.
+Review any quarantine before merging verified changes; the separate live Zenodo
+PR probe remains strict. The regular archive validation checks the actual
+candidate. Series ZIPs continue publishing from the merged catalog on main and
+the existing daily schedule; this migration does not change their stable URLs.
+If PR creation fails after a branch was pushed, the branch is retained for
+inspection and can be deleted after confirming that no PR exists; later runs use
+new branch names. Never resolve generated metadata conflicts with a forced push.
+
 ## Scholarly publication pages and search discovery
 
 Each audited catalog paper has a stable, directly crawlable `publication-<id>.html` page,
@@ -29,8 +73,8 @@ Run `node scripts/build-publication-pages.mjs` after updating the paired
 updates all derived publication HTML, `publications.html`'s pre-rendered archive,
 and `sitemap.xml`. The verification command `node scripts/verify-site.mjs`
 ensures the checked-in outputs match the canonical catalog. The daily Zenodo
-version sync performs generation before verification and commits the outputs
-atomically with new DOI/PDF information. Avoid hand-editing generated records.
+version sync performs generation before verification and proposes the outputs
+atomically with new DOI/PDF information in a publication pull request. Avoid hand-editing generated records.
 
 Google Scholar handles discovery independently: these structured landing pages
 and verified links improve crawlability but do not guarantee Scholar inclusion.
@@ -99,7 +143,7 @@ had been reversed in the catalog and prevented every Zenodo sync run.
 Use `python3 scripts/audit-zenodo-families.py` for read-only Zenodo
 metadata inspection. On scheduled or push runs, a failed publication family
 is quarantined while other independently checksum-verified updates proceed.
-The Action reports failure after committing any valid changes, never claiming
+The Action reports failure after submitting any valid changes for review, never claiming
 that a skipped manuscript was successfully updated. PR preflights stay strict.
 Each paper's displayed version is derived from published Zenodo metadata
 when that field is present, not from filename guesses.
