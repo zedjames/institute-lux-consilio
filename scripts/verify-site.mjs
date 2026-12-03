@@ -944,14 +944,13 @@ assert.equal(crypto.createHash("sha1").update("blob "+healthArtworkBytes.length+
 for(const page of ["index.html","research-health-formally-defined.html"]){const html=fs.readFileSync(page,"utf8");assert.ok(html.includes('src="'+healthArtwork+'"')&&html.includes("assets/css/research-visuals.css?v=1"),"Health visual missing: "+page);}
 assert.ok(fs.readFileSync("research-health-formally-defined.html","utf8").includes("The Hamiltonian flow and scalar threshold are illustrative"));
 
-// The Kinetic image uses the approved web-optimized artwork. Keep its standing
+// The Kinetic image uses the approved user-uploaded artwork. Keep its standing
 // distinct from the withdrawn v1.0 selection certificate and open Paper VI.
-const kineticArtwork="assets/img/kinetic-global-selection.webp";
+const kineticArtwork="assets/img/kinetic-global-selection.png";
 assert.ok(fs.existsSync(kineticArtwork),"Approved Kinetic research artwork must be present before publication");
 const kineticArtworkBytes=fs.readFileSync(kineticArtwork);
-assert.equal(kineticArtworkBytes.subarray(0,4).toString("ascii"),"RIFF","Kinetic artwork must be WebP");
-assert.equal(kineticArtworkBytes.subarray(8,12).toString("ascii"),"WEBP","Kinetic artwork must be WebP");
-assert.equal(crypto.createHash("sha256").update(kineticArtworkBytes).digest("hex"),"a8503ae41c3dd343828801f299dd2ef0d4b5020e9079b03e1a16d24762c402c7","Kinetic artwork differs from the approved web asset");
+assert.equal(kineticArtworkBytes.subarray(0,8).toString("hex"),"89504e470d0a1a0a","Kinetic artwork must be PNG");
+assert.equal(crypto.createHash("sha1").update("blob "+kineticArtworkBytes.length+"\0").update(kineticArtworkBytes).digest("hex"),"e749e5042fefab3819cfed1697b84972de6ea6a0","Kinetic artwork differs from the user-uploaded Git blob");
 for(const page of ["index.html","research-kinetic-organization-biological-function.html"]){const html=fs.readFileSync(page,"utf8");assert.ok(html.includes('src="'+kineticArtwork+'"')&&html.includes("assets/css/research-visuals.css?v=1"),"Kinetic visual missing: "+page);}
 const kineticVisualHome=fs.readFileSync("index.html","utf8");
 assert.ok(kineticVisualHome.includes('<a class="feature-card" href="research-kinetic-organization-biological-function.html">')&&kineticVisualHome.includes('href="research-relational-morphogenesis.html"'),"Feature Kinetic without removing the morphogenesis program");
