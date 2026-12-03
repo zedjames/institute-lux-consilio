@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "principles": [
+    {
+      "id": "SY-P01",
+      "href": "symplocology.html#physical-identity"
+    },
+    {
+      "id": "SY-P02",
+      "href": "symplocology.html#relational-constitution"
+    },
+    {
+      "id": "SY-P03",
+      "href": "symplocology.html#dynamical-maintenance"
+    },
+    {
+      "id": "SY-P04",
+      "href": "symplocology.html#lawful-interweaving"
+    },
+    {
+      "id": "SY-P05",
+      "href": "symplocology.html#conditioned-emergence"
+    },
+    {
+      "id": "SY-P06",
+      "href": "symplocology.html#relational-distinguishability"
+    },
+    {
+      "id": "SY-P07",
+      "href": "symplocology.html#physical-continuation"
+    },
+    {
+      "id": "SY-P08",
+      "href": "symplocology.html#prospective-capacity"
+    },
+    {
+      "id": "SY-P09",
+      "href": "symplocology.html#representational-adequacy"
+    }
+  ],
+  "relationships": [
+    {
+      "id": "SY-R0001",
+      "date": "2026-12-03",
+      "principle_id": "SY-P04",
+      "basis_id": "CH-D01-X04",
+      "kind": "scoped_realization",
+      "href": "limits-of-representation.html#continuum-obstruction",
+      "scope": "Incompatibility of fixed finite output range and a nonzero covariant strong limit under the declared physical translation representation."
+    },
+    {
+      "id": "SY-R0002",
+      "date": "2026-12-03",
+      "principle_id": "SY-P06",
+      "basis_id": "CH-D01-X05",
+      "kind": "scoped_realization",
+      "href": "limits-of-representation.html#kinetic-obstruction",
+      "scope": "Exact local nonidentifiability for the specified action/metric/boundary observation map."
+    },
+    {
+      "id": "SY-R0003",
+      "date": "2026-12-03",
+      "principle_id": "SY-P07",
+      "basis_id": "CH-D01-X04",
+      "kind": "illustrates",
+      "href": "limits-of-representation.html#continuum-obstruction",
+      "scope": "A representational limit on refinement, distinct from termination of physical history."
+    },
+    {
+      "id": "SY-R0004",
+      "date": "2026-12-03",
+      "principle_id": "SY-P09",
+      "basis_id": "CH-D01-X04",
+      "kind": "motivates",
+      "href": "limits-of-representation.html#continuum-obstruction",
+      "scope": "Structural adequacy through preservation of physical translation covariance."
+    },
+    {
+      "id": "SY-R0005",
+      "date": "2026-12-03",
+      "principle_id": "SY-P09",
+      "basis_id": "CH-D01-X05",
+      "kind": "motivates",
+      "href": "limits-of-representation.html#kinetic-obstruction",
+      "scope": "Informational adequacy through constancy of a target on observation fibers."
+    }
+  ],
+  "policy": "Public scientific context only. Principle links do not assert universal physical laws or cross-program formal bridges. Preserve stable IDs and add qualified evidence as research develops."
+}

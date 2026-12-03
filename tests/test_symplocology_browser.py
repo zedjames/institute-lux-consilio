@@ -26,10 +26,10 @@ try:
         assert page.locator("h1").inner_text()=="Symplocology"
         assert page.locator(".sy-definitions article").count()==2
         page.locator(".sy-nav a[href='#scientific-principles']").click()
-        assert page.locator("#scientific-principles .sy-principles article").count()==8
+        assert page.locator("#scientific-principles .sy-principles article").count()==9
         assert page.locator("#principles .sy-principles article").count()==6
         assert "preservation of those fundamental structures and relationships that constitute its physical identity" in page.locator("#physical-identity").inner_text()
-        assert page.locator("#scientific-principles article a").count()==8
+        assert page.locator("#scientific-principles article a").count()==13
         assert "broader applicability is itself a subject of research" in page.locator("#scientific-principles").inner_text()
         assert page.locator(".sy-skills article").count()==8
         page.locator(".sy-reference summary").click()
@@ -44,6 +44,15 @@ try:
         page.screenshot(path=str(out/"discipline-desktop.png"))
         page.locator("#discipline").screenshot(path=str(out/"definitions.png"))
         page.locator("#scientific-principles").screenshot(path=str(out/"foundational-principles.png"))
+        page.locator("#representational-adequacy a").first.click()
+        assert page.locator("h1").inner_text()=="The Limits of Representation in Physical Science"
+        assert page.locator("#kinetic-obstruction").count()==1
+        assert page.locator("#foundational-significance").count()==1
+        for width in (1440,768,390,320):
+            page.set_viewport_size({"width":width,"height":900})
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+2"), f"Representation perspective overflow at {width}px"
+        page.set_viewport_size({"width":1440,"height":950})
+        page.goto(origin+"symplocology.html", wait_until="domcontentloaded")
         page.locator("#fellowship a[href='support/fellowships/']").click()
         assert page.locator("h1").inner_text()=="ILC Fellowship in Symplocology"
         assert "applications are not open" in page.locator("#program").inner_text().casefold()

@@ -510,9 +510,9 @@ assert.ok(epcDirectionsMarkup.includes("<!-- ILC_EPC_DIRECTIONS_START -->\n"+
 // RDA-06: Qualified CH scientific progress is visible through a native
 // evidence disclosure without changing CH's scientific identity or paper standing.
 const chDirection=directions.find(d=>d.id==="CH-D01");
-assert.ok(chDirection&&chDirection.claims.length===9&&chDirection.obligations.length===7&&
- chDirection.obstructions.length===3,"CH scattering source record missing qualified new results and obligations");
-assert.ok(chDirection.claims.filter(c=>c.evidence==="formal_internal").length===8&&
+assert.ok(chDirection&&chDirection.claims.length===11&&chDirection.obligations.length===9&&
+ chDirection.obstructions.length===5,"CH scattering source record missing qualified new results and obligations");
+assert.ok(chDirection.claims.filter(c=>c.evidence==="formal_internal").length===10&&
  chDirection.claims.some(c=>c.id==="CH-D01-C05"&&c.evidence==="published"&&c.publication_id==="gps9")&&
  chDirection.publication_status==="unpublished_direction",
  "Published geometric Paper IX must support CH while separate kinematic scattering remains internal research");
@@ -858,9 +858,40 @@ assert.ok(chDirection.claims.find(c=>c.id==="CH-D01-C08").scope.includes("unitar
 
 // Symplocology is the discipline; Symplectic Architecture is its constructive practice.
 const symplocology=fs.readFileSync("symplocology.html","utf8");
-for(const id of ["discipline","origins","orientation","scientific-principles","principles","interweaving","architecture","research-practice","competencies","fellowship","physical-identity","relational-constitution","dynamical-maintenance","lawful-interweaving","conditioned-emergence","relational-distinguishability","physical-continuation","prospective-capacity"])assert.ok(symplocology.includes('id="'+id+'"'),"Missing Symplocology section "+id);
+for(const id of ["discipline","origins","orientation","scientific-principles","principles","interweaving","architecture","research-practice","competencies","fellowship","physical-identity","relational-constitution","dynamical-maintenance","lawful-interweaving","conditioned-emergence","relational-distinguishability","physical-continuation","prospective-capacity","representational-adequacy"])assert.ok(symplocology.includes('id="'+id+'"'),"Missing Symplocology section "+id);
 assert.ok(symplocology.includes("The science of interwoven structures.")&&symplocology.includes("A scientist specializing in the discovery, construction and integration")&&symplocology.includes("Symplectic Architecture is the constructive practice")&&symplocology.includes("An emerging scientific specialization")&&symplocology.includes("Fellowship applications are not open."));
 assert.ok(siteSitemap.includes("symplocology.html"),"Symplocology declaration missing sitemap");
+const principleRegistry=JSON.parse(fs.readFileSync("research/symplocology-principles.json","utf8"));
+assert.equal(principleRegistry.schema_version,1);
+assert.equal(principleRegistry.principles.length,9);
+assert.equal(new Set(principleRegistry.principles.map(p=>p.id)).size,principleRegistry.principles.length);
+assert.equal(new Set(principleRegistry.relationships.map(r=>r.id)).size,principleRegistry.relationships.length);
+const principleIds=new Set(principleRegistry.principles.map(p=>p.id));
+const relationKinds=new Set(["illustrates","scoped_realization","refines","motivates","tests","challenges"]);
+for(const p of principleRegistry.principles){
+ assert.match(p.id,/^SY-P[0-9]{2}$/);
+ assert.match(p.href,/^symplocology\.html#[a-z-]+$/);
+ assert.ok(symplocology.includes('id="'+p.href.split("#")[1]+'" data-principle-id="'+p.id+'"'),"Missing stable principle anchor: "+p.id);
+}
+for(const r of principleRegistry.relationships){
+ assert.match(r.id,/^SY-R[0-9]{4}$/);
+ assert.match(r.date,/^20[0-9]{2}-[0-9]{2}-[0-9]{2}$/);
+ assert.ok(principleIds.has(r.principle_id)&&relationKinds.has(r.kind)&&r.scope.length>20,"Unqualified principle relationship: "+r.id);
+ const basis=directions.flatMap(d=>[...d.claims,...d.obstructions,...d.obligations]).find(x=>x.id===r.basis_id);
+ assert.ok(basis,"Missing source-side scientific record: "+r.basis_id);
+ assert.match(r.href,/^[a-z0-9-]+\.html#[a-z-]+$/);
+ const [file,fragment]=r.href.split("#");
+ const page=fs.readFileSync(file,"utf8");
+ assert.ok(page.includes('id="'+fragment+'"')&&symplocology.includes('href="'+r.href+'"'),"Missing reciprocal research reference: "+r.id);
+ const principle=principleRegistry.principles.find(p=>p.id===r.principle_id);
+ assert.ok(page.includes('href="'+principle.href+'"'),"Missing article principle link: "+r.id);
+}
+const representationBrief=fs.readFileSync("limits-of-representation.html","utf8");
+for(const id of ["continuum-obstruction","kinetic-obstruction","continuing-inquiry","foundational-significance","scientific-standing"])assert.ok(representationBrief.includes('id="'+id+'"'));
+assert.ok(representationBrief.includes("no uniform positive energy gap")&&representationBrief.includes("no independent replay")&&representationBrief.includes("CH-D01-X04/X05"));
+assert.ok(siteSitemap.includes("limits-of-representation.html"));
+for(const page of ["research.html","research-gaussian-celestial.html","when-gravitational-interaction-becomes-scattering.html","what-must-a-celestial-dictionary-preserve.html","symplocology.html"])assert.ok(fs.readFileSync(page,"utf8").includes("limits-of-representation.html"),"Missing new research discovery link: "+page);
+
 for(const page of ["index.html","institute.html","methods.html","research.html","concordia/index.html","concordia/runtime/index.html","collaborate.html","support/index.html","support/concordia/index.html","support/fellowships/index.html"])assert.ok(fs.readFileSync(page,"utf8").includes('href="symplocology.html"'),"Symplocology discovery link missing: "+page);
 assert.ok(fs.readFileSync("institute.html","utf8").includes("Founder &amp; Lead Symplocist"));
 for(const page of ["collaborate.html","concordia/runtime/index.html","support/fellowships/index.html","support/concordia/index.html"])assert.ok(fs.readFileSync(page,"utf8").includes("ILC Fellowship in Symplocology"),"Fellowship identity missing: "+page);
