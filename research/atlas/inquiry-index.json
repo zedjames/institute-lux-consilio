@@ -14,8 +14,8 @@
       "direction_title": "Physical Continuation and Representational Boundaries",
       "direction_href": "research-relational-quantum-gravity.html#direction-QG-D02",
       "question": "What structure must persist for an original excitation to retain its identity as its representation changes?",
-      "scope": "The published Paper X joined Einstein–scalar solution supports the local continuation question; free-clock stationarity remains a distinct developing research obligation.",
-      "limits": "A local classical continuation does not establish indefinite continuation, free-boundary stationarity in all variation classes, or transport of the full original quantum representation.",
+      "scope": "Published Papers X–XI distinguish regular joined Einstein–scalar history from the invariant obstruction to independently free boundary traces on specified cuts.",
+      "limits": "The local continuation and exact variational results do not establish indefinite continuation, stationarity under independently free external traces, full coupled transmission or transport of the original quantum representation. Material stress distinguishes admitted coherent means relative to fixed constitutive functions; it is not a completed quantum surface observable algebra.",
       "basis": [
         {
           "id": "QG-D02-C01",
@@ -28,10 +28,30 @@
           "doi": "10.5281/zenodo.23990050"
         },
         {
-          "id": "QG-D02-O02",
-          "standing": "obligation",
-          "label": "Open mathematical obligation",
-          "statement": "Differentiate physical continuation from natural-boundary variational stationarity."
+          "id": "QG-D02-C03",
+          "standing": "published",
+          "label": "Published research foundation",
+          "statement": "Paper XI establishes the geometrically normalized moving-domain action response and a relative four-axis differential, with a positive leading material response on the selected phase-zero, clock-zero positive-mass branch.",
+          "scope": "Specified regular finite collars, admissible graph/clock/metric/scalar variation families, and source anchor; no uniform sign for arbitrary heights or full free-boundary stationarity.",
+          "publication_id": "sqg11",
+          "publication_page": "publication-sqg11.html",
+          "doi": "10.5281/zenodo.24794988"
+        },
+        {
+          "id": "QG-D02-C04",
+          "standing": "published",
+          "label": "Published research foundation",
+          "statement": "Paper XI establishes independent free scalar and induced-metric nonstationarity, regular seam cancellation and the corner-dependent fixed-cut action additivity criterion.",
+          "scope": "Non-null external cuts in the stated regular regions and variation classes; spherical scalar/radius response gap and timelike spherical graphs are local. A variational obstruction does not terminate the joined physical history.",
+          "publication_id": "sqg11",
+          "publication_page": "publication-sqg11.html",
+          "doi": "10.5281/zenodo.24794988"
+        },
+        {
+          "id": "QG-D02-X01",
+          "standing": "obstruction",
+          "label": "Scoped obstruction or unresolved boundary",
+          "statement": "Paper XI establishes nonstationarity of the unaugmented complete action for independently free scalar and induced-metric traces on the specified regular cuts; this is distinct from termination of a joined solution."
         }
       ],
       "url": "research/quantum-gravity-formal-lineage/?path=history&depth=idea#inquiry",
@@ -44,8 +64,8 @@
       "direction_title": "Physical Continuation and Representational Boundaries",
       "direction_href": "research-relational-quantum-gravity.html#direction-QG-D02",
       "question": "What structure must persist for an original excitation to retain its identity as its representation changes?",
-      "scope": "The continuing excitation's identity is an open research problem requiring justified quantum-state transport; the local classical continuation alone does not establish it.",
-      "limits": "A local classical continuation does not establish indefinite continuation, free-boundary stationarity in all variation classes, or transport of the full original quantum representation.",
+      "scope": "Published Paper XI gives local original-mode extensions and material refinement of source equivalence; complete coupled symplectic and quantum transport is the Paper XII research question.",
+      "limits": "The local continuation and exact variational results do not establish indefinite continuation, stationarity under independently free external traces, full coupled transmission or transport of the original quantum representation. Material stress distinguishes admitted coherent means relative to fixed constitutive functions; it is not a completed quantum surface observable algebra.",
       "basis": [
         {
           "id": "QG-D02-C02",
@@ -55,10 +75,36 @@
           "scope": "Not established as a universal continuation or identity theorem."
         },
         {
+          "id": "QG-D02-C05",
+          "standing": "published",
+          "label": "Published research foundation",
+          "statement": "On the expanding material interval, fixed constitutive stress reconstructs the scalar value, separates admitted constant-shift coherent means with equal relative Einstein sources, and selects zero shift at fixed geometry.",
+          "scope": "Fixed material constitutive functions and classical stress of represented coherent means; translated constitutive reference preserves the response. Compensating metric/embedding directions and quantum surface observables remain open.",
+          "publication_id": "sqg11",
+          "publication_page": "publication-sqg11.html",
+          "doi": "10.5281/zenodo.24794988"
+        },
+        {
+          "id": "QG-D02-C06",
+          "standing": "published",
+          "label": "Published research foundation",
+          "statement": "Paper XI constructs local same-data continuations of the original indexed scalar modes, common current limits and surface Hessian reciprocity.",
+          "scope": "Local physical wave domains and finite real mode combinations; finite-box current balance includes radial flux. No completed symplectic isomorphism or unitary Fock implementation is claimed.",
+          "publication_id": "sqg11",
+          "publication_page": "publication-sqg11.html",
+          "doi": "10.5281/zenodo.24794988"
+        },
+        {
           "id": "QG-D02-O01",
           "standing": "obligation",
           "label": "Open mathematical obligation",
           "statement": "Identify an appropriate identity-preserving quantum-state transport map."
+        },
+        {
+          "id": "QG-D02-O04",
+          "standing": "obligation",
+          "label": "Open mathematical obligation",
+          "statement": "Establish existence, uniqueness and continuous dependence of the coupled evolution and the complete bulk, surface and corner symplectic form; test Weyl correspondence and Fock implementability."
         }
       ],
       "url": "research/quantum-gravity-formal-lineage/?path=identity&depth=idea#inquiry",
