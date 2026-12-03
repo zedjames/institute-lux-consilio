@@ -2,13 +2,14 @@
   "version": 1,
   "fellowship": {
     "route": "support/fellowships/",
-    "title": "Concordia Scientific Discovery Fellowship",
+    "title": "ILC Fellowship in Symplocology",
     "status": "In development · Applications are not open",
     "intro": [
-      "The future Concordia Scientific Discovery Fellowship is intended to enable researchers to pursue original scientific questions within an interconnected mathematical environment. The intellectual direction belongs to the fellow. Concordia’s formal constructions, research histories, counterexamples and qualified dependencies would provide resources for continuing inquiry.",
-      "The proposed program will explore how researchers can inherit existing scientific capacity, develop their mathematical expertise and contribute new, appropriately qualified discoveries. Launch, participation arrangements, eligibility, duration and funding depend on institutional resources, program design and Runtime qualification."
+      "The ILC Fellowship in Symplocology is a developing research initiative intended to cultivate scientists specializing in the discovery, construction and integration of the fundamental structures and relationships through which natural phenomena become intelligible.",
+      "Fellows would pursue original scientific questions within Concordia's interconnected mathematical environment, drawing upon established constructions and developing the additional mathematics, physical understanding and empirical relationships required by their investigations. The intellectual direction of each inquiry belongs to the researcher; its scientific standing develops through evidence, mathematical validity, physical relevance and appropriate independent examination.",
+      "The fellowship is intended to support both scientific discovery and the development of its participants as Symplocists. Launch, participation arrangements, eligibility, duration and funding depend on institutional resources, program design and Runtime qualification. No accredited academic or professional qualification is announced."
     ],
-    "participants": "The intended audience includes researchers in mathematics, physics, computational science, biological organization, engineering and measurement science, including early-career researchers and qualified graduate students. Final eligibility, selection and support arrangements will be published only when approved.",
+    "participants": "The intended audience includes established scientists, early-career researchers and suitably qualified graduate researchers in mathematics, physics, computational science, biological organization, engineering, measurement science and other relevant fields. The scientific potential of a proposed inquiry and the researcher's capacity to develop its mathematical and evidentiary foundations would inform the selection process. Final eligibility, selection and support arrangements will be published only when approved.",
     "components": [
       [
         "Researcher-directed inquiry",
@@ -37,23 +38,79 @@
     ],
     "phases": [
       [
-        "Define the question",
-        "Agree on a feasible scientific scope and the source materials needed to begin."
+        "Scientific conception",
+        "Formulate a fundamental question and establish its significance and feasible scope."
       ],
       [
-        "Inherit and examine",
-        "Reconstruct representative results or examine their evidence and established boundaries."
+        "Scientific inheritance",
+        "Examine relevant mathematical, physical and empirical knowledge within authorized Concordia access and the wider scientific record."
       ],
       [
-        "Develop the inquiry",
-        "Investigate a construction, extension, obstruction or qualified cross-program relationship."
+        "Structural investigation",
+        "Identify relationships, missing interfaces, assumptions and scientific boundaries."
       ],
       [
-        "Review and retain",
-        "Submit results and evidence for appropriate review. Record what is established, what remains open and what may be reusable."
+        "Original construction",
+        "Develop new mathematics, physical models, measurement methods or precise obstructions."
+      ],
+      [
+        "Scientific examination",
+        "Establish evidentiary standing through appropriate verification and specialist review."
+      ],
+      [
+        "Scientific contribution",
+        "Document qualified findings, mathematical constructions and research history for further inquiry."
+      ],
+      [
+        "Continuing development",
+        "Pursue the questions made possible by the accumulated knowledge."
       ]
     ],
-    "contribution": "The proposed pathway begins with a scientific question or contribution submitted through the research mailbox. A prospective arrangement would identify provenance, authorship, access, publication and intellectual property conditions before source work begins. A result would be considered for admission only after its mathematical scope, dependencies, evidence and applicable permissions are examined. This description does not establish automatic intake or admission."
+    "contribution": "The proposed pathway begins with a scientific question or contribution submitted through the research mailbox. A prospective arrangement would identify provenance, authorship, access, publication and intellectual property conditions before source work begins. A result would be considered for admission only after its mathematical scope, dependencies, evidence and applicable permissions are examined. This description does not establish automatic intake or admission.",
+    "capacities": [
+      [
+        "Discernment",
+        "Recognize significant underlying structures and relationships."
+      ],
+      [
+        "Construction",
+        "Develop the mathematics and scientific frameworks necessary to investigate them."
+      ],
+      [
+        "Judgment",
+        "Establish the validity, limitations and scientific authority of the resulting knowledge."
+      ],
+      [
+        "Continuity",
+        "Preserve the construction so future investigations can legitimately inherit it."
+      ]
+    ],
+    "evaluation": [
+      [
+        "Scientific conception",
+        "Significance and coherence of the research question."
+      ],
+      [
+        "Structural understanding",
+        "Quality of relationships identified and investigated."
+      ],
+      [
+        "Mathematical development",
+        "Validity and depth of new constructions."
+      ],
+      [
+        "Evidentiary integrity",
+        "Clarity of assumptions, results, limits and supporting evidence."
+      ],
+      [
+        "Scientific contribution",
+        "Knowledge made available through the investigation, including precise negative findings."
+      ],
+      [
+        "Continuing capacity",
+        "Opportunities for further inquiry created by the work."
+      ]
+    ]
   },
   "reporting": {
     "route": "support/stewardship/",
@@ -147,26 +204,38 @@
       "id": "2026-development-baseline",
       "route": "support/stewardship/2026-baseline/",
       "title": "Scientific Discovery and Institutional Development — 2026 Baseline",
-      "period": "Snapshot as of November 28, 2026",
+      "period": "Revised snapshot as of December 3, 2026",
       "type": "Public-record development baseline; not an annual financial or audited impact report",
-      "sourceRevision": "f384f4b9987a3c641fba3dff9c53790eb81a8c69",
+      "sourceRevision": "216a313996734c0f9c180de821e5fa0f16b925de",
       "catalog": {
-        "researchRecords": 41,
+        "researchRecords": 42,
         "companionRecords": 1,
         "translationRecords": 7,
         "programs": 7,
         "emergingPrograms": 1,
         "celestialPapers": 9,
-        "directions": 5
+        "qgPapers": 11,
+        "directions": 6,
+        "foundationalPrinciples": 9,
+        "principleRelationships": 12,
+        "externalInterfaces": 8
       },
       "inventory": {
-        "date": "2026-10-17",
-        "commit": "b0054d4773b4e76a6efce3e0b998494bb770678a",
-        "files": 44808,
-        "lines": 18935259,
-        "theorems": 888350,
-        "lemmas": 4718,
-        "fullLeanBuildRun": false
+        "date": "2026-11-28",
+        "commit": "b45107337ee47bc293d59773dc9551bb928aeec9",
+        "branch": "research/hfd-bmc-epc-path-01",
+        "files": 77411,
+        "lines": 22430871,
+        "nonblankLines": 20683539,
+        "theorems": 976144,
+        "lemmas": 4816,
+        "theoremsAndLemmas": 980960,
+        "sourceBytes": 1701264577,
+        "tracked": true,
+        "localMainLeanTreeIdentical": true,
+        "fullLeanBuildRun": true,
+        "fullLeanBuildPassed": true,
+        "buildEvidence": "Institution-reported full-repository green build; independent build log not supplied."
       },
       "runtime": {
         "status": "Alpha Testing",
@@ -179,6 +248,58 @@
         "Independent closed-beta participation, completed external inquiries and accepted participant contributions",
         "Fellowship admissions, cohort sizes, funding commitments and stipends",
         "Independent platform-wide reproducibility or measured improvements in research productivity"
+      ],
+      "revisionHistory": [
+        {
+          "period": "Snapshot as of November 28, 2026",
+          "sourceRevision": "f384f4b9987a3c641fba3dff9c53790eb81a8c69",
+          "editionRevision": "216a313996734c0f9c180de821e5fa0f16b925de",
+          "catalog": {
+            "researchRecords": 41,
+            "companionRecords": 1,
+            "translationRecords": 7,
+            "programs": 7,
+            "emergingPrograms": 1,
+            "celestialPapers": 9,
+            "directions": 5
+          },
+          "inventory": {
+            "date": "2026-10-17",
+            "commit": "b0054d4773b4e76a6efce3e0b998494bb770678a",
+            "files": 44808,
+            "lines": 18935259,
+            "theorems": 888350,
+            "lemmas": 4718,
+            "fullLeanBuildRun": false
+          },
+          "summary": "Original baseline retained at its published source; the revised edition updates the portfolio, formal census and scientific capacity indicators."
+        }
+      ],
+      "scientificDevelopments": [
+        {
+          "title": "Schwarzschild Quantum Gravity · Paper XI",
+          "description": "The eleven-paper series now establishes the moving Einstein–scalar action response, scoped invariant free-boundary obstruction, material reconstruction and local same-data continuation of original indexed scalar modes. Coupled transmission and complete quantum identity remain Paper XII inquiries.",
+          "href": "publication-sqg11.html",
+          "label": "Published Paper XI"
+        },
+        {
+          "title": "Celestial holography and scattering",
+          "description": "The developing CH investigation records source-derived scattering comparisons, continuum and kinetic reconstruction obstructions, and the mathematical interfaces with wider celestial holography. Full physical continuum scattering and celestial amplitude construction remain open.",
+          "href": "when-gravitational-interaction-becomes-scattering.html",
+          "label": "CH scientific exhibit"
+        },
+        {
+          "title": "Foundational scientific principles",
+          "description": "Nine developing principles are linked to twelve qualified scientific relationships. The register distinguishes scoped realizations and illustrations from proposed tests and motivations; it is not a count of universal physical laws.",
+          "href": "symplocology.html",
+          "label": "Symplocology"
+        },
+        {
+          "title": "External scientific correspondences",
+          "description": "Eight registered research interfaces connect CH source-side findings and open obligations to external literature and next mathematical questions. Registration does not imply collaboration, external endorsement or a completed mathematical bridge.",
+          "href": "what-must-a-celestial-dictionary-preserve.html#scientific-correspondences",
+          "label": "Scientific correspondences"
+        }
       ]
     }
   ]

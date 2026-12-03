@@ -214,7 +214,7 @@ const completeSeriesDownloads={
  kinetic:["research-kinetic-organization-biological-function.html","kinetic-organization-biological-function",5],
  rmmo:["research-relational-morphogenesis.html","rmmo",3],
  celestial:["research-gaussian-celestial.html","gaussian",9],
- qg:["research-relational-quantum-gravity.html","schwarzschild-qg",10],
+ qg:["research-relational-quantum-gravity.html","schwarzschild-qg",11],
  ns:["research-navier-stokes.html","navier-stokes",4],
 };
 for(const [program,[page,seriesId,count]] of Object.entries(completeSeriesDownloads)){
@@ -273,8 +273,8 @@ assert.equal(healthInquiryHtml.slice(hi+healthInquiryStart.length,hj),"\n"+rende
  "Health series inquiry differs from canonical research data");
 
 const qgPapersV2=data.publications.filter(x=>x.program==="qg");
-assert.equal(qgPapersV2.length,10,"QG must retain the ten-paper sequence");
-assert.deepStrictEqual(qgPapersV2.map(p=>p.order).sort((a,b)=>a-b),[1,2,3,4,5,6,7,8,9,10],"Schwarzschild Paper X must extend the complete sequence");
+assert.equal(qgPapersV2.length,11,"QG must retain the eleven-paper sequence");
+assert.deepStrictEqual(qgPapersV2.map(p=>p.order).sort((a,b)=>a-b),[1,2,3,4,5,6,7,8,9,10,11],"Schwarzschild Paper XI must extend the complete sequence");
 for(const id of ["sqg3","sqg4","sqg5","sqg6","sqg7"])assert.ok(Number.parseFloat(qgPapersV2.find(p=>p.id===id)?.version||"0")>=2,"QG v2 or newer edition marker missing: "+id);
 assert.ok(data.programDetails.qg.narrative.some(s=>s.startsWith("Paper VIII v2.0 classifies")),"Paper VIII v2.0 scientific result is missing");
 const qgVIII=qgPapersV2.find(p=>p.id==="sqg8");
@@ -289,7 +289,7 @@ assert.equal(qgIX.title,"Causal Exterior Ownership for a Moving Einstein–Scala
 assertVersionedPublication(qgIX,{concept:"10.5281/zenodo.23604371",minRecord:23604372,minDate:"2026-10-23",minVersion:"1.0"});
 assert.ok(qgIX.summary.includes("negative proper-time surface energy")&&qgIX.summary.includes("Global exterior continuation"),"Paper IX scientific result or physical scope missing");
 assert.ok(data.programDetails.qg.narrative.some(p=>p.startsWith("Paper IX v1.0 continues")),"Paper IX research trajectory missing");
-assert.equal(data.series.find(x=>x.id==="schwarzschild-qg")?.publishedCount,10,"QG series published count incorrect");
+assert.equal(data.series.find(x=>x.id==="schwarzschild-qg")?.publishedCount,11,"QG series published count incorrect");
 const qgIXPage=fs.readFileSync("publication-sqg9.html","utf8");
 assert.ok(qgIXPage.includes('name="citation_doi" content="'+qgIX.doi+'"')&&qgIXPage.includes(qgIX.pdf),"Paper IX static page missing scholarly DOI or PDF");
 assert.ok(fs.readFileSync("publications.html","utf8").includes('href="publication-sqg9.html"'),"Schwarzschild IX must remain discoverable in archive");
@@ -311,6 +311,15 @@ assert.ok(fs.readFileSync("sitemap.xml","utf8").includes("publication-sqg10.html
 const qgCurrentPage=fs.readFileSync("research-relational-quantum-gravity.html","utf8");
 assert.ok(!qgCurrentPage.includes("earlier version-specific Zenodo DOI"),"Stale Paper VIII publication warning remains");
 assert.ok(qgCurrentPage.includes("Paper VIII v2.0 classifies"),"Paper VIII v2.0 scientific conclusion must be explicit");
+const qgXI=qgPapersV2.find(p=>p.id==="sqg11");
+assert.ok(qgXI&&qgXI.order===11&&qgXI.seriesId==="schwarzschild-qg");
+assertVersionedPublication(qgXI,{concept:"10.5281/zenodo.24794987",minRecord:24794988,minDate:"2026-12-03",minVersion:"1.0"});
+if(qgXI.doi==="10.5281/zenodo.24794988")assert.equal(qgXI.pdfSha256,"4891d9bcd60e682de8c85961e63933bedf3e65c03ed6691c7e56aeddfe3ffb51","Paper XI published bytes must match author PDF");
+assert.ok(qgXI.summary.includes("negative-kinetic surface sector")&&qgXI.summary.includes("fixed geometry"));
+for(const p of ["index.html","publications.html","sitemap.xml","publication-sqg10.html","research-relational-quantum-gravity.html","research/quantum-gravity-formal-lineage/index.html"])assert.ok(fs.readFileSync(p,"utf8").includes("publication-sqg11.html"),"Paper XI discovery missing: "+p);
+const qgXIHtml=fs.readFileSync("publication-sqg11.html","utf8");
+assert.ok(qgXIHtml.includes('name="citation_doi" content="'+qgXI.doi+'"')&&qgXIHtml.includes(qgXI.pdf));
+assert.ok(data.programDetails.qg.frontier.includes("Paper XII"));
 const qgSequenceDescription="A quantum scalar excitation is followed through a hierarchy of increasingly demanding mathematical and physical constraints, with each stage establishing what survives, what changes, what becomes identifiable, and what encounters an obstruction.";
 const qgSeries=data.series.find(x=>x.id==="schwarzschild-qg");
 assert.ok(qgSeries?.description.startsWith(qgSequenceDescription),
@@ -510,9 +519,9 @@ assert.ok(epcDirectionsMarkup.includes("<!-- ILC_EPC_DIRECTIONS_START -->\n"+
 // RDA-06: Qualified CH scientific progress is visible through a native
 // evidence disclosure without changing CH's scientific identity or paper standing.
 const chDirection=directions.find(d=>d.id==="CH-D01");
-assert.ok(chDirection&&chDirection.claims.length===9&&chDirection.obligations.length===7&&
- chDirection.obstructions.length===3,"CH scattering source record missing qualified new results and obligations");
-assert.ok(chDirection.claims.filter(c=>c.evidence==="formal_internal").length===8&&
+assert.ok(chDirection&&chDirection.claims.length===15&&chDirection.obligations.length===13&&
+ chDirection.obstructions.length===5,"CH scattering source record missing qualified new results and obligations");
+assert.ok(chDirection.claims.filter(c=>c.evidence==="formal_internal").length===14&&
  chDirection.claims.some(c=>c.id==="CH-D01-C05"&&c.evidence==="published"&&c.publication_id==="gps9")&&
  chDirection.publication_status==="unpublished_direction",
  "Published geometric Paper IX must support CH while separate kinematic scattering remains internal research");
@@ -753,11 +762,11 @@ assert.ok(qgExhibitJs.includes('document.addEventListener("click"'),
 const qgExhibitCss=fs.readFileSync("assets/css/qg-exhibit.css","utf8");
 assert.ok(qgExhibitCss.includes("overflow-x:clip")&&!qgExhibitCss.includes("overflow-x:hidden"),
  "Exhibit body must not establish an unintended scrolling container");
-assert.ok(qgExhibit.includes('qg-exhibit.css?v=4')&&qgExhibit.includes('qg-exhibit.js?v=3'),
+assert.ok(qgExhibit.includes('qg-exhibit.css?v=4')&&qgExhibit.includes('qg-exhibit.js?v=4'),
  "Navigation fix assets need refreshed browser cache keys");
 
 // A public, source-constrained interactive experience must be readable without JavaScript,
-// and must not present in-progress Paper XI as a completed scholarly publication.
+// and distinguishes published XI from the continuing XII inquiry.
 assert.ok(qgExhibit.includes('id="qx-inquiry-panels"')&&qgExhibit.includes('id="qx-inquiry-controls"'),
  "Curated inquiry reader and progressive enhancement controls are missing");
 assert.equal((qgExhibit.match(/class="qx-inquiry-panel" data-inquiry-path=/g)||[]).length,12,
@@ -776,10 +785,7 @@ assert.ok(qgExhibit.includes("Internal formally developed mathematical result")&
  qgExhibit.includes("not a published manuscript")&&
  qgExhibit.includes("strictly local")&&qgExhibit.includes("QGCO-07"),
  "Instrument pathway must distinguish a formal mathematical model from physical or published claims");
-assert.ok(qgExhibit.includes("Paper XI research notes in progress")&&
- qgExhibit.includes("No Paper XI publication, DOI")&&
- qgExhibit.includes("not yet a public scholarly publication"),
- "In-progress Paper XI status is not explicit");
+assert.ok(qgExhibit.includes("published Paper XI")&&qgExhibit.includes("https://doi.org/10.5281/zenodo.24794988")&&qgExhibit.includes("Paper XII investigates")&&!qgExhibit.includes("Paper XI research notes in progress"),"Published XI and continuing XII status must be explicit");
 assert.ok(qgExhibit.includes("https://doi.org/10.5281/zenodo.23990050"),
  "Guided inquiry missing published Paper X reference");
 assert.ok(qgExhibit.includes('id="qx-propose-form"')&&
@@ -793,7 +799,7 @@ assert.ok(qgExhibit.includes("It does not submit data to the site")&&
 assert.ok(qgExhibit.includes("Stage 2 · In development")&&
  qgExhibit.includes("not a publicly available conversational service"),
  "Stage-two capability must be clearly labeled in development");
-assert.ok(qgExhibit.includes("qg-inquiry.js?v=3"),
+assert.ok(qgExhibit.includes("qg-inquiry.js?v=4"),
  "Interactive controls require a versioned independently maintained client script");
 const publicInquiryIndex=JSON.parse(fs.readFileSync("research/atlas/inquiry-index.json","utf8"));
 assert.equal(publicInquiryIndex.schema_version,1,"Public inquiry index schema changed");
@@ -853,11 +859,76 @@ const chBrief=fs.readFileSync("when-gravitational-interaction-becomes-scattering
 for(const id of ["wave-lab","dominance-lab","energy-lab","routes-lab","fock-lab"])assert.ok(chBrief.includes('id="'+id+'"'),"Missing CH instrument "+id);
 assert.ok(chBrief.includes("Original unit-coupling nonidentity")&&chBrief.includes("exact ambient interaction")&&chBrief.includes("not a gravitational calculation")&&chBrief.includes("Surjectivity, equal wave ranges, unitarity and nonidentity have not yet been asserted")&&chBrief.includes("full normalized all-sector Bose interaction"));
 assert.ok(siteSitemap.includes("when-gravitational-interaction-becomes-scattering.html"),"CH briefing missing sitemap");
-for(const page of ["research-gaussian-celestial.html","publication-gps9.html","research.html","what-must-a-celestial-dictionary-preserve.html","support/concordia/research/index.html","support/concordia/index.html"])assert.ok(fs.readFileSync(page,"utf8").includes("when-gravitational-interaction-becomes-scattering.html"),"CH briefing missing discovery link: "+page);
-assert.ok(chDirection.claims.find(c=>c.id==="CH-D01-C08").scope.includes("unitarity, nonidentity")&&chDirection.claims.find(c=>c.id==="CH-D01-C09").scope.includes("orthogonal complement"));
-
 const chObs=fs.readFileSync("research-ch-scattering-observatory.html","utf8");
 for(const id of ["spectral","operators","geometry","preparation","packet","carrier","source-record","model-definition"])assert.ok(chObs.includes('id="'+id+'"'),"Missing observatory panel "+id);
 assert.ok(chObs.includes("Independent continuum benchmark")&&chObs.includes("not a positive-energy gravitational Hamiltonian")&&chObs.includes("No private coefficient banks")&&chObs.includes("Original unit-coupling nonidentity remains open."));
 assert.ok(siteSitemap.includes("research-ch-scattering-observatory.html"),"CH observatory missing sitemap");
 for(const page of ["when-gravitational-interaction-becomes-scattering.html","research-gaussian-celestial.html","publication-gps9.html","research.html","support/concordia/research/index.html","support/index.html"])assert.ok(fs.readFileSync(page,"utf8").includes("research-ch-scattering-observatory.html"),"CH observatory missing discovery link: "+page);
+for(const page of ["research-gaussian-celestial.html","publication-gps9.html","research.html","what-must-a-celestial-dictionary-preserve.html","support/concordia/research/index.html","support/concordia/index.html"])assert.ok(fs.readFileSync(page,"utf8").includes("when-gravitational-interaction-becomes-scattering.html"),"CH briefing missing discovery link: "+page);
+assert.ok(chDirection.claims.find(c=>c.id==="CH-D01-C08").scope.includes("unitarity, nonidentity")&&chDirection.claims.find(c=>c.id==="CH-D01-C09").scope.includes("orthogonal complement"));
+
+// Symplocology is the discipline; Symplectic Architecture is its constructive practice.
+const symplocology=fs.readFileSync("symplocology.html","utf8");
+for(const id of ["discipline","origins","orientation","scientific-principles","principles","interweaving","architecture","research-practice","competencies","fellowship","physical-identity","relational-constitution","dynamical-maintenance","lawful-interweaving","conditioned-emergence","relational-distinguishability","physical-continuation","prospective-capacity","representational-adequacy"])assert.ok(symplocology.includes('id="'+id+'"'),"Missing Symplocology section "+id);
+assert.ok(symplocology.includes("The science of interwoven structures.")&&symplocology.includes("A scientist specializing in the discovery, construction and integration")&&symplocology.includes("Symplectic Architecture is the constructive practice")&&symplocology.includes("An emerging scientific specialization")&&symplocology.includes("Fellowship applications are not open."));
+assert.ok(siteSitemap.includes("symplocology.html"),"Symplocology declaration missing sitemap");
+const principleRegistry=JSON.parse(fs.readFileSync("research/symplocology-principles.json","utf8"));
+assert.equal(principleRegistry.schema_version,1);
+assert.equal(principleRegistry.principles.length,9);
+assert.equal(new Set(principleRegistry.principles.map(p=>p.id)).size,principleRegistry.principles.length);
+assert.equal(new Set(principleRegistry.relationships.map(r=>r.id)).size,principleRegistry.relationships.length);
+const principleIds=new Set(principleRegistry.principles.map(p=>p.id));
+const relationKinds=new Set(["illustrates","scoped_realization","refines","motivates","tests","challenges"]);
+for(const p of principleRegistry.principles){
+ assert.match(p.id,/^SY-P[0-9]{2}$/);
+ assert.match(p.href,/^symplocology\.html#[a-z-]+$/);
+ assert.ok(symplocology.includes('id="'+p.href.split("#")[1]+'" data-principle-id="'+p.id+'"'),"Missing stable principle anchor: "+p.id);
+}
+for(const r of principleRegistry.relationships){
+ assert.match(r.id,/^SY-R[0-9]{4}$/);
+ assert.match(r.date,/^20[0-9]{2}-[0-9]{2}-[0-9]{2}$/);
+ assert.ok(principleIds.has(r.principle_id)&&relationKinds.has(r.kind)&&r.scope.length>20,"Unqualified principle relationship: "+r.id);
+ const basis=directions.flatMap(d=>[...d.claims,...d.obstructions,...d.obligations]).find(x=>x.id===r.basis_id);
+ assert.ok(basis,"Missing source-side scientific record: "+r.basis_id);
+ assert.match(r.href,/^[a-z0-9-]+\.html#[a-z-]+$/);
+ const [file,fragment]=r.href.split("#");
+ const page=fs.readFileSync(file,"utf8");
+ assert.ok(page.includes('id="'+fragment+'"')&&symplocology.includes('href="'+r.href+'"'),"Missing reciprocal research reference: "+r.id);
+ const principle=principleRegistry.principles.find(p=>p.id===r.principle_id);
+ assert.ok(page.includes('href="'+principle.href+'"'),"Missing article principle link: "+r.id);
+}
+const externalRegistry=JSON.parse(fs.readFileSync("research/scientific-correspondences.json","utf8"));
+assert.equal(externalRegistry.schema_version,1);
+assert.ok(externalRegistry.interfaces.length>=8);
+assert.equal(new Set(externalRegistry.interfaces.map(x=>x.id)).size,externalRegistry.interfaces.length);
+const correspondencePage=fs.readFileSync("what-must-a-celestial-dictionary-preserve.html","utf8");
+const externalStandings=new Set(["scoped_obstruction","proposed_benchmark","active_inquiry","prospective_interface","research_question"]);
+for(const x of externalRegistry.interfaces){
+ assert.match(x.id,/^[A-Z]+-EXT-[0-9]{2,}$/);
+ assert.ok(externalStandings.has(x.standing)&&x.next.length>20&&x.interface.length>15);
+ const source=directions.find(d=>d.id===x.direction_id);
+ assert.ok(source&&x.basis_ids.length>0&&x.basis_ids.every(id=>[...source.claims,...source.obstructions,...source.obligations].some(b=>b.id===id)));
+ assert.ok(x.references.length>0&&x.references.every(u=>u.startsWith("https://doi.org/")));
+ const start=correspondencePage.indexOf('data-interface-id="'+x.id+'"');
+ const end=correspondencePage.indexOf("</article>",start);
+ const card=correspondencePage.slice(start,end);
+ assert.ok(start>=0&&end>start&&card.includes(x.standing.replaceAll("_"," "))&&x.references.every(u=>card.includes('href="'+u+'"')));
+}
+const scatteringInterfaces=fs.readFileSync("when-gravitational-interaction-becomes-scattering.html","utf8");
+for(const id of ["physical-scattering-interfaces","massless-selection","scattering-equivalence","uncut-fock-dynamics"])assert.ok(scatteringInterfaces.includes('id="'+id+'"'));
+assert.ok(scatteringInterfaces.includes("bare source result")&&scatteringInterfaces.includes("deduction is proposed for formalization")&&scatteringInterfaces.includes("square-summable infinite occupation tail"));
+const representationBrief=fs.readFileSync("limits-of-representation.html","utf8");
+for(const id of ["continuum-obstruction","kinetic-obstruction","convergence-topology","continuing-inquiry","foundational-significance","scientific-standing"])assert.ok(representationBrief.includes('id="'+id+'"'));
+assert.ok(representationBrief.includes("no uniform positive energy gap")&&representationBrief.includes("no independent replay")&&representationBrief.includes("CH-D01-X04/X05"));
+assert.ok(siteSitemap.includes("limits-of-representation.html"));
+for(const page of ["research.html","research-gaussian-celestial.html","when-gravitational-interaction-becomes-scattering.html","what-must-a-celestial-dictionary-preserve.html","symplocology.html"])assert.ok(fs.readFileSync(page,"utf8").includes("limits-of-representation.html"),"Missing new research discovery link: "+page);
+
+for(const page of ["index.html","institute.html","methods.html","research.html","concordia/index.html","concordia/runtime/index.html","collaborate.html","support/index.html","support/concordia/index.html","support/fellowships/index.html"])assert.ok(fs.readFileSync(page,"utf8").includes('href="symplocology.html"'),"Symplocology discovery link missing: "+page);
+assert.ok(fs.readFileSync("institute.html","utf8").includes("Founder &amp; Lead Symplocist"));
+for(const page of ["collaborate.html","concordia/runtime/index.html","support/fellowships/index.html","support/concordia/index.html"])assert.ok(fs.readFileSync(page,"utf8").includes("ILC Fellowship in Symplocology"),"Fellowship identity missing: "+page);
+
+assert.ok(symplocology.includes("closed, nondegenerate two-form"),"Distinguish institutional and mathematical meanings of symplectic");
+assert.ok(symplocology.includes("The persistence of a physical entity through transformation may be characterized not by the invariance of its individual configuration, but by the preservation of those fundamental structures and relationships that constitute its physical identity.")&&symplocology.includes("Their broader applicability is itself a subject of research")&&symplocology.includes("Principles of scientific practice"),"Preserve foundational statement, scientific scope and practice distinction");
+const leadershipMarkup=fs.readFileSync("institute.html","utf8");
+assert.ok(leadershipMarkup.includes('src="assets/img/zed-james-portrait.webp"')&&fs.existsSync("assets/img/zed-james-portrait.webp"),"Leadership portrait missing");
+for(const p of ["index.html","institute.html","methods.html","research.html","concordia/index.html","symplocology.html"])assert.ok(fs.readFileSync(p,"utf8").includes("Symplectic Architecture")&&!fs.readFileSync(p,"utf8").includes("Scientific Architecture"),"Institutional architecture terminology out of sync: "+p);

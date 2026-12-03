@@ -52,10 +52,10 @@
       link:"publication-sqg10.html", label:"Paper X · physical history →"
     },
     {
-      papers:"Active research after X", title:"What must a further completion establish?",
-      intro:"The public series provides a substantial physical and mathematical foundation. Further inquiry tests terminal boundary variations, the quantum sector's transport, and global continuation.",
+      papers:"Paper XI → XII", title:"What must a further completion establish?",
+      intro:"Published Paper XI establishes geometric boundary response, material reconstruction and local same-mode continuation. Paper XII tests coupled transmission and quantum identity.",
       inherited:"The joined classical Einstein–scalar history, known physical-domain restrictions, and the original complete-action structure.",
-      demand:"Identify boundary and quantum-transmission requirements on the actual inherited carrier; prove compatibility or exhibit a scoped obstruction.",
+      demand:"Reduce the coupled regional, material and embedding dynamics; determine physical degrees of freedom, complete symplectic flux and quantum implementability.",
       next:"Which new mathematical interface would make another physical extension possible?",
       link:"/research/quantum-gravity-formal-lineage/#evidence", label:"See the standing of the research frontier →"
     }

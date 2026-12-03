@@ -8,9 +8,9 @@
   ],
   "overview": "What continues physically when a familiar mathematical description reaches its boundary?",
   "question": "What structure must persist for an original excitation to retain its identity as its representation changes?",
-  "foundation": "Paper X establishes an earned, domain-qualified Einstein–scalar history and scoped scalar-wave structures across a regular crossing. Later boundary and identity questions remain developing investigations.",
-  "limits": "A local classical continuation does not establish indefinite continuation, free-boundary stationarity in all variation classes, or transport of the full original quantum representation.",
-  "next": "Investigate local identity-preserving mode maps, justified quantum transport, and the distinct mathematical obligations of new boundary representations.",
+  "foundation": "Paper X establishes an earned, domain-qualified Einstein–scalar history and scoped scalar-wave structures across a regular crossing. Published Paper XI v1.0 determines the moving action's geometric first variation, invariant free-boundary obstruction, material scalar reconstruction and original indexed mode continuation. Paper XII investigates coupled transmission and quantum identity.",
+  "limits": "The local continuation and exact variational results do not establish indefinite continuation, stationarity under independently free external traces, full coupled transmission or transport of the original quantum representation. Material stress distinguishes admitted coherent means relative to fixed constitutive functions; it is not a completed quantum surface observable algebra.",
+  "next": "Establish coupled regional, surface and embedding evolution, reduce the physical degrees of freedom (including the negative-kinetic surface sector), and construct or obstruct a complete symplectic continuation and compatible quantum implementation.",
   "claims": [
     {
       "id": "QG-D02-C01",
@@ -24,6 +24,34 @@
       "statement": "General physical identity across a change of representation is a developing scientific hypothesis.",
       "evidence": "hypothesis",
       "scope": "Not established as a universal continuation or identity theorem."
+    },
+    {
+      "id": "QG-D02-C03",
+      "statement": "Paper XI establishes the geometrically normalized moving-domain action response and a relative four-axis differential, with a positive leading material response on the selected phase-zero, clock-zero positive-mass branch.",
+      "evidence": "published",
+      "publication_id": "sqg11",
+      "scope": "Specified regular finite collars, admissible graph/clock/metric/scalar variation families, and source anchor; no uniform sign for arbitrary heights or full free-boundary stationarity."
+    },
+    {
+      "id": "QG-D02-C04",
+      "statement": "Paper XI establishes independent free scalar and induced-metric nonstationarity, regular seam cancellation and the corner-dependent fixed-cut action additivity criterion.",
+      "evidence": "published",
+      "publication_id": "sqg11",
+      "scope": "Non-null external cuts in the stated regular regions and variation classes; spherical scalar/radius response gap and timelike spherical graphs are local. A variational obstruction does not terminate the joined physical history."
+    },
+    {
+      "id": "QG-D02-C05",
+      "statement": "On the expanding material interval, fixed constitutive stress reconstructs the scalar value, separates admitted constant-shift coherent means with equal relative Einstein sources, and selects zero shift at fixed geometry.",
+      "evidence": "published",
+      "publication_id": "sqg11",
+      "scope": "Fixed material constitutive functions and classical stress of represented coherent means; translated constitutive reference preserves the response. Compensating metric/embedding directions and quantum surface observables remain open."
+    },
+    {
+      "id": "QG-D02-C06",
+      "statement": "Paper XI constructs local same-data continuations of the original indexed scalar modes, common current limits and surface Hessian reciprocity.",
+      "evidence": "published",
+      "publication_id": "sqg11",
+      "scope": "Local physical wave domains and finite real mode combinations; finite-box current balance includes radial flux. No completed symplectic isomorphism or unitary Fock implementation is claimed."
     }
   ],
   "obligations": [
@@ -33,14 +61,22 @@
     },
     {
       "id": "QG-D02-O02",
-      "question": "Differentiate physical continuation from natural-boundary variational stationarity."
+      "question": "Determine the coupled regional, surface and embedding transmission law and compatible physical phase space beyond Paper XI's established free-boundary obstruction."
+    },
+    {
+      "id": "QG-D02-O03",
+      "question": "Determine whether the negative-kinetic material scalar sector survives constraint reduction as an independent propagating degree of freedom."
+    },
+    {
+      "id": "QG-D02-O04",
+      "question": "Establish existence, uniqueness and continuous dependence of the coupled evolution and the complete bulk, surface and corner symplectic form; test Weyl correspondence and Fock implementability."
     }
   ],
   "obstructions": [
     {
       "id": "QG-D02-X01",
-      "summary": "A specified free-boundary stationarity problem has additional obligations beyond classical joined-solution existence.",
-      "standing": "research_obligation"
+      "summary": "Paper XI establishes nonstationarity of the unaugmented complete action for independently free scalar and induced-metric traces on the specified regular cuts; this is distinct from termination of a joined solution.",
+      "standing": "published"
     }
   ],
   "relationships": [
@@ -81,6 +117,21 @@
       "affects": [
         "inquiries"
       ]
+    },
+    {
+      "id": "QG-D02-H0004",
+      "date": "2026-12-03",
+      "event": "publication",
+      "summary": "Admitted Paper XI v1.0, DOI 10.5281/zenodo.24794988, as published boundary response, material refinement and local mode continuation. Promoted the scoped free-boundary obstruction to published standing; moved the constructive frontier to coupled transmission and quantum identity.",
+      "affects": [
+        "foundation",
+        "limits",
+        "next",
+        "claims",
+        "obligations",
+        "obstructions",
+        "inquiries"
+      ]
     }
   ],
   "publication_status": "unpublished_direction",
@@ -94,19 +145,24 @@
     {
       "path": "history",
       "label": "Physical history",
-      "scope": "The published Paper X joined Einstein–scalar solution supports the local continuation question; free-clock stationarity remains a distinct developing research obligation.",
+      "scope": "Published Papers X–XI distinguish regular joined Einstein–scalar history from the invariant obstruction to independently free boundary traces on specified cuts.",
       "basis_ids": [
         "QG-D02-C01",
-        "QG-D02-O02"
+        "QG-D02-C03",
+        "QG-D02-C04",
+        "QG-D02-X01"
       ]
     },
     {
       "path": "identity",
       "label": "Physical identity",
-      "scope": "The continuing excitation's identity is an open research problem requiring justified quantum-state transport; the local classical continuation alone does not establish it.",
+      "scope": "Published Paper XI gives local original-mode extensions and material refinement of source equivalence; complete coupled symplectic and quantum transport is the Paper XII research question.",
       "basis_ids": [
         "QG-D02-C02",
-        "QG-D02-O01"
+        "QG-D02-C05",
+        "QG-D02-C06",
+        "QG-D02-O01",
+        "QG-D02-O04"
       ]
     }
   ]

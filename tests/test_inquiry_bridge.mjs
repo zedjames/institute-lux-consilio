@@ -26,12 +26,13 @@ const history=index.paths[0],identity=index.paths[1],scale=index.paths[2],observ
 assert.ok(observation.basis.some(x=>x.id==="QG-D01-C03"&&x.standing==="formal_internal"));
 assert.ok(observation.basis.every(x=>!x.publication_id),"Internal instrument must not be presented as a separate published paper");
 assert.ok(history.basis.some(x=>x.publication_id==="sqg10"&&x.doi&&x.publication_page==="publication-sqg10.html"));
-assert.ok(identity.basis.every(x=>!x.publication_id),"Hypothesis cannot inherit the published Paper X authority");
+assert.ok(identity.basis.some(x=>x.publication_id==="sqg11")&&identity.basis.some(x=>x.standing==="hypothesis"&&!x.publication_id),"Published XI mode results and open identity hypothesis must retain distinct authority");
+assert.ok(history.basis.some(x=>x.publication_id==="sqg11"));
 assert.ok(scale.basis.every(x=>!x.publication_id),"The across-scale hypothesis cannot claim a published QG theorem");
 const exhibit=fs.readFileSync("research/quantum-gravity-formal-lineage/index.html","utf8");
 assert.equal(replaceInquiryProvenance(exhibit,renderInquiryProvenance(index)),exhibit,
  "Source cards must reproduce exactly from approved direction records");
-assert.ok(exhibit.includes('qg-inquiry.js?v=3')&&exhibit.includes('qg-exhibit.css?v=4'));
+assert.ok(exhibit.includes('qg-inquiry.js?v=4')&&exhibit.includes('qg-exhibit.css?v=4'));
 for(const p of index.paths){
  assert.ok(exhibit.includes('data-inquiry-source-for="'+p.path+'"'));
  assert.ok(exhibit.includes('data-inquiry-direction-id="'+p.direction_id+'"'));
