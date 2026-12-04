@@ -94,6 +94,14 @@ jobs:
         run: |
           python3 -m pip install playwright
           python3 -m playwright install --with-deps chromium
+      - name: Verify Guided Cognitive Encounters
+        run: python3 tests/test_guided_encounters_browser.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: guided-encounter-previews
+          path: /tmp/guided-encounter-screenshots
+          if-no-files-found: ignore
       - name: Verify Projection and Governance Lesson 1
         run: python3 tests/test_projection_governance_lesson01_browser.py
       - uses: actions/upload-artifact@v4
