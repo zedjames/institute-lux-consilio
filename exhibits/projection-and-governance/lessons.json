@@ -119,7 +119,8 @@
           "summary": "Explore replaceable cognitive processes serving a continuing resident.",
           "competency": "Distinguish cognition, expression, identity and authority.",
           "leadsTo": "How does the human operator establish the relationship?",
-          "status": "planned"
+          "status": "published",
+          "route": "exhibits/projection-and-governance/lesson-10/"
         },
         {
           "number": 11,
