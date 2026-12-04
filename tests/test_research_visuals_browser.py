@@ -15,7 +15,7 @@ threading.Thread(target=server.serve_forever, daemon=True).start()
 origin = f"http://127.0.0.1:{server.server_port}/"
 programs = [
     ("research-health-formally-defined.html", "health-formally-defined-e92b2416.png"),
-    ("research-kinetic-organization-biological-function.html", "kinetic-global-selection.png"),
+    ("research-kinetic-organization-biological-function.html", "kinetic-selection-comparison-f07eec98.png"),
     ("research-gaussian-celestial.html", "celestial-representation.png"),
 ]
 try:
