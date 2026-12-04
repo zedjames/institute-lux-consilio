@@ -39,7 +39,7 @@ for(const key of ["programs","emergingPrograms","themes","questions","publicatio
 }
 const root=new Set(fs.readdirSync("."));
 const navPages=[...root].filter(p=>p.endsWith(".html")&&!p.startsWith("preview-")).sort()
- .concat(["concordia/index.html","concordia/inventory/index.html","concordia/runtime/index.html","research/atlas/index.html","research/quantum-gravity-formal-lineage/index.html","exhibits/projection-and-governance/index.html","support/index.html","support/concordia/index.html","support/concordia/research/index.html","support/concordia/brief/index.html","support/patrons/index.html","support/partnerships/index.html","support/fellowships/index.html","support/stewardship/index.html","support/stewardship/2026-baseline/index.html"]);
+ .concat(["concordia/index.html","concordia/inventory/index.html","concordia/runtime/index.html","research/atlas/index.html","research/quantum-gravity-formal-lineage/index.html","exhibits/projection-and-governance/index.html","exhibits/projection-and-governance/lesson-01/index.html","support/index.html","support/concordia/index.html","support/concordia/research/index.html","support/concordia/brief/index.html","support/patrons/index.html","support/partnerships/index.html","support/fellowships/index.html","support/stewardship/index.html","support/stewardship/2026-baseline/index.html"]);
 // Require the exact Cloudflare script, exactly once per published page.
 for(const page of navPages){
  const html=fs.readFileSync(page,"utf8");
@@ -1008,7 +1008,16 @@ assert.ok(fs.readFileSync("research-gaussian-celestial.html","utf8").includes("3
  assert.equal(new Set(lessons.map(l=>l.title)).size,20);
  for(const l of lessons){
   assert.ok(l.focus&&l.summary&&l.competency&&l.leadsTo);
-  assert.equal(l.status,"planned");
+  assert.ok(["planned","published"].includes(l.status));
+  if(l.status==="published"){
+   assert.ok(l.route&&l.route.startsWith(exhibitRoute)&&fs.existsSync(l.route+"index.html"));
+   const page=fs.readFileSync(l.route+"index.html","utf8");
+   assert.ok(html.includes('href="'+l.route+'"'));
+   assert.ok(page.includes('href="'+exhibitRoute+'#exploration"'));
+   assert.ok(!/href="#[^"]+"/.test(page),"Use route-qualified lesson fragments");
+   assert.ok(!/\b(?:FFB|ILC)-(?:SCI|PILOT)-\d+\b/i.test(page),"Private resident identifiers must remain outside lessons");
+   assert.ok(fs.readFileSync("sitemap.xml","utf8").includes("<loc>https://instituteluxconsilio.org/"+l.route+"</loc>"));
+  }else assert.ok(!l.route,"Planned lessons must not link to nonexistent pages");
   assert.ok(html.includes('data-lesson="'+l.number+'"'));
  }
  assert.ok(html.includes('<link rel="canonical" href="https://instituteluxconsilio.org/exhibits/projection-and-governance/">'));
