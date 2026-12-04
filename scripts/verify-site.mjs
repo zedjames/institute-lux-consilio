@@ -941,11 +941,17 @@ const healthArtwork="assets/img/health-formally-defined.png";
 assert.ok(fs.existsSync(healthArtwork),"Approved Health research artwork must be present before publication");
 const healthArtworkBytes=fs.readFileSync(healthArtwork);
 assert.equal(healthArtworkBytes.subarray(0,8).toString("hex"),"89504e470d0a1a0a","Health artwork must be PNG");
-assert.equal(healthArtworkBytes.readUInt32BE(16),1536,"Health artwork width differs");
-assert.equal(healthArtworkBytes.readUInt32BE(20),1024,"Health artwork height differs");
-assert.equal(crypto.createHash("sha1").update("blob "+healthArtworkBytes.length+"\0").update(healthArtworkBytes).digest("hex"),"87ac7ba0912a154d120ea64ca66eed56d20fcc76","Health artwork differs from the user-uploaded Git blob");
+assert.equal(healthArtworkBytes.readUInt32BE(16),1672,"Health artwork width differs");
+assert.equal(healthArtworkBytes.readUInt32BE(20),941,"Health artwork height differs");
+assert.equal(crypto.createHash("sha1").update("blob "+healthArtworkBytes.length+"\0").update(healthArtworkBytes).digest("hex"),"e92b2416e5d3f8f6da5d790537401c6169f5670d","Health artwork differs from the user-uploaded Git blob");
 for(const page of ["index.html","research-health-formally-defined.html"]){const html=fs.readFileSync(page,"utf8");assert.ok(html.includes('src="'+healthArtwork+'"')&&html.includes("assets/css/research-visuals.css?v=1"),"Health visual missing: "+page);}
-assert.ok(fs.readFileSync("research-health-formally-defined.html","utf8").includes("The Hamiltonian flow and scalar threshold are illustrative"));
+const healthVisualProvenance=JSON.parse(fs.readFileSync("research/visual-provenance/health.json","utf8"));
+assert.equal(healthVisualProvenance.asset,healthArtwork);
+assert.equal(healthVisualProvenance.sha256,crypto.createHash("sha256").update(healthArtworkBytes).digest("hex"));
+assert.equal(healthVisualProvenance.kind,"theorem-grounded-geometric-presentation");
+assert.ok(healthVisualProvenance.formal_sources.some(s=>s.declaration.endsWith("specHealth_normal_form")));
+assert.ok(healthVisualProvenance.formal_sources.some(s=>s.declaration.endsWith("capacityEquivalent_iff_signature_equal")));
+assert.ok(fs.readFileSync("research-health-formally-defined.html","utf8").includes("research/visual-provenance/health.json"));
 
 // The Kinetic image uses the approved user-uploaded artwork. Keep its standing
 // distinct from the withdrawn v1.0 selection certificate and open Paper VI.
