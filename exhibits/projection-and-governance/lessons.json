@@ -1,7 +1,7 @@
 {
   "schema": "ilc.projection-governance.exploration.v1",
   "title": "Understanding Governance",
-  "standing": "planned",
+  "standing": "in-development",
   "movements": [
     {
       "number": 1,
@@ -15,7 +15,8 @@
           "summary": "Begin with an orchestra and the relationships that make collective performance possible.",
           "competency": "Identify constituents, their relationships, and capacities of the whole.",
           "leadsTo": "What determines those capacities?",
-          "status": "planned"
+          "status": "published",
+          "route": "exhibits/projection-and-governance/lesson-01/"
         },
         {
           "number": 2,

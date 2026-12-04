@@ -48,10 +48,20 @@ jobs:
       - run: node scripts/build-support-pages.mjs --check
       - run: node tests/test_support.mjs
       - run: node scripts/verify-site.mjs
+      - run: node --check assets/js/projection-governance-lesson01.mjs
+      - run: node tests/test_projection_governance_lesson01.mjs
       - name: Install browser regression dependencies
         run: |
           python3 -m pip install playwright
           python3 -m playwright install --with-deps chromium
+      - name: Verify Projection and Governance Lesson 1
+        run: python3 tests/test_projection_governance_lesson01_browser.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: projection-governance-lesson01-previews
+          path: /tmp/projection-governance-lesson01-screenshots
+          if-no-files-found: ignore
       - name: Verify the three research visuals in the actual browser
         run: python3 tests/test_research_visuals_browser.py
       - name: Verify Symplocology and prospective fellowship presentation
