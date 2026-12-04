@@ -73,8 +73,8 @@ try:
         offline=browser.new_page(java_script_enabled=False)
         offline.route("**/*",lambda r:r.continue_() if r.request.url.startswith(origin) else r.abort())
         offline.goto(origin+route,wait_until="domcontentloaded")
-        assert offline.locator("#constitution-controls").is_disabled()
-        assert offline.locator("#request-controls").is_disabled()
+        assert offline.locator("#constitution-controls").evaluate("(el) => el.tagName === 'FIELDSET' && el.disabled && el.querySelectorAll('input, select, button, textarea').length > 0 && Array.from(el.querySelectorAll('input, select, button, textarea')).every(control => control.matches(':disabled'))")
+        assert offline.locator("#request-controls").evaluate("(el) => el.tagName === 'FIELDSET' && el.disabled && el.querySelectorAll('input, select, button, textarea').length > 0 && Array.from(el.querySelectorAll('input, select, button, textarea')).every(control => control.matches(':disabled'))")
         assert offline.locator("#lab-capacities").inner_text()=="3 / 3"
         assert "JavaScript is disabled" in offline.locator("noscript").inner_text()
         browser.close()

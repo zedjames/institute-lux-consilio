@@ -68,7 +68,7 @@ try:
         offline=browser.new_page(java_script_enabled=False)
         offline.route("**/*",lambda r:r.continue_() if r.request.url.startswith(origin) else r.abort())
         offline.goto(origin+route,wait_until="domcontentloaded")
-        assert offline.locator("#charter-controls").is_disabled()
+        assert offline.locator("#charter-controls").evaluate("(el) => el.tagName === 'FIELDSET' && el.disabled && el.querySelectorAll('input, select, button, textarea').length > 0 && Array.from(el.querySelectorAll('input, select, button, textarea')).every(control => control.matches(':disabled'))")
         assert offline.locator("#charter-verdict").get_attribute("data-coherent")=="false"
         assert offline.locator("#save-charter").is_disabled()
         assert "JavaScript is disabled" in offline.locator("noscript").inner_text()
