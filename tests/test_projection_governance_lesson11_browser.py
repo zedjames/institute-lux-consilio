@@ -1,0 +1,87 @@
+import functools
+import http.server
+import pathlib
+import threading
+from playwright.sync_api import sync_playwright
+class Quiet(http.server.SimpleHTTPRequestHandler):
+    def log_message(self,*args):
+        pass
+root=pathlib.Path(__file__).resolve().parents[1]
+server=http.server.ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,directory=str(root)))
+threading.Thread(target=server.serve_forever,daemon=True).start()
+origin=f"http://127.0.0.1:{server.server_port}/"
+route="exhibits/projection-and-governance/lesson-11/"
+out=pathlib.Path("/tmp/projection-governance-lesson11-screenshots")
+out.mkdir(exist_ok=True)
+try:
+    with sync_playwright() as p:
+        browser=p.chromium.launch(headless=True,args=["--no-sandbox"])
+        page=browser.new_page(viewport={"width":1440,"height":950},reduced_motion="reduce")
+        errors=[]
+        page.on("pageerror",lambda e:errors.append(str(e)))
+        page.route("**/*",lambda r:r.continue_() if r.request.url.startswith(origin) else r.abort())
+        page.goto(origin+"exhibits/projection-and-governance/",wait_until="domcontentloaded")
+        page.locator("#lesson-11 h4 a").click()
+        assert page.url==origin+route
+        assert page.locator("h1").inner_text()=="What happens when a human expresses an intention?"
+        page.wait_for_function("!document.getElementById('intention-controls').disabled")
+        verdict=page.locator("#intention-verdict")
+        attempt=page.locator("#attempt-run")
+        receipt=page.locator("#attempt-result")
+        assert verdict.get_attribute("data-standing")=="withheld"
+        attempt.click()
+        assert receipt.get_attribute("data-outcome")=="withheld"
+        assert attempt.is_disabled()
+        page.locator("[data-preset='ready']").click()
+        assert verdict.get_attribute("data-standing")=="proposal"
+        assert receipt.get_attribute("data-outcome")=="none"
+        attempt.click()
+        assert receipt.get_attribute("data-outcome")=="simulated"
+        assert "1 remain" in page.locator("#attempt-detail").inner_text()
+        page.locator("#units-select").select_option("3")
+        assert verdict.get_attribute("data-standing")=="withheld"
+        assert "remaining allowance" in page.locator("#intention-reason").inner_text()
+        page.locator("#units-select").select_option("5")
+        assert "run ceiling" in page.locator("#intention-reason").inner_text()
+        page.locator("[data-preset='ready']").click()
+        page.locator("#scope-select").select_option("restricted")
+        assert verdict.get_attribute("data-standing")=="withheld"
+        page.locator("[data-preset='expired']").click()
+        assert "expired" in page.locator("#intention-reason").inner_text()
+        page.locator("[data-preset='ready']").click()
+        page.locator("[data-condition='selection']").uncheck()
+        assert verdict.get_attribute("data-standing")=="withheld"
+        page.locator("[data-condition='selection']").check()
+        page.locator("[data-condition='route']").uncheck()
+        assert verdict.get_attribute("data-standing")=="withheld"
+        page.locator("[data-preset='ready']").click()
+        page.locator("#units-select").select_option("2")
+        attempt.click()
+        assert "0 remain" in page.locator("#attempt-detail").inner_text()
+        page.locator("#intention-lab").screenshot(path=str(out/"lab-desktop.png"))
+        for width in (1440,1024,768,390,320):
+            page.set_viewport_size({"width":width,"height":900})
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+2"),f"Lesson 11 overflow at {width}px"
+        page.set_viewport_size({"width":390,"height":844})
+        page.locator("#intention-lab").screenshot(path=str(out/"lab-mobile.png"))
+        page.evaluate("window.scrollTo(0,0)")
+        page.screenshot(path=str(out/"lesson-mobile.png"))
+        page.set_viewport_size({"width":1440,"height":950})
+        page.screenshot(path=str(out/"lesson-desktop.png"))
+        page.locator(".pgl-next-card a").click()
+        assert page.url.endswith("exhibits/projection-and-governance/#lesson-12")
+        assert page.locator("#lesson-12").count()==1
+        page.goto(origin+"exhibits/projection-and-governance/lesson-10/",wait_until="domcontentloaded")
+        page.locator(".pgl-next-card a").click()
+        assert page.url==origin+route
+        assert not errors,errors
+        offline=browser.new_page(java_script_enabled=False)
+        offline.route("**/*",lambda r:r.continue_() if r.request.url.startswith(origin) else r.abort())
+        offline.goto(origin+route,wait_until="domcontentloaded")
+        assert offline.locator("#intention-controls").is_disabled()
+        assert offline.locator("#attempt-run").is_disabled()
+        assert "JavaScript is disabled" in offline.locator("noscript").inner_text()
+        browser.close()
+finally:
+    server.shutdown()
+    server.server_close()

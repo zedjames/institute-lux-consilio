@@ -129,7 +129,8 @@
           "summary": "Distinguish a question, research purpose, commission and authorized execution.",
           "competency": "Identify which permissions a particular intention requires.",
           "leadsTo": "How does the resident conduct an investigation?",
-          "status": "planned"
+          "status": "published",
+          "route": "exhibits/projection-and-governance/lesson-11/"
         },
         {
           "number": 12,
