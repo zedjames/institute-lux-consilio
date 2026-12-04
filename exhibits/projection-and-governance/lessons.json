@@ -223,7 +223,8 @@
           "summary": "Bring the preceding competencies together into an educational governance charter for a familiar setting.",
           "competency": "Formulate and review a coherent hypothetical governance specification.",
           "leadsTo": "How might independently governed environments collaborate?",
-          "status": "planned"
+          "status": "published",
+          "route": "exhibits/projection-and-governance/lesson-19/"
         },
         {
           "number": 20,
