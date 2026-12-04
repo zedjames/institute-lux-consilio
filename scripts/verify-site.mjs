@@ -972,12 +972,15 @@ assert.equal(kineticVisualProvenance.comparison.gain,"24939/25000");
 assert.ok(fs.readFileSync("research-kinetic-organization-biological-function.html","utf8").includes("research/visual-provenance/kinetic.json"));
 
 // Celestial artwork represents the published scoped dimension sequence, not scattering data.
-const celestialArtwork="assets/img/celestial-representation.png";
+const celestialArtwork="assets/img/ch-observed-quadratic-2d94ea58.png";
 assert.ok(fs.existsSync(celestialArtwork),"Approved Celestial research artwork must be present before publication");
 const celestialArtworkBytes=fs.readFileSync(celestialArtwork);
 assert.equal(celestialArtworkBytes.subarray(0,8).toString("hex"),"89504e470d0a1a0a","Celestial artwork must be PNG");
-assert.equal(celestialArtworkBytes.readUInt32BE(16),1672);
-assert.equal(celestialArtworkBytes.readUInt32BE(20),941);
-assert.equal(crypto.createHash("sha256").update(celestialArtworkBytes).digest("hex"),"133ada8f9373b934cc93783a4f124ad0cf3d014963a62ac7f7bbd080fb8c48df","Celestial artwork differs from approved image");
+assert.equal(celestialArtworkBytes.readUInt32BE(16),2400);
+assert.equal(celestialArtworkBytes.readUInt32BE(20),1350);
+assert.equal(crypto.createHash("sha1").update("blob "+celestialArtworkBytes.length+"\0").update(celestialArtworkBytes).digest("hex"),"2d94ea58d370a2782456c17467f4fd30f05165cc","Celestial artwork differs from approved upload");
+const celestialVisualProvenance=JSON.parse(fs.readFileSync("research/visual-provenance/celestial.json","utf8"));
+assert.equal(celestialVisualProvenance.asset,celestialArtwork);
+assert.deepEqual(celestialVisualProvenance.osculating_dimensions,[320,326,347,347]);
 for(const page of ["index.html","research-gaussian-celestial.html"]){const html=fs.readFileSync(page,"utf8");assert.ok(html.includes('src="'+celestialArtwork+'"')&&html.includes("assets/css/research-visuals.css?v=1"),"Celestial visual missing: "+page);}
 assert.ok(fs.readFileSync("research-gaussian-celestial.html","utf8").includes("326 → 347 → 347"));

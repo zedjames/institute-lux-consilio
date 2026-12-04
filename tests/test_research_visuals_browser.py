@@ -16,7 +16,7 @@ origin = f"http://127.0.0.1:{server.server_port}/"
 programs = [
     ("research-health-formally-defined.html", "health-formally-defined-e92b2416.png"),
     ("research-kinetic-organization-biological-function.html", "kinetic-selection-comparison-f07eec98.png"),
-    ("research-gaussian-celestial.html", "celestial-representation.png"),
+    ("research-gaussian-celestial.html", "ch-observed-quadratic-2d94ea58.png"),
 ]
 try:
     with sync_playwright() as p:
