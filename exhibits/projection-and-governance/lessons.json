@@ -109,7 +109,8 @@
           "summary": "Follow a fictional resident through sessions, restoration and an explicit fork.",
           "competency": "Explain how genesis, lineage, Memory and continuity establish computational identity.",
           "leadsTo": "Where does its cognitive activity come from?",
-          "status": "planned"
+          "status": "published",
+          "route": "exhibits/projection-and-governance/lesson-09/"
         },
         {
           "number": 10,
