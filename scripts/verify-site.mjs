@@ -39,7 +39,7 @@ for(const key of ["programs","emergingPrograms","themes","questions","publicatio
 }
 const root=new Set(fs.readdirSync("."));
 const navPages=[...root].filter(p=>p.endsWith(".html")&&!p.startsWith("preview-")).sort()
- .concat(["concordia/index.html","concordia/inventory/index.html","concordia/runtime/index.html","research/atlas/index.html","research/quantum-gravity-formal-lineage/index.html","exhibits/projection-and-governance/index.html","exhibits/projection-and-governance/lesson-01/index.html","exhibits/projection-and-governance/lesson-02/index.html","exhibits/projection-and-governance/lesson-03/index.html","exhibits/projection-and-governance/lesson-04/index.html","exhibits/projection-and-governance/lesson-05/index.html","exhibits/projection-and-governance/lesson-06/index.html","exhibits/projection-and-governance/lesson-07/index.html","exhibits/projection-and-governance/lesson-08/index.html","exhibits/projection-and-governance/lesson-09/index.html","exhibits/projection-and-governance/lesson-10/index.html","exhibits/projection-and-governance/lesson-11/index.html","exhibits/projection-and-governance/lesson-12/index.html","exhibits/projection-and-governance/lesson-13/index.html","exhibits/projection-and-governance/lesson-14/index.html","exhibits/projection-and-governance/lesson-15/index.html","exhibits/projection-and-governance/lesson-16/index.html","exhibits/projection-and-governance/lesson-17/index.html","exhibits/projection-and-governance/lesson-18/index.html","exhibits/projection-and-governance/lesson-19/index.html","support/index.html","support/concordia/index.html","support/concordia/research/index.html","support/concordia/brief/index.html","support/patrons/index.html","support/partnerships/index.html","support/fellowships/index.html","support/stewardship/index.html","support/stewardship/2026-baseline/index.html"]);
+ .concat(["concordia/index.html","concordia/inventory/index.html","concordia/runtime/index.html","research/atlas/index.html","research/quantum-gravity-formal-lineage/index.html","exhibits/projection-and-governance/index.html","exhibits/projection-and-governance/lesson-01/index.html","exhibits/projection-and-governance/lesson-02/index.html","exhibits/projection-and-governance/lesson-03/index.html","exhibits/projection-and-governance/lesson-04/index.html","exhibits/projection-and-governance/lesson-05/index.html","exhibits/projection-and-governance/lesson-06/index.html","exhibits/projection-and-governance/lesson-07/index.html","exhibits/projection-and-governance/lesson-08/index.html","exhibits/projection-and-governance/lesson-09/index.html","exhibits/projection-and-governance/lesson-10/index.html","exhibits/projection-and-governance/lesson-11/index.html","exhibits/projection-and-governance/lesson-12/index.html","exhibits/projection-and-governance/lesson-13/index.html","exhibits/projection-and-governance/lesson-14/index.html","exhibits/projection-and-governance/lesson-15/index.html","exhibits/projection-and-governance/lesson-16/index.html","exhibits/projection-and-governance/lesson-17/index.html","exhibits/projection-and-governance/lesson-18/index.html","exhibits/projection-and-governance/lesson-19/index.html","exhibits/projection-and-governance/lesson-20/index.html","support/index.html","support/concordia/index.html","support/concordia/research/index.html","support/concordia/brief/index.html","support/patrons/index.html","support/partnerships/index.html","support/fellowships/index.html","support/stewardship/index.html","support/stewardship/2026-baseline/index.html"]);
 // Require the exact Cloudflare script, exactly once per published page.
 for(const page of navPages){
  const html=fs.readFileSync(page,"utf8");
@@ -997,13 +997,15 @@ assert.deepEqual(celestialVisualProvenance.osculating_dimensions,[320,326,347,34
 for(const page of ["index.html","research-gaussian-celestial.html"]){const html=fs.readFileSync(page,"utf8");assert.ok(html.includes('src="'+celestialArtwork+'"')&&html.includes("assets/css/research-visuals.css?v=1"),"Celestial visual missing: "+page);}
 assert.ok(fs.readFileSync("research-gaussian-celestial.html","utf8").includes("326 → 347 → 347"));
 
- // Projection and Governance: exhibit and planned lesson sequence.
+ // Projection and Governance: completed exhibit lesson sequence.
 {
  const exhibitRoute="exhibits/projection-and-governance/";
  const html=fs.readFileSync(exhibitRoute+"index.html","utf8");
  const plan=JSON.parse(fs.readFileSync(exhibitRoute+"lessons.json","utf8"));
  assert.equal(plan.movements.length,5);
+ assert.equal(plan.standing,"complete");
  const lessons=plan.movements.flatMap(m=>m.lessons);
+ assert.ok(lessons.every(l=>l.status==="published"),"All twenty lessons must be published");
  assert.deepEqual(lessons.map(l=>l.number),Array.from({length:20},(_,i)=>i+1));
  assert.equal(new Set(lessons.map(l=>l.title)).size,20);
  for(const l of lessons){

@@ -1,7 +1,7 @@
 {
   "schema": "ilc.projection-governance.exploration.v1",
   "title": "Understanding Governance",
-  "standing": "in-development",
+  "standing": "complete",
   "movements": [
     {
       "number": 1,
@@ -233,7 +233,8 @@
           "summary": "Explore shared resources, boundaries, accountability and lawful exchange among institutions.",
           "competency": "Apply Symplocological inquiry to networks of organizations and identify unresolved questions.",
           "leadsTo": "Continue into philosophical, mathematical and institutional research.",
-          "status": "planned"
+          "status": "published",
+          "route": "exhibits/projection-and-governance/lesson-20/"
         }
       ]
     }
