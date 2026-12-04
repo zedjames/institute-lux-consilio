@@ -955,15 +955,21 @@ assert.ok(fs.readFileSync("research-health-formally-defined.html","utf8").includ
 
 // The Kinetic image uses the approved user-uploaded artwork. Keep its standing
 // distinct from the withdrawn v1.0 selection certificate and open Paper VI.
-const kineticArtwork="assets/img/kinetic-global-selection.png";
+const kineticArtwork="assets/img/kinetic-selection-comparison-f07eec98.png";
 assert.ok(fs.existsSync(kineticArtwork),"Approved Kinetic research artwork must be present before publication");
 const kineticArtworkBytes=fs.readFileSync(kineticArtwork);
 assert.equal(kineticArtworkBytes.subarray(0,8).toString("hex"),"89504e470d0a1a0a","Kinetic artwork must be PNG");
-assert.equal(crypto.createHash("sha1").update("blob "+kineticArtworkBytes.length+"\0").update(kineticArtworkBytes).digest("hex"),"e749e5042fefab3819cfed1697b84972de6ea6a0","Kinetic artwork differs from the user-uploaded Git blob");
+assert.equal(crypto.createHash("sha1").update("blob "+kineticArtworkBytes.length+"\0").update(kineticArtworkBytes).digest("hex"),"f07eec98a3a7777d13448de8dcc5b9ae318edf2c","Kinetic artwork differs from the user-uploaded Git blob");
 for(const page of ["index.html","research-kinetic-organization-biological-function.html"]){const html=fs.readFileSync(page,"utf8");assert.ok(html.includes('src="'+kineticArtwork+'"')&&html.includes("assets/css/research-visuals.css?v=1"),"Kinetic visual missing: "+page);}
 const kineticVisualHome=fs.readFileSync("index.html","utf8");
 assert.ok(kineticVisualHome.includes('<a class="feature-card" href="research-kinetic-organization-biological-function.html">')&&kineticVisualHome.includes('href="research-relational-morphogenesis.html"'),"Feature Kinetic without removing the morphogenesis program");
-assert.ok(fs.readFileSync("research-kinetic-organization-biological-function.html","utf8").includes("replacement singleton selection result remains conditional"));
+assert.equal(kineticArtworkBytes.readUInt32BE(16),2400);
+assert.equal(kineticArtworkBytes.readUInt32BE(20),1350);
+const kineticVisualProvenance=JSON.parse(fs.readFileSync("research/visual-provenance/kinetic.json","utf8"));
+assert.equal(kineticVisualProvenance.asset,kineticArtwork);
+assert.equal(kineticVisualProvenance.sha256,crypto.createHash("sha256").update(kineticArtworkBytes).digest("hex"));
+assert.equal(kineticVisualProvenance.comparison.gain,"24939/25000");
+assert.ok(fs.readFileSync("research-kinetic-organization-biological-function.html","utf8").includes("research/visual-provenance/kinetic.json"));
 
 // Celestial artwork represents the published scoped dimension sequence, not scattering data.
 const celestialArtwork="assets/img/celestial-representation.png";

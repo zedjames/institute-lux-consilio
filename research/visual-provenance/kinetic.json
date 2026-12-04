@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "asset": "assets/img/kinetic-selection-comparison-f07eec98.png",
+  "sha256": "5906c0e220fead050250b5fe73fffc9d25b9718566165334144564dfea3a121f",
+  "kind": "source-calculated-comparison-geometry",
+  "publications": [
+    {
+      "id": "kobf5",
+      "href": "publication-kobf5.html",
+      "title": "Global Selection of Collective Kinetic Organization"
+    }
+  ],
+  "formal_source_revision": "936441bef3d57c655e51d2da90a18ef06e4c485e",
+  "formal_sources": [
+    {
+      "file": "research/qi_kinetic_transformation/QIH09/development/continuum_formalization/L7NativeModewiseWiderBindingSelection.lean",
+      "declaration": "QIH09L7NativeModewiseWiderBindingSelection.wider_binding_gain_row_lt"
+    },
+    {
+      "file": "research/qi_kinetic_transformation/QIH09/development/continuum_formalization/L7NativeModewiseWiderBindingSelection.lean",
+      "declaration": "QIH09L7NativeModewiseWiderBindingSelection.nominal_global_selection_of_wider_binding_readouts"
+    },
+    {
+      "file": "research/qi_kinetic_transformation/QIH09/development/continuum_formalization/L7NativeActiveRateStrongSelection.lean",
+      "declaration": "QIH09L7NativeActiveRateStrongSelection.strong_inventory_leaf_eq_singleton_of_active_rate_comparison"
+    },
+    {
+      "file": "research/qi_kinetic_transformation/QIH09/development/continuum_formalization/L7_REPLACEMENT_GLOBAL_SELECTION_ACCEPTANCE.md",
+      "relationship": "51/50 physical conversion and strict gain"
+    }
+  ],
+  "comparison": {
+    "weights": [
+      "111812/1000000",
+      "305550/1000000",
+      "1"
+    ],
+    "weighted_row_bound": "489/500",
+    "physical_conversion": "51/50",
+    "gain": "24939/25000",
+    "normalized_enclosures": "[-k^n,k^n]^3",
+    "sample_indices": "0 to 1200 in steps of 12",
+    "initial_radius": 1
+  },
+  "rendering": "Python/NumPy/Matplotlib, calculated box vertices with affine projection and translation by comparison index. Colors, projection, unit initial radius and sampling are display choices. No physical-time solution trajectories or convergence rate are asserted.",
+  "verification": "The inspected Lean comparison theorem consumes the stationary archive and original-source whole-history readouts. The weighted arithmetic and conditional implication are distinguished from completion of those physical comparison premises. Paper V replacement proof and machine-verification status are described in the scientific standing record; no independent replay or premise-free verification is claimed here."
+}
