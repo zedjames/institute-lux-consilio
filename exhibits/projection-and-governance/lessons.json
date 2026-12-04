@@ -72,7 +72,8 @@
           "summary": "Use a finite example to examine the distinctions a representation must preserve for a declared question.",
           "competency": "Evaluate whether a projection is sufficient for a particular inquiry.",
           "leadsTo": "How can we deliberately govern the information made accessible?",
-          "status": "planned"
+          "status": "published",
+          "route": "exhibits/projection-and-governance/lesson-06/"
         },
         {
           "number": 7,
