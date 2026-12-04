@@ -1,0 +1,222 @@
+{
+  "schema": "ilc.projection-governance.exploration.v1",
+  "title": "Understanding Governance",
+  "standing": "planned",
+  "movements": [
+    {
+      "number": 1,
+      "title": "Constitution and relationships",
+      "competency": "Structural discernment — identify constituents, relationships, and the capacities of an organization.",
+      "lessons": [
+        {
+          "number": 1,
+          "title": "How do things come together to become something more?",
+          "focus": "Relational constitution",
+          "summary": "Begin with an orchestra and the relationships that make collective performance possible.",
+          "competency": "Identify constituents, their relationships, and capacities of the whole.",
+          "leadsTo": "What determines those capacities?",
+          "status": "planned"
+        },
+        {
+          "number": 2,
+          "title": "What determines what an organization is capable of doing?",
+          "focus": "Relationally conditioned capacity",
+          "summary": "Keep the same participants while changing the organization of their responsibilities and resources.",
+          "competency": "Explain how collective capacities depend on relationships.",
+          "leadsTo": "How can we deliberately establish those relationships?",
+          "status": "planned"
+        },
+        {
+          "number": 3,
+          "title": "What does it actually mean to govern something?",
+          "focus": "Governance as constitution",
+          "summary": "Examine how a laboratory's responsibilities, access, and standards make scientific collaboration possible.",
+          "competency": "Distinguish constitutive and regulatory aspects of governance.",
+          "leadsTo": "How can participants preserve their integrity while collaborating?",
+          "status": "planned"
+        },
+        {
+          "number": 4,
+          "title": "How do boundaries make relationships possible?",
+          "focus": "Distinction and lawful exchange",
+          "summary": "Explore boundaries as conditions of exchange between organized systems.",
+          "competency": "Identify the boundaries required for productive exchange and continuing integrity.",
+          "leadsTo": "How does one participant become accessible to another?",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Projection and accessibility",
+      "competency": "Representational discernment — determine what an encounter makes accessible and what a particular inquiry requires.",
+      "lessons": [
+        {
+          "number": 5,
+          "title": "When we encounter something, what are we actually encountering?",
+          "focus": "Projection",
+          "summary": "Encounter one underlying organization through different representations.",
+          "competency": "Distinguish the underlying organization from its situated representations.",
+          "leadsTo": "When does a representation contain enough information?",
+          "status": "planned"
+        },
+        {
+          "number": 6,
+          "title": "How much do we need to know to answer a particular question?",
+          "focus": "Informational sufficiency",
+          "summary": "Use a finite example to examine the distinctions a representation must preserve for a declared question.",
+          "competency": "Evaluate whether a projection is sufficient for a particular inquiry.",
+          "leadsTo": "How can we deliberately govern the information made accessible?",
+          "status": "planned"
+        },
+        {
+          "number": 7,
+          "title": "Who should have access to what, and why?",
+          "focus": "Governed accessibility",
+          "summary": "Compare the information required and permitted in different relationships.",
+          "competency": "Design a purpose-specific projection with explicit scope and disclosure.",
+          "leadsTo": "What comes back from an encounter?",
+          "status": "planned"
+        },
+        {
+          "number": 8,
+          "title": "What returns from an interaction?",
+          "focus": "Reciprocal exchange",
+          "summary": "Follow a projection into an interaction and examine the distinct consequences of its return.",
+          "competency": "Distinguish disclosure, observation, interpretation and admission.",
+          "leadsTo": "How can this entire cycle be constructed computationally?",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Entering Concordia",
+      "competency": "Architectural understanding — distinguish the participants of a governed cognitive environment and explain their interaction.",
+      "lessons": [
+        {
+          "number": 9,
+          "title": "Who are you actually speaking with?",
+          "focus": "Resident identity",
+          "summary": "Follow a fictional resident through sessions, restoration and an explicit fork.",
+          "competency": "Explain how genesis, lineage, Memory and continuity establish computational identity.",
+          "leadsTo": "Where does its cognitive activity come from?",
+          "status": "planned"
+        },
+        {
+          "number": 10,
+          "title": "What is a cognitive provider?",
+          "focus": "Cognitive participation",
+          "summary": "Explore replaceable cognitive processes serving a continuing resident.",
+          "competency": "Distinguish cognition, expression, identity and authority.",
+          "leadsTo": "How does the human operator establish the relationship?",
+          "status": "planned"
+        },
+        {
+          "number": 11,
+          "title": "What happens when a human expresses an intention?",
+          "focus": "Purpose and authorization",
+          "summary": "Distinguish a question, research purpose, commission and authorized execution.",
+          "competency": "Identify which permissions a particular intention requires.",
+          "leadsTo": "How does the resident conduct an investigation?",
+          "status": "planned"
+        },
+        {
+          "number": 12,
+          "title": "What does it mean for an inhabitant to reside within a World?",
+          "focus": "World residence",
+          "summary": "Follow a fictional inquiry through governed access to source material, formal objects and evidence.",
+          "competency": "Explain the relationships among operator, resident, provider and World.",
+          "leadsTo": "How are continuing activity and its consequences governed?",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Consequence and continuity",
+      "competency": "Governance competency — evaluate resources, evidence, historical consequence and adaptive integrity.",
+      "lessons": [
+        {
+          "number": 13,
+          "title": "How does an organization govern the resources it consumes?",
+          "focus": "Resource governance",
+          "summary": "Explore a bounded investigation, reuse of established results and the residual need for cognition.",
+          "competency": "Allocate cognitive resources in relation to purpose and authority.",
+          "leadsTo": "What standing does the resulting answer deserve?",
+          "status": "planned"
+        },
+        {
+          "number": 14,
+          "title": "When does an answer become knowledge?",
+          "focus": "Epistemic standing",
+          "summary": "Examine proposals, interpretations, source evidence, proof and empirical validation.",
+          "competency": "Assess what a response actually establishes and what remains unresolved.",
+          "leadsTo": "How can the consequences of inquiry be retained?",
+          "status": "planned"
+        },
+        {
+          "number": 15,
+          "title": "What does it mean for an inhabitant to remember and develop?",
+          "focus": "Memory and continuity",
+          "summary": "Follow a fictional investigation through successive episodes and a later correction.",
+          "competency": "Distinguish historical retention, Memory admission and current scientific standing.",
+          "leadsTo": "How can integrity persist through changing circumstances?",
+          "status": "planned"
+        },
+        {
+          "number": 16,
+          "title": "What does it mean for a governed organization to be healthy?",
+          "focus": "Adaptive governance",
+          "summary": "Explore capability dependencies, disruption, contraction and recovery.",
+          "competency": "Determine which capacities can continue, which must contract and what recovery requires.",
+          "leadsTo": "What does this imply as cognitive capacities grow?",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Constituting our collective future",
+      "competency": "Constructive competency — design local governance and examine relationships across institutions.",
+      "lessons": [
+        {
+          "number": 17,
+          "title": "What happens when intelligence becomes extraordinarily powerful?",
+          "focus": "Capacity and authority",
+          "summary": "Explore independently governed access, expenditure and action as hypothetical cognition grows, including enforcement and misuse risks.",
+          "competency": "Analyze consequential power through its actual enabling relationships.",
+          "leadsTo": "How can an institution constitute a particular participant?",
+          "status": "planned"
+        },
+        {
+          "number": 18,
+          "title": "How does a new inhabitant come into existence?",
+          "focus": "Genesis and institutional purpose",
+          "summary": "Study the institutional Reception example alongside a fictional resident design.",
+          "competency": "Specify purpose, ownership, identity, sources and capabilities for a prospective resident.",
+          "leadsTo": "How can these principles be applied locally?",
+          "status": "planned"
+        },
+        {
+          "number": 19,
+          "title": "How could you constitute your own locally governed cognitive environment?",
+          "focus": "Local governance design",
+          "summary": "Bring the preceding competencies together into an educational governance charter for a familiar setting.",
+          "competency": "Formulate and review a coherent hypothetical governance specification.",
+          "leadsTo": "How might independently governed environments collaborate?",
+          "status": "planned"
+        },
+        {
+          "number": 20,
+          "title": "How shall we interweave our collective future?",
+          "focus": "Governance across scales",
+          "summary": "Explore shared resources, boundaries, accountability and lawful exchange among institutions.",
+          "competency": "Apply Symplocological inquiry to networks of organizations and identify unresolved questions.",
+          "leadsTo": "Continue into philosophical, mathematical and institutional research.",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}

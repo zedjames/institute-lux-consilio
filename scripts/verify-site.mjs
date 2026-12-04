@@ -39,7 +39,7 @@ for(const key of ["programs","emergingPrograms","themes","questions","publicatio
 }
 const root=new Set(fs.readdirSync("."));
 const navPages=[...root].filter(p=>p.endsWith(".html")&&!p.startsWith("preview-")).sort()
- .concat(["concordia/index.html","concordia/inventory/index.html","concordia/runtime/index.html","research/atlas/index.html","research/quantum-gravity-formal-lineage/index.html","support/index.html","support/concordia/index.html","support/concordia/research/index.html","support/concordia/brief/index.html","support/patrons/index.html","support/partnerships/index.html","support/fellowships/index.html","support/stewardship/index.html","support/stewardship/2026-baseline/index.html"]);
+ .concat(["concordia/index.html","concordia/inventory/index.html","concordia/runtime/index.html","research/atlas/index.html","research/quantum-gravity-formal-lineage/index.html","exhibits/projection-and-governance/index.html","support/index.html","support/concordia/index.html","support/concordia/research/index.html","support/concordia/brief/index.html","support/patrons/index.html","support/partnerships/index.html","support/fellowships/index.html","support/stewardship/index.html","support/stewardship/2026-baseline/index.html"]);
 // Require the exact Cloudflare script, exactly once per published page.
 for(const page of navPages){
  const html=fs.readFileSync(page,"utf8");
@@ -996,3 +996,28 @@ assert.equal(celestialVisualProvenance.asset,celestialArtwork);
 assert.deepEqual(celestialVisualProvenance.osculating_dimensions,[320,326,347,347]);
 for(const page of ["index.html","research-gaussian-celestial.html"]){const html=fs.readFileSync(page,"utf8");assert.ok(html.includes('src="'+celestialArtwork+'"')&&html.includes("assets/css/research-visuals.css?v=1"),"Celestial visual missing: "+page);}
 assert.ok(fs.readFileSync("research-gaussian-celestial.html","utf8").includes("326 → 347 → 347"));
+
+ // Projection and Governance: exhibit and planned lesson sequence.
+{
+ const exhibitRoute="exhibits/projection-and-governance/";
+ const html=fs.readFileSync(exhibitRoute+"index.html","utf8");
+ const plan=JSON.parse(fs.readFileSync(exhibitRoute+"lessons.json","utf8"));
+ assert.equal(plan.movements.length,5);
+ const lessons=plan.movements.flatMap(m=>m.lessons);
+ assert.deepEqual(lessons.map(l=>l.number),Array.from({length:20},(_,i)=>i+1));
+ assert.equal(new Set(lessons.map(l=>l.title)).size,20);
+ for(const l of lessons){
+  assert.ok(l.focus&&l.summary&&l.competency&&l.leadsTo);
+  assert.equal(l.status,"planned");
+  assert.ok(html.includes('data-lesson="'+l.number+'"'));
+ }
+ assert.ok(html.includes('<link rel="canonical" href="https://instituteluxconsilio.org/exhibits/projection-and-governance/">'));
+ assert.ok(html.includes('href="exhibits/projection-and-governance/#exploration"'));
+ assert.ok(!/href="#[^"]+"/.test(html),"Use route-qualified fragments with root base");
+ assert.ok(!/\b(?:FFB|ILC)-(?:SCI|PILOT)-\d+\b/i.test(html),"Private resident identifiers must remain outside the exhibit");
+ assert.ok(!/\b(?:FFB|ILC)-(?:SCI|PILOT)-\d+\b/i.test(JSON.stringify(plan)),"Private resident identifiers must remain outside the lesson plan");
+ assert.ok(fs.readFileSync("sitemap.xml","utf8").includes("<loc>https://instituteluxconsilio.org/exhibits/projection-and-governance/</loc>"));
+ for(const page of ["index.html","symplocology.html","concordia/runtime/index.html","methods.html","governance.html","ai-scientific-continuity.html"]){
+  assert.ok(fs.readFileSync(page,"utf8").includes('href="exhibits/projection-and-governance/"'),"Exhibit discovery missing: "+page);
+ }
+}
