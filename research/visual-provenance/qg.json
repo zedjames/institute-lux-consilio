@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "asset": "assets/img/qg-marginal-boundary-ea025700.png",
+  "git_blob": "ea025700219817ba76627fc0784aa21da72f068c",
+  "sha256": "49572a9b8f82df6e07da105f3864d797d9eb723a5585630ecc9a305d1fbfa3ec",
+  "kind": "source-calculated-marginal-boundary-and-geometric-response",
+  "publication": {
+    "id": "sqg11",
+    "title": "Geometric Boundary Response and Physical Continuation in a Moving Einstein–Scalar Quantum Sector",
+    "version": "1.0",
+    "doi": "10.5281/zenodo.24794988",
+    "href": "publication-sqg11.html"
+  },
+  "manuscript_source": {
+    "sha256": "164f68c7160277f9b0ca5767ab1efc0dc0ce0d06ffc8cdc74dfb1b1441404bf6",
+    "equations": [
+      "eq:phase-zero-integral",
+      "eq:phase-zero-mass",
+      "eq:phase-zero-quadratic",
+      "eq:geo-shortening",
+      "eq:positive-gap",
+      "eq:canonical-positive-value"
+    ],
+    "theorems": [
+      "thm:geo-shortening",
+      "thm:positive-physical-branch"
+    ]
+  },
+  "formal_sources": [
+    "Geo01MarginalPhysicalProperSpeedCoefficient.lean",
+    "Geo01MarginalNativeTransportShorteningDecision.lean",
+    "Geo02PhaseZeroNativeMass.lean",
+    "Geo02PositiveMassMarginalBranch.lean",
+    "Geo02QuarterMassMarginalBranch.lean",
+    "Geo02CanonicalMarginalOwnerExistence.lean",
+    "Geo02PhysicalShorteningDecision.lean",
+    "Geo02PositiveRightDerivative.lean",
+    "Geo02PhysicalFiniteShapeIncrease.lean"
+  ],
+  "calculation": {
+    "tau": "sqrt(A0)*t/R0",
+    "radius": "R/R0=sqrt(1-tau^2)",
+    "mass_comparison": "2M/R0=1/sqrt(1-tau^2)-1/2",
+    "canonical_initial_mass": "M0=R0/4",
+    "marginal_radius": "(sqrt(17)-1)/4",
+    "canonical_coefficient": "(15-sqrt(17))/16",
+    "anchor_class": "0<q0=2M0/R0<1, phase zero, native clock zero, admitted source",
+    "response": "x=(sqrt((1-q0)^2+4)-(1-q0))/2; kappa*D^(1)/W=3/2-1/(2*x^2)",
+    "strict_bounds": "(3-sqrt(5))/4 < kappa*D^(1)/W < 1"
+  },
+  "rendering": {
+    "method": "Python NumPy/Matplotlib equatorial display of exact radius and comparison functions, and coefficient graph",
+    "source_filename": "render_qg_marginal_geometry.py",
+    "source_sha256": "568db0f7ce346dea64b90125f99bf871cdd00333ef93b1864072a01fb7a40910",
+    "display_choices": "Orthographic projection, dimensionless clock scale, mesh sampling and colors. 2M is a mass-radius comparison, not a causal event horizon. Equatorial worldtube display is not an isometric spacetime embedding."
+  },
+  "scope": "The positive coefficient is the normalized geometric action shortening limit under Paper XI's specified phase-zero physical source and anchor hypotheses. It is distinct from the historical negative action-rate family. The plotted algebraic endpoints of the compactness interval are limiting values. Manuscript equations and cited formal source names inspected; no fresh Lean replay performed."
+}

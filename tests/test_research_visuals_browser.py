@@ -53,6 +53,17 @@ try:
                 assert page.get_by_text("Download complete series (ZIP)", exact=False).count() >= 1
                 assert page.locator('a[href="publication-hfd8.html"]').count() >= 1
             page.set_viewport_size({"width":1440,"height":950})
+        # QG is a program-only visual; preserve the three homepage features.
+        page.goto(origin + "research-relational-quantum-gravity.html", wait_until="load")
+        figure = page.locator(".program-hero .program-research-visual")
+        assert figure.count() == 1
+        visual = figure.locator("img")
+        assert visual.get_attribute("src") == "assets/img/qg-marginal-boundary-ea025700.png"
+        visual.evaluate("(el) => el.decode()")
+        for width in (1440, 390):
+            page.set_viewport_size({"width":width,"height":900})
+            assert visual.is_visible() and visual.evaluate("(el) => el.naturalWidth == 2400")
+            assert visual.evaluate("(el) => el.getBoundingClientRect().width <= innerWidth")
         assert not errors, errors
         browser.close()
 finally:

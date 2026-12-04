@@ -971,6 +971,18 @@ assert.equal(kineticVisualProvenance.sha256,crypto.createHash("sha256").update(k
 assert.equal(kineticVisualProvenance.comparison.gain,"24939/25000");
 assert.ok(fs.readFileSync("research-kinetic-organization-biological-function.html","utf8").includes("research/visual-provenance/kinetic.json"));
 
+// QG artwork is computed from the phase-zero marginal branch of Paper XI.
+const qgArtwork="assets/img/qg-marginal-boundary-ea025700.png";
+const qgArtworkBytes=fs.readFileSync(qgArtwork);
+assert.equal(qgArtworkBytes.subarray(0,8).toString("hex"),"89504e470d0a1a0a");
+assert.equal(qgArtworkBytes.readUInt32BE(16),2400);
+assert.equal(qgArtworkBytes.readUInt32BE(20),1350);
+const qgVisualProvenance=JSON.parse(fs.readFileSync("research/visual-provenance/qg.json","utf8"));
+assert.equal(qgVisualProvenance.asset,qgArtwork);
+assert.equal(qgVisualProvenance.sha256,crypto.createHash("sha256").update(qgArtworkBytes).digest("hex"));
+const qgVisualPage=fs.readFileSync("research-relational-quantum-gravity.html","utf8");
+assert.ok(qgVisualPage.includes('src="'+qgArtwork+'"')&&qgVisualPage.includes("assets/css/research-visuals.css?v=1")&&qgVisualPage.includes("research/visual-provenance/qg.json"));
+
 // Celestial artwork represents the published scoped dimension sequence, not scattering data.
 const celestialArtwork="assets/img/celestial-representation.png";
 assert.ok(fs.existsSync(celestialArtwork),"Approved Celestial research artwork must be present before publication");
