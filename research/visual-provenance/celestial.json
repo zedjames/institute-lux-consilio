@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "asset": "assets/img/ch-observed-quadratic-2d94ea58.png",
+  "git_blob": "2d94ea58d370a2782456c17467f4fd30f05165cc",
+  "kind": "source-calculated-quadratic-normal-form-and-observation-lattice",
+  "publication": {
+    "id": "gps9",
+    "href": "publication-gps9.html",
+    "title": "From Interaction Topology to Nonlinear Gravitational Geometry"
+  },
+  "formal_source_revision": "34b81ff4604167e46863b626882ce8a1eb5faa68",
+  "manuscript": "docs/Gaussian Physical States/From Interaction Topologies to Nonlinear Gravitational Geometry v1.0.tex",
+  "formal_sources": [
+    "CH9OBS04/Observer/ExactPhysicalRange.lean",
+    "CH9OBS04/Closure/ExactObservedCarrier.lean",
+    "CH9OBS04/Closure/NonlinearObservedClosure.lean",
+    "CH9OBS04/Closure/ObservedCubicQuotient.lean",
+    "CH9OBS04/Closure/FullObservedClosure.lean"
+  ],
+  "manuscript_theorems": [
+    "thm:quadratic-normal-form",
+    "thm:common-coherent-exact-range",
+    "thm:coherent-exact-closure"
+  ],
+  "osculating_dimensions": [
+    320,
+    326,
+    347,
+    347
+  ],
+  "sampling": {
+    "grid": "{0,1,2,3}^3",
+    "index": "16*x+4*y+z",
+    "first_trace": "x=1,y=1 or 2,z=1,2,3",
+    "quadratic_minor": "remaining interior sites in {1,2,3}^3",
+    "outer": 37
+  },
+  "rendering": "Python-rendered two-control projection (u,v,(u²+v²)/2) of the normalized second-order polynomial and exact lattice. Projection, scale and colors are display choices. The cubic remainder is omitted. The plotted polynomial is not a computed full nonlinear metric or scattering amplitude.",
+  "scope": "Fixed finite regulator, unit coupling, specified common translated Schwartz-profile observer. Exact second-order closure holds for the full local observed response in this setting. Source manuscript inspected; no fresh Lean replay performed."
+}
