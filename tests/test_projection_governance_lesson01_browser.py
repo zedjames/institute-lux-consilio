@@ -54,8 +54,8 @@ try:
         page.set_viewport_size({"width":1440,"height":950})
         page.screenshot(path=str(out/"lesson-desktop.png"))
         page.locator(".pgl-next-card a").click()
-        assert page.url.endswith("exhibits/projection-and-governance/#lesson-02")
-        assert page.locator("#lesson-02").count()==1
+        assert page.url==origin+"exhibits/projection-and-governance/lesson-02/"
+        assert page.locator("h1").inner_text()=="What determines what an organization is capable of doing?"
         assert not errors, errors
         offline = browser.new_page(java_script_enabled=False)
         offline.route("**/*", lambda r: r.continue_() if r.request.url.startswith(origin) else r.abort())
