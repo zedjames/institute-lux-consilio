@@ -56,6 +56,8 @@ jobs:
       - run: node tests/test_projection_governance_lesson03.mjs
       - run: node --check assets/js/projection-governance-lesson04.mjs
       - run: node tests/test_projection_governance_lesson04.mjs
+      - run: node --check assets/js/projection-governance-lesson05.mjs
+      - run: node tests/test_projection_governance_lesson05.mjs
       - name: Install browser regression dependencies
         run: |
           python3 -m pip install playwright
@@ -91,6 +93,14 @@ jobs:
         with:
           name: projection-governance-lesson04-previews
           path: /tmp/projection-governance-lesson04-screenshots
+          if-no-files-found: ignore
+      - name: Verify Projection and Governance Lesson 5
+        run: python3 tests/test_projection_governance_lesson05_browser.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: projection-governance-lesson05-previews
+          path: /tmp/projection-governance-lesson05-screenshots
           if-no-files-found: ignore
       - name: Verify the three research visuals in the actual browser
         run: python3 tests/test_research_visuals_browser.py

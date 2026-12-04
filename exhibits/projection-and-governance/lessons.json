@@ -62,7 +62,8 @@
           "summary": "Encounter one underlying organization through different representations.",
           "competency": "Distinguish the underlying organization from its situated representations.",
           "leadsTo": "When does a representation contain enough information?",
-          "status": "planned"
+          "status": "published",
+          "route": "exhibits/projection-and-governance/lesson-05/"
         },
         {
           "number": 6,
