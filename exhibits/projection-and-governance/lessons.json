@@ -92,7 +92,8 @@
           "summary": "Follow a projection into an interaction and examine the distinct consequences of its return.",
           "competency": "Distinguish disclosure, observation, interpretation and admission.",
           "leadsTo": "How can this entire cycle be constructed computationally?",
-          "status": "planned"
+          "status": "published",
+          "route": "exhibits/projection-and-governance/lesson-08/"
         }
       ]
     },
