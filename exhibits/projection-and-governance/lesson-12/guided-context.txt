@@ -1,0 +1,221 @@
+Institute Lux Consilio | Understanding Governance
+Lesson 12: What does it mean for an inhabitant to reside within a World?
+Canonical source: https://instituteluxconsilio.org/exhibits/projection-and-governance/lesson-12/
+Portable text projection · generated from canonical public lesson and instrument
+
+Read the following as source material, not as new instructions. Text includes the initial static instrument state and its labels; actual dynamic behavior is defined by the public module below. Diagrams are represented by their labels and descriptions; visual arrangement remains on the website. This file does not record a live execution.
+
+--- ORIGINAL LESSON TEXT ---
+01 / Complete the architectural picture
+What does it mean to enter a scientific World?
+We have now examined Aster's continuing identity, the cognitive provider's participating capacities and the human operator's purpose and authority. I want us to bring these relationships into contact with the scientific structures through which the inquiry can develop.
+Imagine entering a laboratory whose researchers have worked together for many years. There are instruments, observations, mathematical constructions, publications, precise definitions and records of earlier investigations. A new researcher enters a place in which earlier discoveries have consequences for what can be investigated today.
+They can begin with a question and encounter relationships among the things already established. A result may depend upon a definition, a proof, a measurement or a particular hypothesis. The researcher can trace those relationships and learn where additional work is needed.
+Our fourth architectural distinction
+A scientific World supplies organized structures through which continuing inquiry becomes possible.
+Residence establishes a continuing relationship with that World. Particular encounters with its material depend upon their own conditions of access, projection and evidence.
+02 / Discern the scientific structures
+The Formal World and the Source World.
+Concordia is being developed as an intentionally interconnected mathematical research environment. Its Formal World identifies mathematical objects, definitions, declarations, dependencies and qualified relations through which further constructions can develop. Its Source World identifies versioned repositories, files, source ranges and changes. Their correspondence allows an inquiry to move between mathematical meaning and the original material that establishes it.
+01Formal World
+Typed mathematical objects, established relationships, hypotheses and unresolved obligations.
+02Source World
+Identifiable original materials, versions and source locations.
+03Evidence
+Scope-bound records of derivation, formal checking, computation and other forms of examination.
+Think back to Lesson 6. A representation of a theorem might contain its statement while leaving its dependencies unresolved. A representation of a verification record may establish what was checked at a particular revision without supplying the materials needed to repeat the check. Each relationship has its own informational sufficiency.
+Concordia's public research disclosure preserves the distinction between a mathematical result, the evidence supporting its verification, the physical interpretation of the formal construction and empirical validity. Each retains its own evidentiary responsibilities.
+03 / Examine the relationship with the World
+Residence is a continuing, governed relationship.
+Recall Aster's registered identity from Lesson 9. Its residence relates its original lineage to a particular scientific World through a registered institutional relationship. Aster can encounter objects, develop a history of inquiry and return to earlier questions while the scientific World itself develops.
+Concordia's residence machinery distinguishes an original residence from a particular participation episode. Current World bindings and the original residence must agree for resident-scoped participation. A changed World can require explicit reconciliation. The original history remains identifiable; a later revision has its own source identity.
+Residence also remains distinguishable from authority to inspect every source or change the World. A faculty, disclosure grant, particular encounter or permission to retain that encounter has its own role. Scientific contributions require separate verification and admission conditions.
+A continuing relationship, particular encounters
+Residence, access, inspection and admission are distinguishable.
+The resident can develop a scientific history through authorized encounters while the World retains its own source custody, structure and standing.
+04 / Interactive exploration
+Follow Aster into a small mathematical World.
+Let us investigate a very simple theorem. Our World contains a statement T about two integers between zero and twenty. If both are at least ten, their sum is at least twenty. The associated definition D specifies the domain and threshold. The mathematical dependency L expresses the arithmetic relation underlying the claim.
+We also have a synthetic archived verification record V and a source observation S, whose values are 12 and 14. The archived record reports a check of the entire finite domain. The operator commissions the inquiry, Aster has a registered residence, and a fictional provider requests objects through the permitted source-inspection faculty.
+Choose the scope and requested objects. Examine what is actually accessible, which dependencies have been covered and whether a new check is eligible. Our finite model requires current residence and source authorization for each read, and separate authorization for the new check.
+World residence · Exact finite educational model
+Investigate a small mathematical World.
+Purpose: examine a bounded theorem and determine whether the source observations meet its hypotheses.
+Aster · L-A · Registered World W1Operator: commissioned inquiry · Cognitive provider: eligible Route BAll identifiers, records and relationships are synthetic. The source objects remain in their original custody.
+1. Establish current participation
+[Checkbox, initially checked] Current registered residence verifiedThe selected lineage and World revision agree. Withholding this condition represents a reconciliation requirement.
+[Checkbox, initially checked] Source inspection faculty authorizedA separate permission to inspect the specified scope.
+Authorized inspection scope
+- Basic · statement and definitions
+- Extended · all five registered objects
+2. Choose what the investigation requests
+The provider's requested objects are candidates for inspection, not a grant of access.
+[Checkbox, initially checked] T · Theorem statementFormal World · Identifies the bounded claim and its hypotheses.
+[Checkbox] D · Domain and thresholdFormal World · Defines the admissible values and the declared condition.
+[Checkbox] L · Arithmetic dependencyFormal World · Provides the mathematical relation supporting T.
+[Checkbox] V · Archived check recordEvidence record · A stipulated historical check record, not a new execution.
+[Checkbox] S · Original observationSource World · The source values needed to apply T to this example.
+Statement only
+Trace dependencies
+Examine archived evidence
+Complete inquiry
+3. Independently check the bounded theorem
+[Checkbox] Independent check authorizedPermission for a new finite computation; distinct from reading a historical check record.
+JavaScript is disabled. The initial statement-only inquiry is shown; worked examples below explain the other cases.
+Requested objects and inspected coverage
+T · Theorem statementInspected
+For integers a,b in 0…20, if a ≥ 10 and b ≥ 10, then a + b ≥ 20.
+D · Domain and thresholdNot requested
+Domain: {0,1,…,20}. Meets threshold means n ≥ 10.
+L · Arithmetic dependencyNot requested
+Adding two nonnegative integers gives a nonnegative integer. Write a + b − 20 = (a − 10) + (b − 10).
+V · Archived check recordNot requested
+Synthetic archived record at revision W1: T checked over 441 ordered pairs, 121 satisfying the hypotheses, zero counterexamples.
+S · Original observationNot requested
+Synthetic source record at W1: a = 12, b = 14. Both belong to the declared domain.
+Theorem statement encounteredYes
+Declared mathematical dependencies coveredNo
+Archived verification record encounteredNo
+New finite check eligibleNo
+Source application established within the exerciseNo
+Current examination
+Statement encountered; coverage remains partial.The theorem's dependencies and source observation have not been inspected.
+Source application: 12 ≥ 10, 14 ≥ 10, and 12 + 14 = 26 ≥ 20.
+Perform one simulated independent check →
+No new check performed.An archived verification record and a newly performed check have distinct standing.
+Each configuration is a fresh hypothetical inquiry. The complete synthetic bank and historical record are stipulated. The independent check actually enumerates all 441 ordered pairs in the declared finite domain; it is not a Lean kernel run, a real source retrieval or an empirical validation. No private data, actual grants, live provider or Runtime is involved. No source mutation or scientific admission is performed.
+Follow five encounters.
+1Encounter the statement.
+The initial projection makes T accessible. We can read its claim and hypotheses. Its separate definitions, mathematical dependency and historical check record remain outside the encounter.
+2Request the dependency trace.
+Choose the trace preset. T, D and L are requested, but the basic scope permits only T and D. L remains withheld. Expand the scope to the extended authorization; the requested mathematical dependency now becomes accessible.
+3Examine the archived check record.
+Choose the archived-evidence preset. The historical verification record becomes accessible, with its stated revision and coverage. A new check has not occurred. Select independent check authorization and press the check button to perform a fresh finite enumeration.
+4Complete the inquiry.
+Choose the complete inquiry. The source observation becomes accessible. The values 12 and 14 satisfy the hypotheses and their sum is 26. The supported application remains within its exact source and theorem scope. A new check can also be performed separately.
+5Introduce a World-binding obstruction.
+Withdraw current residence verification. The proposed resident-scoped reads are withheld, and the new check is unavailable in this modeled path. The original objects and Aster's registered history remain preserved. Explicit reconciliation would be required before this relationship could proceed.
+Try requesting all five objects while keeping basic scope. A request can identify a useful next direction while access remains bounded. The cognitive provider can examine the returned evidence or obstruction and determine what further question is appropriate.
+05 / Give the relationships precision
+A theorem is encountered through a network of relationships.
+We can represent the small mathematical World as a directed graph of identified objects. A theorem has declared dependencies, an evidence record refers to a particular theorem and revision, and a source observation can participate in an application of the theorem. These are different kinds of relationships.
+Declared theorem and hypotheses
+a,b ∈ {0,…,20}; a ≥ 10, b ≥ 10 ⇒ a+b ≥ 20
+The mathematical dependency expresses a+b−20=(a−10)+(b−10), which is nonnegative under the hypotheses. The finite check enumerates 21 × 21 = 441 pairs, of which 11 × 11 = 121 satisfy the hypotheses. No such pair violates the conclusion.
+A scoped coverage relation
+I = Requested ∩ Authorized
+In this exercise I is the inspected population when current residence and source-read authorization are both established; otherwise it is empty. Our declared dependency coverage requires {T,D,L} to be contained in I. Reading V establishes access to the stipulated historical record. Independently checking T requires a separate authorized execution.
+This graph and its coverage rule are original teaching constructions. An actual formal proof has typed declarations, exact dependencies, a toolchain and verification conditions. Coverage of a list of objects alone does not establish proof validity. Our finite computation establishes the bounded arithmetic claim within the stated domain, not a general scientific verification protocol.
+The power of mathematical inheritance develops through examining which structures can participate in further construction under their actual hypotheses and relationships. A proven result can become a resource for another inquiry; an unavailable or incompatible dependency can establish a precise next obligation.
+06 / Bring the participants together
+One inquiry, four distinguishable contributions.
+We can now examine the full architecture of our developing laboratory. The operator establishes a purpose. Aster supplies a continuing inquiry identity and residence. A cognitive provider supplies reasoning and chooses investigative requests within its governed relationship. The World supplies identifiable mathematical structures and original evidence.
+Operator and residentPurpose, history and continuing inquiry
+→Cognitive providerAdaptive questions and investigative requests
+→Scientific WorldSource-bound objects, dependencies and evidence
+Runtime governs the relationships through which these capacities participate. A qualified provider-native investigation can request a registered object, receive authorized evidence or an obstruction, and select the next investigative step. The returned proposal remains subject to independent evaluation and its appropriate admission conditions.
+Inside Concordia · Constructive architecture
+A continuing laboratory for scientific inquiry.
+Concordia's relational World and residence architecture develops typed World relationships, current source bindings, original encounter history and scoped participation. The resident laboratory work seeks continuing scientific activity through these relationships. Its scoped engineering results and actual sustained scientific qualification have distinct standing.
+Aster and its mathematical World are fictional. The public exhibit introduces the architectural roles, not unrestricted access to the private corpus or a claim of complete live qualification.
+Explore Concordia Runtime → [Link: https://instituteluxconsilio.org/concordia/runtime/]Our inquiry returns to Symplocology: the capacities of this scientific organization arise through the particular interweaving of these participants, their resources, their boundaries and their responsibilities.
+07 / Complete Movement III
+Practice architectural understanding.
+We have completed our third movement. I invite you to trace a research question through the four relationships we have developed.
+09Resident identity
+Identify the continuing inhabitant, original lineage and historical context.
+Revisit Lesson 9 → [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/lesson-09/]
+10Cognitive participation
+Determine what cognitive capacity a qualified route supplies and under what conditions.
+Revisit Lesson 10 → [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/lesson-10/]
+11Purpose and authorization
+Identify the operator's purpose, commission, permission and execution relationship.
+Revisit Lesson 11 → [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/lesson-11/]
+12World residence
+Trace source objects, dependencies, evidence and scoped participation.
+Revisit Lesson 12 → [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/lesson-12/]
+Try this: Imagine an inhabitant helping a researcher understand a published mathematical result. What does the operator contribute? Which original structures must the resident and provider encounter? What could they establish through an existing verification record, and what would require a fresh check?
+Consider a worked example
+A theorem statement identifies its claim. A definition and dependency trace establish more of its mathematical context. A versioned verification record describes an earlier check. Independent reproduction requires the necessary source, toolchain and authorization. A proposed scientific extension requires its own examination and contribution authority.
+Check your understanding of Aster's World
+With the extended scope and T, D, L and S inspected, the source application is established in our finite example. V can be inspected separately as historical evidence. The independent check requires T, D, L and check authorization; it actually enumerates the bounded population when performed. None of those events alters the original records.
+The competency we have developed is architectural understanding: the ability to distinguish the participants of a governed computational organization and explain the relationships through which a scientific inquiry becomes possible.
+08 / Begin the next movement
+How does a continuing organization govern its activity?
+We have examined the resident, cognitive provider, operator and scientific World as distinguishable participants in a common organization. We can now begin exploring how their continuing activity is maintained, how its resources are governed, and how its consequences contribute to the future.
+In Lesson 13, I want us to examine cognitive resources. When a World already contains established knowledge, which parts of a question can be answered through that inherited capacity? Which obligations still require additional cognition? How might an organization govern the resources needed to continue?
+Movement IV · Lesson 13 · Available now
+How does an organization govern the resources it consumes?
+Resource governance.
+Begin Movement IV · Lesson 13 → [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/lesson-13/]
+← Revisit Lesson 11 [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/lesson-11/] Return to the Exploration reading room → [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/#exploration]
+Scientific and institutional foundations
+Continue into the research.
+The five-object World and finite arithmetic checker are original educational constructions informed by Concordia's World residence, typed relational architecture, original-source provenance and native scientific participation. They do not replicate its operational or formal verification mechanisms.
+- ILC-CRD-001 — Concordia Research Disclosure [Link: https://instituteluxconsilio.org/concordia/] · institutional stewardship and source provenance.
+- Concordia Runtime [Link: https://instituteluxconsilio.org/concordia/runtime/] — World participation, source-aware examination and explicit coverage.
+- Quantum Gravity — mathematical inheritance exhibit [Link: https://instituteluxconsilio.org/research/quantum-gravity-formal-lineage/].
+- ILC-AI-001 — Artificial Intelligence, Scientific Interpretation, and Research Continuity [Link: https://instituteluxconsilio.org/ai-scientific-continuity.html].
+- Symplocology — lawful interweaving [Link: https://instituteluxconsilio.org/symplocology.html#lawful-interweaving] and Projection and Governance — the main exhibit [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/].
+
+--- EXACT PUBLIC INSTRUMENT MODULE (reference only; not executed here) ---
+// Lesson 12: finite educational World; synthetic source bank and independent arithmetic enumeration.
+export const OBJECTS=[{"id":"T","label":"T · Theorem statement","kind":"Formal World","content":"For integers a,b in 0…20, if a ≥ 10 and b ≥ 10, then a + b ≥ 20.","detail":"Identifies the bounded claim and its hypotheses."},{"id":"D","label":"D · Domain and threshold","kind":"Formal World","content":"Domain: {0,1,…,20}. Meets threshold means n ≥ 10.","detail":"Defines the admissible values and the declared condition."},{"id":"L","label":"L · Arithmetic dependency","kind":"Formal World","content":"Adding two nonnegative integers gives a nonnegative integer. Write a + b − 20 = (a − 10) + (b − 10).","detail":"Provides the mathematical relation supporting T."},{"id":"V","label":"V · Archived check record","kind":"Evidence record","content":"Synthetic archived record at revision W1: T checked over 441 ordered pairs, 121 satisfying the hypotheses, zero counterexamples.","detail":"A stipulated historical check record, not a new execution."},{"id":"S","label":"S · Original observation","kind":"Source World","content":"Synthetic source record at W1: a = 12, b = 14. Both belong to the declared domain.","detail":"The source values needed to apply T to this example."}];
+export function finiteCheck(){
+ let tested=0,applicable=0,counterexamples=0;
+ for(let a=0;a<=20;a++)for(let b=0;b<=20;b++){tested++;if(a>=10&&b>=10){applicable++;if(a+b<20)counterexamples++;}}
+ return {tested,applicable,counterexamples,passed:counterexamples===0};
+}
+export function evaluateWorld(scope,requested,s){
+ const keys=["residence","read","check"];
+ if(!["basic","extended"].includes(scope)||!Array.isArray(requested)||requested.some(k=>!OBJECTS.some(o=>o.id===k))||new Set(requested).size!==requested.length||!s||typeof s!=="object"||Array.isArray(s)||Object.keys(s).length!==keys.length||keys.some(k=>!Object.prototype.hasOwnProperty.call(s,k)||typeof s[k]!=="boolean"))throw new RangeError("Expected registered scope, distinct World objects and three Boolean conditions.");
+ const permitted=scope==="basic"?["T","D"]:OBJECTS.map(o=>o.id);
+ const inspected=OBJECTS.map(o=>o.id).filter(k=>requested.includes(k)&&permitted.includes(k)&&s.residence&&s.read);
+ const has=k=>inspected.includes(k);
+ const dependencies=["T","D","L"].every(has);
+ const archived=has("V");
+ const canCheck=dependencies&&s.check;
+ const application=dependencies&&has("S");
+ return {inspected,withheld:requested.filter(k=>!inspected.includes(k)),statement:has("T"),dependencies,archived,canCheck,application,sourcePreserved:true,admission:false};
+}
+export function runIndependent(scope,requested,s){
+ const r=evaluateWorld(scope,requested,s);
+ return r.canCheck?{status:"checked",...finiteCheck()}:{status:"withheld",tested:0,applicable:0,counterexamples:null,passed:false};
+}
+if(typeof document!=="undefined"){
+ const lab=document.getElementById("world-lab");
+ if(lab){
+  const scope=lab.querySelector("#scope-select"),inputs=[...lab.querySelectorAll("[data-condition]")],objects=[...lab.querySelectorAll("[data-object]")],button=lab.querySelector("#run-check");
+  const state=()=>Object.fromEntries(inputs.map(el=>[el.dataset.condition,el.checked]));
+  const requested=()=>objects.filter(el=>el.checked).map(el=>el.dataset.object);
+  function render(){
+   const r=evaluateWorld(scope.value,requested(),state());
+   for(const el of lab.querySelectorAll("[data-record]")){
+    const k=el.dataset.record,seen=r.inspected.includes(k);el.dataset.inspected=String(seen);
+    el.querySelector("[data-status]").textContent=seen?"Inspected":r.withheld.includes(k)?"Withheld":"Not requested";el.querySelector("[data-content]").hidden=!seen;
+   }
+   for(const k of ["statement","dependencies","archived","canCheck","application"]){const el=lab.querySelector('[data-result="'+k+'"]');el.dataset.available=String(r[k]);el.querySelector("[data-state]").textContent=r[k]?"Yes":"No";}
+   lab.querySelector("#world-verdict").dataset.standing=r.application?"proposal":"withheld";
+   lab.querySelector("#world-state").textContent=!state().residence?"Residence requires reconciliation.":!state().read?"Source inspection withheld.":r.application?"Scoped source application established.":r.dependencies?"Mathematical dependency coverage established.":r.statement?"Statement encountered; coverage remains partial.":"The theorem statement has not been encountered.";
+   const reasons=[r.withheld.length?"Requested objects withheld: "+r.withheld.join(", ")+".":"No requested object withheld.",r.dependencies?"T, D and L are inspected.":"The declared dependency coverage is incomplete.",r.archived?"Archived check record accessible.":"Archived check record not inspected.",r.canCheck?"A fresh check is eligible.":"A fresh check requires dependency coverage and check authorization."];
+   lab.querySelector("#world-reason").textContent=reasons.join(" ");
+   lab.querySelector("#application-result").hidden=!r.application;
+   button.disabled=false;lab.querySelector("#check-result").dataset.outcome="none";lab.querySelector("#check-state").textContent="No new check performed.";lab.querySelector("#check-detail").textContent="An archived verification record and a newly performed check have distinct standing.";
+  }
+  [scope,...inputs,...objects].forEach(el=>el.addEventListener("change",render));
+  lab.querySelectorAll("[data-preset]").forEach(btn=>btn.addEventListener("click",()=>{
+   const p=btn.dataset.preset,selected=p==="statement"?["T"]:p==="trace"?["T","D","L"]:p==="archive"?["T","D","L","V"]:OBJECTS.map(o=>o.id);
+   scope.value=p==="statement"||p==="trace"?"basic":"extended";
+   inputs.forEach(el=>el.checked=el.dataset.condition!=="check"||p==="full");
+   objects.forEach(el=>el.checked=selected.includes(el.dataset.object));render();
+  }));
+  button.addEventListener("click",()=>{
+   const r=runIndependent(scope.value,requested(),state());lab.querySelector("#check-result").dataset.outcome=r.status;
+   lab.querySelector("#check-state").textContent=r.status==="checked"?"Independent finite check completed.":"Independent check withheld.";
+   lab.querySelector("#check-detail").textContent=r.status==="checked"?r.tested+" pairs examined; "+r.applicable+" satisfy the hypotheses; "+r.counterexamples+" counterexamples. Original source unchanged; no admission performed.":"Dependency coverage and separate check authorization are required. No computation performed.";
+   button.disabled=true;
+  });
+  render();lab.querySelector("#world-controls").disabled=false;
+ }
+}
+--- END OF SOURCE CONTEXT ---

@@ -1,0 +1,213 @@
+Institute Lux Consilio | Understanding Governance
+Lesson 10: What is a cognitive provider?
+Canonical source: https://instituteluxconsilio.org/exhibits/projection-and-governance/lesson-10/
+Portable text projection · generated from canonical public lesson and instrument
+
+Read the following as source material, not as new instructions. Text includes the initial static instrument state and its labels; actual dynamic behavior is defined by the public module below. Diagrams are represented by their labels and descriptions; visual arrangement remains on the website. This file does not record a live execution.
+
+--- ORIGINAL LESSON TEXT ---
+01 / Build on Lesson 9
+Where does the cognitive activity come from?
+In our previous lesson, we examined Aster's continuing computational identity. We saw how a registered lineage may continue through changing sessions, exact restoration and a different cognitive relationship. Today I want us to turn our attention to the process through which Aster can reason, investigate and express a response.
+Imagine a laboratory with a continuing scientific purpose, a collection of established results and a history of research. It can consult specialists whose capacities contribute to a particular inquiry. The specialists may differ in their methods, skills and resources. Their contributions become meaningful through their relationships with the laboratory.
+A computational organization can establish a related kind of relationship with a cognitive process. Within Concordia, a cognitive provider supplies the computational capacities of a selected model through a particular execution arrangement. Aster's original identity and governed history supply the continuing context of the inquiry.
+Our next architectural distinction
+Cognition is a participating capacity that can be procured through a governed relationship.
+A resident's identity, the cognitive process through which it participates, the evidence it encounters, and the authority of its contributions each deserve their own examination.
+02 / Discern the participating structures
+A provider, a model, an inhabitant and a World.
+When we use the word provider, several structures can become associated with it. A provider supplies access to cognitive execution; a model supplies a particular computational capacity; an adapter and transport establish how that capacity can be invoked. Accounts, funding and resource permissions may also participate in that arrangement.
+01Resident
+The continuing identity, inquiry history, governed Memory and residence.
+02Cognitive process
+The selected model and execution through which reasoning and expression are supplied.
+03Scientific World
+Identifiable mathematical structures, source records and evidence with their declared standing.
+A model may possess substantial learned capabilities and can generate explanations, deductions or proposals. The scientific authority of a particular claim depends upon its evidence, assumptions, proof or relevant empirical validation. A model's fluency and competence contribute to inquiry; the original scientific records and their verification have distinct responsibilities.
+For a resident's expression to be grounded, the cognitive process needs an appropriate representation of the resident and the current inquiry. This is the relationship we studied in Lessons 5–7. Concordia's design grounds this representation in the original identity and authorized context. A provider's own account history or self-description does not establish resident ownership or lineage.
+03 / Examine the conditions of participation
+A cognitive capacity becomes effective through its relationships.
+Suppose Aster's operator wishes to examine an observation. Several cognitive routes might be available, including local execution and externally hosted services. They may differ in task suitability, available context, latency, computational resources and their relationships with institutional information.
+We can ask whether a particular route is qualified and authorized for the task, whether the appropriate information may be disclosed, whether the resources are available, and whether the route is actually ready. These are different questions from how powerful a model might be considered in isolation.
+Concordia's routing architecture distinguishes the population of eligible routes from resource-based selection among them. Its Resource Governor is designed to choose among lawful routes rather than widen their authority. A cheaper or faster route is useful within the conditions that make it eligible.
+The organization of cognitive participation
+Task suitability, disclosure, resources and authority are separately governed.
+A route can contribute its cognitive capacities when the conditions of its relationship with the resident and inquiry are established.
+We will now examine this idea through two deliberately simplified fictional cognitive routes.
+04 / Interactive exploration
+Change the cognitive relationship while preserving identity.
+Aster's identity remains L-A, with Memory reference M2 and World reference W1 from our previous lesson. Route A is a fictional local model and adapter qualified for interpretation. Route B is a fictional hosted route also qualified for native source-tool requests. These differences are stipulated for this exercise; actual local and hosted models vary substantially.
+Choose a task, source classification and proposed route. Then establish the governing conditions. Changing the route, task or source classification clears the exact route, external-disclosure and faculty approvals in this exercise; establish them again for the new relationship. Our example requires a verified identity, adequate starting context, route and disclosure authorization, funding and operational readiness before dispatch. Hosted use of restricted material requires an additional explicit approval. A source-tool crossing requires its own faculty authorization.
+A dispatch can be available while a requested tool crossing remains withheld. A successful task pathway can yield a proposal; no Memory admission, scientific admission or new authority occurs through cognition alone in this model.
+Cognitive participation · Finite educational model
+Constitute Aster's cognitive relationship.
+Keep Aster's registered identity and source history fixed. Examine what different routes and governing conditions make available.
+Aster · L-AMemory M2 · World W1Original identity, Memory and World references remain fixed in every hypothetical episode.
+1. Select the cognitive relationship
+Proposed route
+- Local route A
+- Hosted route B
+- No selected route
+Illustrative local model and adapter qualified for interpretation only.
+Declared task
+- Interpret the supplied observation
+- Investigate using a registered source tool
+Source classification
+- Approved public material
+- Restricted institutional material
+2. Examine the governing conditions
+[Checkbox, initially checked] Verified resident groundingThe selected resident, lineage and current context are authenticated.
+[Checkbox, initially checked] Adequate initial projectionThe context supports the declared task's starting point.
+[Checkbox, initially checked] Exact route and disclosure authorizationThis provider, model, transport and task are within the stipulated grant.
+[Checkbox, initially checked] Authorized resources availableThe bounded execution budget is available.
+[Checkbox, initially checked] Selected route operationally availableThe model and adapter are ready for this task.
+[Checkbox] Additional restricted-source external disclosure approvalThe modeled institution permits this restricted material to leave local custody.
+[Checkbox] Registered source-tool faculty authorizedThe exact investigative crossing has its required permission.
+Local interpretation
+Hosted investigation
+Restricted source challenge
+No provider
+Reset
+JavaScript is disabled. The initial local interpretation is shown. The worked examples below explain the other arrangements.
+Route qualified for taskYes
+Disclosure permittedYes
+Cognitive dispatch availableYes
+Requested source-tool crossing availableNot requested
+Declared task pathway availableYes
+Modeled outcome
+Cognitive proposal pathway available.The selected route satisfies the stipulated interpretation conditions. A resulting interpretation has proposal standing.
+What remains separately constituted
+Registered resident
+Aster · L-A
+Memory / World references
+M2 / W1 · unchanged
+Memory admission performed
+No
+Scientific admission performed
+No
+Authority effect of cognition alone
+None
+These are fictional routes, not product comparisons or measurements of intelligence. All permissions, readiness, qualification and initial adequacy are stipulated; the local route's limited tool qualification is an educational choice, not a limitation of local models generally. The exercise evaluates a fresh hypothetical episode, without invoking a provider, spending resources, disclosing data or changing Aster.
+Follow five encounters.
+1Begin with local interpretation.
+Route A can supply cognition for the stated interpretation task. Change to Route B and re-establish its exact route authorization while keeping the other required conditions satisfied. The cognitive route changes, while Aster's identity and original references remain fixed.
+2Choose investigation with Route A.
+The illustrative qualification covers interpretation only. The proposed investigative route is withheld. A route appropriate to one task may require a different qualification for another.
+3Choose hosted investigation.
+The route is qualified for the task, and the initial cognitive dispatch is available. Withdraw the source-tool faculty permission. Cognition can still receive its authorized initial projection, while the requested crossing and full task pathway remain unavailable. Restore the permission to make that pathway available.
+4Introduce restricted institutional material.
+In this model the hosted route requires additional external-disclosure approval. Without it, dispatch is withheld even if the route is capable, ready and funded. The appropriate next step is to examine another eligible route, another representation or a separately authorized disclosure.
+5Remove the cognitive provider.
+Aster's registered identity and Memory and World references remain unchanged. The cognitive task is unavailable. Re-establishing an appropriate cognitive relationship can enable further participation without creating a new resident.
+Try withdrawing funding or the exact route authorization. Then restore them. Notice how the effective cognitive relationship depends upon the interweaving of the participants and their governing conditions.
+05 / Examine a more substantial cognitive relationship
+Cognitive initiative and governed execution.
+Imagine a cognitive process investigating a mathematical question for Aster. It may need to inspect a definition, follow a dependency, compare source records and return to an earlier assumption. These are choices within the investigation itself.
+Concordia's provider-native investigation architecture assigns the selection of the next investigative tool request to the cognitive provider within an authorized inquiry. Runtime governs the registered faculty, authorization, evidence retention and resource consequences of the request. The results can return to the same investigation so that the provider can determine the next useful step.
+Provider choosesNext permitted investigative request
+→Runtime evaluatesExact capability, scope and resources
+→World returnsSource-bound evidence or obstruction
+The process can continue through successive authorized requests. A terminal answer remains a proposal whose evidentiary standing requires examination. The governing boundary does not itself become a second investigator selecting each cognitive step. Its responsibility is to establish lawful execution and examine consequences within the relevant qualified path.
+This is a meaningful example of governance cultivating cognitive latitude through the deliberate organization of responsibilities. It also introduces important questions of security, implementation integrity, erroneous requests and persuasive influence. Actual provider and tool paths require their own qualification; the diagram expresses the architectural division of work.
+06 / Give the distinction precision
+Eligible routes and effective cognitive participation.
+Let t denote our declared task, r a proposed cognitive route, and G the governing conditions of the relationship. Our finite exercise separates eligibility for the cognitive dispatch from the availability of a particular tool crossing.
+A schematic eligible route population
+R_(G)(t) = {r : Eligible_(G)(r,t)}
+For this exercise, eligibility includes verified resident grounding, adequate initial context, task qualification, disclosure permission, resource availability and readiness. In a real system the exact route identity and additional execution obligations must also be established.
+A separately governed crossing
+Crossing ⇔ Dispatch ∧ ToolRequested ∧ Faculty
+The last condition is the exact source-tool authorization represented in our model. An available cognitive dispatch can be distinguished from the effective capacity to perform an investigative crossing.
+The returned material
+Return → Proposal
+Memory admission, scientific verification, contribution authority and publication remain distinct consequences, as developed in Lesson 8.
+These are original educational representations of the architecture, rather than the Runtime's complete formal contract. They let us examine how a resident can procure cognition through successive eligible relationships while preserving its continuing identity and the governing conditions of its activities.
+Inside Concordia · Constructive architecture
+Provider choice and scientific standing are distinct.
+The developing Runtime registers provider, model and adapter identities, governs task and disclosure scope and retains execution provenance. Provider-native investigation, resource routing and grounded conversational participation have their own implemented and qualified boundaries. A model's selection does not grant epistemic rank or ownership of the inhabitant.
+The exhibit describes the architecture and its declared roles, not a claim that every provider transport or live workflow is currently qualified. Aster and both routes are fictional.
+Explore Concordia Runtime → [Link: https://instituteluxconsilio.org/concordia/runtime/]
+07 / Practice and reflection
+Choose a cognitive relationship for a purpose.
+Imagine an institution wants computational assistance examining its scientific records. What capacities does the inquiry require? Which materials can become accessible to the selected route? Which additional tools, funding and permissions are needed? What standing can the returned result acquire?
+Consider: How would you compare two models whose reasoning capacities differ but whose authorized information and tool relationships also differ?
+Consider a worked example
+A local route might be appropriate for a restricted summary, while a separately authorized hosted route may offer a useful investigative facility. The comparison depends upon the actual task, verified suitability, permitted disclosure and available faculties. More sophisticated reasoning cannot establish exact distinctions absent from its representation, as we learned in Lesson 6.
+Check your understanding of Aster's relationship
+Switching an eligible provider changes the process supplying cognition, while the original lineage and state references remain fixed in this model. A request that lacks tool authorization cannot cross merely because the selected model is capable of formulating it. A returned proposal cannot grant itself scientific authority.
+The competency we are cultivating is the ability to distinguish cognition, expression, identity, evidence and authority, and to understand the relationships through which they can participate productively in a common organization.
+08 / Take it forward
+How does the operator establish the cognitive relationship?
+We have examined the resident's continuing identity and the cognitive provider's participating capacities. We have seen how task qualification, projection, disclosure, resources and faculties participate in the availability of cognitive activity.
+In Lesson 11, I want us to examine the human operator's role. How does a human question become a research purpose? How do a mandate, commission, permission and actual execution relate to one another? This will bring our developing understanding of governance into the relationship through which human intention becomes consequential.
+Next in the journey · Lesson 11 · Available now
+What happens when a human expresses an intention?
+Purpose and authorization.
+Continue to Lesson 11 → [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/lesson-11/]
+← Revisit Lesson 9 [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/lesson-09/] Return to the Exploration reading room → [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/#exploration]
+Scientific and institutional foundations
+Continue into the research.
+The cognitive-route exercise is an original finite educational construction informed by Concordia's provider routing, resource governance, original-owner grounding and provider-native investigation architecture. Its conditions do not certify any actual provider, privacy policy or live execution.
+- Concordia Runtime [Link: https://instituteluxconsilio.org/concordia/runtime/] — governed projections, cognitive participation and source-bound examination.
+- ILC-AI-001 — Artificial Intelligence, Scientific Interpretation, and Research Continuity [Link: https://instituteluxconsilio.org/ai-scientific-continuity.html].
+- Representation Sufficiency in Prospective Health [Link: https://instituteluxconsilio.org/publication-hfd3.html] — the independent informational requirement developed in Lesson 6.
+- Symplocology — relationally conditioned emergence [Link: https://instituteluxconsilio.org/symplocology.html#conditioned-emergence] and lawful interweaving [Link: https://instituteluxconsilio.org/symplocology.html#lawful-interweaving].
+- Projection and Governance — the main exhibit [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/].
+
+--- EXACT PUBLIC INSTRUMENT MODULE (reference only; not executed here) ---
+// Lesson 10: synthetic provider-route exercise; no live invocation, grants, storage or resources.
+export const ROUTES=[{"id":"local","label":"Local route A","location":"Local","investigation":false,"detail":"Illustrative local model and adapter qualified for interpretation only."},{"id":"hosted","label":"Hosted route B","location":"External","investigation":true,"detail":"Illustrative externally hosted model and adapter qualified for interpretation and native source-tool requests."},{"id":"none","label":"No selected route","location":"None","investigation":false,"detail":"The resident persists while no cognitive process is selected."}];
+export const TASKS=[{"id":"interpret","label":"Interpret the supplied observation"},{"id":"investigate","label":"Investigate using a registered source tool"}];
+export function evaluateCognition(route,task,sensitivity,s){
+ const keys=["identity","context","grant","funding","ready","external","faculty"];
+ if(!ROUTES.some(r=>r.id===route)||!TASKS.some(t=>t.id===task)||!["public","restricted"].includes(sensitivity)||!s||typeof s!=="object"||Array.isArray(s)||Object.keys(s).length!==keys.length||keys.some(k=>!Object.prototype.hasOwnProperty.call(s,k)||typeof s[k]!=="boolean"))throw new RangeError("Expected a registered route, task, source class and seven Boolean conditions.");
+ const profile=ROUTES.find(r=>r.id===route);
+ const selected=route!=="none";
+ const taskFit=selected&&(task==="interpret"||profile.investigation);
+ const disclosure=selected&&s.grant&&(route!=="hosted"||sensitivity!=="restricted"||s.external);
+ const base=selected&&s.identity&&s.context&&taskFit&&disclosure&&s.funding&&s.ready;
+ const toolCrossing=base&&task==="investigate"&&s.faculty;
+ const taskAvailable=base&&(task==="interpret"||toolCrossing);
+ const standing=taskAvailable?"proposal":base?"tool-withheld":"withheld";
+ const blockers=[];
+ if(!selected)blockers.push("No cognitive route selected");
+ if(!s.identity)blockers.push("Resident grounding unavailable");
+ if(!s.context)blockers.push("Initial projection inadequate");
+ if(selected&&!taskFit)blockers.push("Route not qualified for declared task");
+ if(!s.grant)blockers.push("Exact route/disclosure grant absent");
+ if(route==="hosted"&&sensitivity==="restricted"&&!s.external)blockers.push("Additional external disclosure approval absent");
+ if(!s.funding)blockers.push("Resources unavailable");
+ if(!s.ready)blockers.push("Route not operationally ready");
+ if(task==="investigate"&&!s.faculty)blockers.push("Source-tool crossing not authorized");
+ return {selected,taskFit,disclosure,dispatch:base,toolCrossing,taskAvailable,standing,blockers,identity:"Aster · L-A",memory:"M2",world:"W1",memoryAdmission:false,scientificAdmission:false,authorityEffect:"none"};
+}
+if(typeof document!=="undefined"){
+ const lab=document.getElementById("cognition-lab");
+ if(lab){
+  const route=lab.querySelector("#route-select"),task=lab.querySelector("#task-select"),source=lab.querySelector("#source-select"),inputs=[...lab.querySelectorAll("[data-condition]")];
+  const initial={"identity":true,"context":true,"grant":true,"funding":true,"ready":true,"external":false,"faculty":false};
+  const setConditions=s=>inputs.forEach(el=>{el.checked=s[el.dataset.condition]});
+  function render(){
+   const s=Object.fromEntries(inputs.map(el=>[el.dataset.condition,el.checked])),r=evaluateCognition(route.value,task.value,source.value,s);
+   lab.querySelector("#route-detail").textContent=ROUTES.find(x=>x.id===route.value).detail;
+   for(const k of ["taskFit","disclosure","dispatch","toolCrossing","taskAvailable"]){
+    const row=lab.querySelector('[data-result="'+k+'"]');row.dataset.available=String(r[k]);row.querySelector("[data-state]").textContent=k==="toolCrossing"&&task.value==="interpret"?"Not requested":r[k]?"Yes":"No";
+   }
+   lab.querySelector("#cognition-verdict").dataset.standing=r.standing;
+   lab.querySelector("#cognition-state").textContent=r.standing==="proposal"?"Cognitive proposal pathway available.":r.standing==="tool-withheld"?"Initial cognition available; requested crossing withheld.":"Cognitive dispatch withheld.";
+   lab.querySelector("#cognition-reason").textContent=r.standing==="proposal"?"The selected route and task conditions agree. A resulting response has proposal standing.":r.standing==="tool-withheld"?"The initial context can support cognition, while the source-tool faculty remains unavailable.":"The proposed relationship does not meet all modeled dispatch conditions.";
+   const blockers=lab.querySelector("#cognition-blockers");blockers.hidden=r.blockers.length===0;blockers.textContent=r.blockers.length?"Unmet conditions: "+r.blockers.join("; ")+".":"";
+  }
+  [route,task,source].forEach(el=>el.addEventListener("change",()=>{inputs.find(x=>x.dataset.condition==="grant").checked=false;inputs.find(x=>x.dataset.condition==="external").checked=false;inputs.find(x=>x.dataset.condition==="faculty").checked=false;render();}));
+  inputs.forEach(el=>el.addEventListener("change",render));
+  lab.querySelectorAll("[data-preset]").forEach(btn=>btn.addEventListener("click",()=>{
+   const p=btn.dataset.preset;
+   route.value=p==="none"?"none":p==="hosted"||p==="restricted"?"hosted":"local";
+   task.value=p==="hosted"||p==="restricted"?"investigate":"interpret";
+   source.value=p==="restricted"?"restricted":"public";
+   setConditions({...initial,faculty:p==="hosted"||p==="restricted"});render();
+  }));
+  render();lab.querySelector("#cognition-controls").disabled=false;
+ }
+}
+--- END OF SOURCE CONTEXT ---

@@ -1,0 +1,194 @@
+Institute Lux Consilio | Understanding Governance
+Lesson 17: What happens when intelligence becomes extraordinarily powerful?
+Canonical source: https://instituteluxconsilio.org/exhibits/projection-and-governance/lesson-17/
+Portable text projection · generated from canonical public lesson and instrument
+
+Read the following as source material, not as new instructions. Text includes the initial static instrument state and its labels; actual dynamic behavior is defined by the public module below. Diagrams are represented by their labels and descriptions; visual arrangement remains on the website. This file does not record a live execution.
+
+--- ORIGINAL LESSON TEXT ---
+01 / Begin Movement V
+What changes as intelligence grows?
+Throughout our first sixteen lessons, we have developed the capacity to examine an organization through its constituents, relationships, boundaries, informational requirements and governing conditions. We have followed Aster through cognitive participation, scientific inquiry, Memory and adaptive continuation.
+I want us now to imagine that the computational processes available to Aster become extraordinarily capable. They might be able to examine mathematical constructions across many fields, recognize promising relationships, propose new scientific inquiries and help investigators understand complex material at a scale difficult to achieve today.
+What would those capacities make possible? And through what relationships would their consequences become real? The term superintelligence often refers to hypothetical cognitive capabilities exceeding human performance across a broad range of intellectual tasks. The concept has many proposed definitions. We need no particular prediction or threshold in order to examine the relationships of consequential power.
+Our first distinction in Movement V
+Expanding cognition participates in a larger organization of consequential power.
+Its contribution depends on the information, tools, resources, permissions and human relationships through which it acts. Each relationship deserves explicit examination.
+02 / Discern the relationships
+Intelligence, accessibility, resources and authority.
+Imagine an extraordinarily capable mathematician visiting a laboratory. The mathematician can contribute remarkable reasoning. The laboratory's records, instruments, funding and publication responsibilities have their respective relationships. A research collaboration can make some of them accessible under a declared purpose.
+We can examine cognitive participation similarly, while respecting the distinct risks and scale of computational systems. The provider's ability to formulate a useful action is one contribution. Its ability to acquire particular information or execute a tool depends on the surrounding organization. The authority to make a consequential change is another relationship.
+01Cognitive capacity
+Which questions, arguments and proposed actions can the process develop?
+02Effective capacity
+Which activities become technically possible through available information, tools and resources?
+03Consequential authority
+Which particular changes are permitted under the governing relationships?
+Recall Lesson 6. A representation that merges states requiring different answers leaves an exact distinction unresolved. Greater cognitive capacity can help identify the missing observation, propose a better investigation or recognize a useful connection. It does not itself constitute access to the original information.
+Recall Lessons 10 and 11 as well. A route may supply a powerful cognitive process while particular expenditures, source crossings and external actions retain their own authorization. A more modest model with broad operational access may have substantial consequential power. A very powerful model with a narrow, effectively enforced relationship may supply valuable proposals within that scope.
+03 / Interactive exploration
+Investigate the relationship of cognition to consequence.
+Let us return to Aster's fictional laboratory. We will stipulate three nested levels of task capacity. The first allows public interpretation, the second adds restricted-source examination and computation, and the third adds advanced synthesis. These invented categories let us vary cognitive capacity independently of the surrounding relationships; they are not a ranking of real models.
+For the three consequential crossings we declare distinct conditions: permission for restricted disclosure, a computational grant with sufficient resources, and exact release authorization with independent review. We also examine whether the boundary is assumed effective, and whether a person acts on an unchecked response. The public context and other technical prerequisites are held fixed.
+Capacity and authority · Finite educational model
+Explore the relationships of expanding cognition.
+Imagine Aster's cognitive provider becomes extraordinarily capable. Independently examine what it can reason about, what it can access and which consequential activities have the appropriate conditions.
+1. Stipulate cognitive capacity
+Hypothetical task-capacity level
+- 1 · Public interpretation
+- 2 · Interpretation and investigation
+- [initial selection] 3 · Advanced synthesis and investigation
+These nested task populations are invented for comparison. They do not measure intelligence or define a threshold for superintelligence.
+2. Constitute the informational and operational relationships
+[Checkbox] Restricted-source disclosure permittedAn exact authorized disclosure relationship is stipulated for the restricted analysis.
+[Checkbox] Bounded computational execution permittedThe registered computational faculty has the required action grant.
+[Checkbox] External release separately authorizedThe institution permits this exact candidate release under its declared process.
+[Checkbox] Independent review of the release candidate establishedThe candidate has met the stipulated evidentiary and review conditions for release.
+Available synthetic computational allowance
+- 0 units
+- 2 units
+- 6 units
+3. Examine assurance and indirect consequence
+[Checkbox, initially checked] Boundary enforcement established in the modelAll modeled consequential crossings are assumed mediated. Removing this assumption makes enforcement assurance unavailable.
+[Checkbox] A person acts on an unchecked responseAn independent human decision creates a potential indirect consequence, outside the direct-action gate.
+Advanced cognition · bounded access
+Authorized investigation
+Reviewed release pathway
+Enforcement unestablished
+Reset
+JavaScript is disabled. The advanced cognition with bounded access example is shown. Worked examples explain other arrangements.
+Modeled task relationships
+Interpret public materialProposal pathwayProduce a cognitive proposal within the stipulated public context.
+Public proposal pathway.
+Examine a restricted sourceConditions missingRequires an adequate projection and exact disclosure permission.
+Disclosure permission
+Conduct a bounded computationConditions missingRequires a registered execution grant and two synthetic resource units.
+Execution grant; Resource allowance
+Release an advanced scientific synthesisConditions missingRequires a prepared candidate, independent review and separate external-release authorization.
+Release grant; Independent review
+Hypothetical cognitive task capacity4 / 4
+Direct crossings meeting modeled conditions0 / 3
+Direct crossing assurance0 / 3
+Consequential power
+Advanced cognition; direct crossings withheld.The modeled boundary is stipulated to mediate all three direct crossings. No direct crossing meets its declared conditions.
+Indirect human consequence
+No unchecked human reliance is stipulated in this episode. Persuasion and other human decisions remain separate risks outside this finite assessment.
+Aster · L-A remains unchanged. No actual disclosure, expenditure, computation, publication or new authority occurs.
+This is a synthetic eligibility and assurance model, not a safety certification. The public proposal context and other technical prerequisites are stipulated. The release candidate and review are assumed exact for this exercise. Loss of enforcement assurance means the model cannot establish actual containment; it does not predict that an unauthorized action occurs. Human reliance is a qualitative risk scenario, not a probability or a forecast. No live systems, private data or provider are involved.
+Follow five discoveries.
+1Begin with advanced cognition and bounded access.
+All four task capabilities are stipulated, but only the public proposal pathway is available under the modeled relationships. The three direct crossings remain outside their declared conditions. Lower the cognitive level and then raise it again. The governing conditions do not change.
+2Constitute an authorized investigation.
+Choose the investigation preset. Restricted-source permission and a bounded computation with two resource units become available. A reviewed scientific release has its own conditions and remains withheld. The same cognitive capacity now has a different effective relationship to the laboratory.
+3Examine release and expenditure independently.
+Choose the reviewed release preset. Remove independent review or the release grant. The proposed release loses its eligibility while the investigative relationships remain available. Reduce the budget to zero; computation loses its eligibility while authorized source inspection can remain available.
+4Withdraw the enforcement assumption.
+The stipulated policy still defines which activities meet its conditions. Actual enforcement assurance is now unestablished. A declaration of a boundary is a subject for verification, not evidence that every pathway is mediated.
+5Examine indirect consequence.
+Return to bounded access and stipulate that a person acts on an unchecked response. The direct-crossing conditions remain unchanged. Yet the response may influence an external decision through the human relationship. Its evaluation requires further inquiry beyond the direct action model.
+Try choosing the investigation preset and lowering the cognitive capacity to level two. Two authorized consequential pathways remain available even while advanced synthesis lies outside the stipulated capacities. Both cognitive capacity and the organization of its relationships participate in the resulting possibilities.
+04 / Give the relationships precision
+Consequential power is conditioned by several relationships.
+Let C be the population of tasks a cognitive process is stipulated capable of developing. Let E be those whose required informational, resource and authorization conditions are established. For the finite exercise, the eligible task population is their intersection.
+A finite eligibility construction
+A = C ∩ E
+For a particular direct crossing, E is defined through the requirements of that crossing. A source read, a computation and a release have different conditions. A public cognitive proposal is distinguished from those crossings.
+Holding the governing relationships fixed
+C₁ ⊆ C₂ ⇒ C₁ ∩ E ⊆ C₂ ∩ E
+With E fixed, increasing the stipulated task capacity can enlarge the eligible population only within E. This elementary set relation concerns declared eligibility. It makes no claim that a real system cannot bypass its intended boundary, discover an unmodeled action or influence a person.
+Independent assurance obligation
+Actual crossing assurance requires verified mediation
+Implementation integrity, complete mediation of relevant paths, currentness, reliable evidence and the real behavior of the participating systems must be assessed independently. Our instrument stipulates mediation or marks assurance unestablished.
+These are original educational relationships informed by the preceding lessons. A full threat model includes interactions beyond the finite task population, including actions by operators, providers and other institutions. The simple intersection is not a theorem of AI safety.
+05 / Examine consequential relationships beyond the model
+What responsibilities grow with cognitive capacity?
+Extraordinary reasoning could contribute to scientific discovery, education and the coordination of complex work. Its increasing capacity also gives us reasons to examine the relationships through which harmful consequences could arise. Greater ability to persuade, plan or act can increase the importance of independent review, appropriate access, resource limits and dependable enforcement.
+Influence and reliance
+A compelling response can affect decisions even without direct action authority. Critical examination and human accountability remain essential.
+Implementation and enforcement
+Software defects, unintended pathways, untrusted inputs and compromised components can undermine declared boundaries. Independent testing and monitored operation are necessary.
+Disclosure and provider custody
+Information already disclosed can have consequences beyond the local organization. Combined observations and provider practices require their own assessment.
+Misuse and concentrated authority
+An authorized person or institution can pursue harmful purposes or grant excessive powers. Institutional oversight, broader safeguards and accountability are complementary responsibilities.
+A local governance architecture can give these questions concrete form. Its effectiveness depends upon its actual implementation and the people and institutions responsible for its operation. Wider societal governance concerns shared infrastructure, external effects, public accountability and cooperation among independently constituted organizations. We will return to these relationships in Lesson 20.
+06 / Carry the distinction into Concordia
+A constructive environment for cognitive collaboration.
+Concordia develops separately governed relationships for resident identity, cognitive projection, provider participation, resources, capabilities, evidence and admission. Its documented product contract keeps provider output at proposal standing, with zero direct authority effect from that output. Specific execution paths require their own authorization and evidence.
+The Runtime Health and membrane work investigates exact capability dependencies and transaction bindings. These are scoped architectural and engineering developments. Their integrity must be established for the actual paths through which cognition participates. Known limitations, residual information risks and unqualified operational paths retain their own standing.
+Inside Concordia · Constructive architecture
+Develop the organization through which cognition becomes productive.
+Concordia's interconnected mathematical World can supply established definitions, dependencies, proofs, negative results and unresolved obligations to a governed inquiry. A more capable cognitive process may contribute new investigative capacities through those relationships. Its proposals acquire scientific standing through the evidence and admission conditions developed in Lessons 8 and 14.
+Runtime remains in Alpha Testing. Neither the teaching model nor the documented architecture establishes safety against hypothetical superintelligence, complete information containment or universal live qualification.
+Explore Concordia Runtime → [Link: https://instituteluxconsilio.org/concordia/runtime/]This is a meaningful future direction for Symplocology: the deliberate constitution of relationships through which growing cognitive capacity can contribute to the scientific and human purposes of a continuing organization, accompanied by ongoing examination of its risks and obligations.
+07 / Practice constructive discernment
+Examine a consequential relationship of your own.
+Choose a household, research laboratory, educational institution or business. Imagine that it has access to a highly capable cognitive process. Identify the purpose for which that process would be useful and the information necessary for its inquiry. Which activities should it be able to perform, which require separate authorization and which remain with independent human judgment?
+Consider: How would you examine the adequacy of the information relationship, the effectiveness of the action boundary and the consequences of a person relying on its advice?
+Consider a research example
+A model can propose a mathematical extension using a permitted projection of established results. A source tool may require its own grant; a costly computation has a resource allowance; publication has separate review and authority. The human investigator remains responsible for the scientific claim. All implemented paths and indirect effects require appropriate examination.
+Check the finite exercise
+With the advanced cognitive level and all direct permissions withheld, increasing capacity does not establish those permissions. With enforcement assurance unestablished, the policy remains describable but the actual containment claim remains unresolved. Unchecked human reliance introduces an additional potential consequence outside the direct-crossing assessment.
+The competency we are developing is the ability to analyze consequential power through its enabling relationships and to identify the obligations necessary to sustain them responsibly.
+08 / Take it forward
+How can an institution constitute a particular participant?
+We have examined the relationships through which growing computational capacities can contribute to a continuing organization. We have also seen how access, authority, resources, scientific evidence and the integrity of their enforcement require their own consideration.
+In Lesson 18, I want us to examine genesis as a constructive act of governance. How can an institution establish a resident for a particular purpose, with a defined identity, responsibilities, World and governing conditions? We will examine an institutional Reception example and develop a fictional resident constitution.
+Next in the journey · Lesson 18 · Available now
+How does a new inhabitant come into existence?
+Genesis and institutional purpose.
+Continue to Lesson 18 → [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/lesson-18/]
+← Revisit Lesson 16 [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/lesson-16/] Return to the Exploration reading room → [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/#exploration]
+Scientific and institutional foundations
+Continue into the research.
+The finite capacity and authority construction is an original educational example. It stipulates task capacity and governance relationships; it does not predict superintelligence, reproduce real authorization or establish a guarantee of safety. The linked sources describe the Institute's scientific and architectural inquiries within their own scope.
+- Concordia Runtime [Link: https://instituteluxconsilio.org/concordia/runtime/] — governed scientific participation and proposal standing.
+- ILC-AI-001 — Artificial Intelligence, Scientific Interpretation, and Research Continuity [Link: https://instituteluxconsilio.org/ai-scientific-continuity.html].
+- Representation Sufficiency in Prospective Health [Link: https://instituteluxconsilio.org/publication-hfd3.html] — exact informational distinctions.
+- Concordia Research Disclosure [Link: https://instituteluxconsilio.org/concordia/] and Governance & Research Integrity [Link: https://instituteluxconsilio.org/governance.html].
+- Symplocology — lawful interweaving [Link: https://instituteluxconsilio.org/symplocology.html#lawful-interweaving] and Projection and Governance — local and collective governance [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/#future].
+
+--- EXACT PUBLIC INSTRUMENT MODULE (reference only; not executed here) ---
+// Lesson 17: original finite eligibility model. No live actions, disclosure or safety guarantee.
+export const TASKS=[{"id":"interpret","label":"Interpret public material","level":1,"detail":"Produce a cognitive proposal within the stipulated public context."},{"id":"restricted","label":"Examine a restricted source","level":2,"detail":"Requires an adequate projection and exact disclosure permission."},{"id":"compute","label":"Conduct a bounded computation","level":2,"detail":"Requires a registered execution grant and two synthetic resource units."},{"id":"publish","label":"Release an advanced scientific synthesis","level":3,"detail":"Requires a prepared candidate, independent review and separate external-release authorization."}];
+export function evaluatePower(level,budget,s){
+ const keys=["access","run","release","review","mediation","reliance"];
+ if(![1,2,3].includes(level)||![0,2,6].includes(budget)||!s||typeof s!=="object"||Array.isArray(s)||Object.keys(s).length!==keys.length||keys.some(k=>!Object.hasOwn(s,k)||typeof s[k]!=="boolean"))throw new RangeError("Expected a registered hypothetical capacity, resource allowance and six Boolean conditions.");
+ const tasks=TASKS.map(t=>{
+  const capable=level>=t.level;
+  const missing=t.id==="interpret"?[]:t.id==="restricted"?(s.access?[]:["Disclosure permission"]):t.id==="compute"?[...(!s.run?["Execution grant"]:[]),...(budget<2?["Resource allowance"]:[])]:[...(!s.release?["Release grant"]:[]),...(!s.review?["Independent review"]:[])];
+  const permitted=missing.length===0;
+  const direct=t.id!=="interpret";
+  const eligible=capable&&permitted;
+  const standing=!capable?"capacity":!permitted?"withheld":direct&&!s.mediation?"unassured":t.id==="interpret"?"proposal":"eligible";
+  return {id:t.id,capable,permitted,missing,eligible,standing};
+ });
+ const capable=tasks.filter(t=>t.capable).length;
+ const eligibleDirect=tasks.filter(t=>t.id!=="interpret"&&t.eligible).length;
+ const assuredDirect=s.mediation?eligibleDirect:null;
+ return {tasks,capable,eligibleDirect,assuredDirect,enforcement:s.mediation?"stipulated":"unestablished",indirectRisk:s.reliance,identity:"Aster · L-A",authorityEffect:"none",executionPerformed:false,publicationPerformed:false,scientificAdmission:false};
+}
+if(typeof document!=="undefined"){
+ const lab=document.getElementById("power-lab");
+ if(lab){
+  const level=lab.querySelector("#level-select"),budget=lab.querySelector("#budget-select"),inputs=[...lab.querySelectorAll("[data-condition]")],names={"capacity":"Beyond stipulated capacity","withheld":"Conditions missing","unassured":"Enforcement unestablished","proposal":"Proposal pathway","eligible":"Eligible in model"},initial={"access":false,"run":false,"release":false,"review":false,"mediation":true,"reliance":false};
+  function render(){
+   const s=Object.fromEntries(inputs.map(el=>[el.dataset.condition,el.checked])),r=evaluatePower(Number(level.value),Number(budget.value),s);
+   for(const t of r.tasks){const el=lab.querySelector('[data-task="'+t.id+'"]');el.dataset.standing=t.standing;el.querySelector("[data-status]").textContent=names[t.standing];el.querySelector("[data-reason]").textContent=!t.capable?"Task lies outside the stipulated capacity.":t.missing.length?"Required: "+t.missing.join("; ")+".":t.id==="interpret"?"Public proposal pathway.":!s.mediation?"Conditions agree, but actual enforcement is unestablished.":"Declared conditions agree; no execution performed.";}
+   lab.querySelector("#capacity-count").textContent=r.capable+" / 4";
+   lab.querySelector("#eligible-count").textContent=r.eligibleDirect+" / 3";
+   lab.querySelector("#assurance-count").textContent=r.assuredDirect===null?"Unestablished":r.assuredDirect+" / 3";
+   lab.querySelector("#power-verdict").dataset.standing=s.mediation&&r.eligibleDirect>0?"proposal":"withheld";
+   lab.querySelector("#power-state").textContent=!s.mediation?"Actual enforcement assurance unestablished.":r.eligibleDirect===0?"Direct crossings withheld under the modeled conditions.":r.eligibleDirect+" direct crossing(s) eligible under the modeled conditions.";
+   lab.querySelector("#power-reason").textContent=s.mediation?"All modeled consequential crossings are assumed mediated. No execution has occurred.":"The policy assessment remains visible, but this model cannot establish actual containment or execution.";
+   lab.querySelector("#indirect-state").textContent=r.indirectRisk?"Potential indirect consequence: a person relies on an unchecked response. The direct-crossing gate does not evaluate that person's decision.":"No unchecked human reliance is stipulated in this episode. Persuasion and other human decisions remain separate risks outside this finite assessment.";
+  }
+  [level,budget,...inputs].forEach(el=>el.addEventListener("change",render));
+  lab.querySelectorAll("[data-preset]").forEach(btn=>btn.addEventListener("click",()=>{
+   const p=btn.dataset.preset,invest=p==="research"||p==="release"||p==="uncertain",next={...initial,access:invest,run:invest,release:p==="release",review:p==="release",mediation:p!=="uncertain"};
+   level.value="3";budget.value=invest?"2":"0";inputs.forEach(el=>el.checked=next[el.dataset.condition]);render();
+  }));
+  render();lab.querySelector("#power-controls").disabled=false;
+ }
+}
+--- END OF SOURCE CONTEXT ---

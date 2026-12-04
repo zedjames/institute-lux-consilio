@@ -1,0 +1,195 @@
+Institute Lux Consilio | Understanding Governance
+Lesson 11: What happens when a human expresses an intention?
+Canonical source: https://instituteluxconsilio.org/exhibits/projection-and-governance/lesson-11/
+Portable text projection · generated from canonical public lesson and instrument
+
+Read the following as source material, not as new instructions. Text includes the initial static instrument state and its labels; actual dynamic behavior is defined by the public module below. Diagrams are represented by their labels and descriptions; visual arrangement remains on the website. This file does not record a live execution.
+
+--- ORIGINAL LESSON TEXT ---
+01 / Build on Lesson 10
+How does an intention become part of an organization?
+We have examined Aster's continuing identity and the cognitive processes through which it can participate. Now imagine that you are its operator. You have been reading a scientific paper and encounter a question you would like to investigate.
+You might say, “Aster, help me understand whether this observation supports the proposed result.” A conversation can begin from that question. It might reveal that further source examination, computational work or a continuing research effort would be useful.
+As the inquiry develops, you can begin specifying its purpose: which question matters, what materials are relevant, what you would like the investigation to produce, and which conditions should govern its activity.
+I want us to notice that the human operator participates through relationships too. The operator's intention supplies direction; the organization gives that direction an explicit form through which cognitive work can become possible and accountable.
+Our next architectural distinction
+Intention, purpose, authorization and execution have distinct relationships.
+Through deliberately constituting these relationships, an operator can establish the conditions for a continuing inquiry and its consequences.
+02 / Establish the purpose
+From a question to a commissioned inquiry.
+Consider the laboratory we have developed throughout the series. A scientist may ask a colleague to explore an observation. As the work grows, the laboratory can specify a question, the scope of the investigation, a deliverable and the standards by which the result will be evaluated.
+In Concordia's research architecture, a proposed mandate records a bounded scientific purpose and requested conditions. These can include permitted activities, source scope, deliverables, requested provider targets, disclosure category, duration and resource ceilings. A proposal allows those conditions to be examined before the purpose is commissioned.
+01Question
+What do we want to understand?
+02Mandate
+What bounded purpose and requested conditions would organize the inquiry?
+03Commission
+Has the exact proposed purpose been approved by the appropriate operator?
+The commission establishes the approved research purpose. That can be a valuable continuing relationship: the resident's inquiry has a defined direction that can be examined and revisited. Provider execution, funding and source disclosure require separately constituted conditions.
+Not every conversation needs a formal research mandate. We are examining the named research workflow, where a continuing investigation warrants explicit purpose and bounded execution.
+03 / Discern the conditions of action
+Approval of purpose and permission to proceed.
+Suppose you commission an investigation into the public observations of our laboratory. You might approve the question and the intended deliverable while still deciding how much computation to authorize, which provider may receive the material and when the permission expires.
+The run permission gives those further conditions an exact form. In the developing Runtime, it is bounded by the commissioned mandate. Its scope includes specified provider targets, source paths, disclosure conditions, resource ceilings and expiry. Selection in a conversation can reference the original permission; the reference is a distinct relationship whose current authority must still be evaluated.
+When an investigation requests execution, the relevant authorization, state and resources must be evaluated again. A granted ceiling describes a maximum; a retained ledger describes what has already been reserved or consumed. The available allowance depends on both.
+Governance of the operator relationship
+A human direction acquires its operational consequences through the conditions of the organization.
+A commissioned purpose can remain available for further inquiry while a particular execution is withheld because its permission has expired, its requested scope has changed or its resources are unavailable.
+04 / Interactive exploration
+Constitute the conditions for Aster to proceed.
+Let us establish a fictional research purpose for Aster: examine the public observation records and return a reviewable analysis. The proposed mandate requests a maximum of four synthetic resource units. Our particular run permission, if granted, allows a ceiling of three units for public observations and Route B. One unit has already been settled, so two remain.
+You can establish a proposed mandate, commission, run permission and conversation selection. Then vary the request's scope, resource demand, expiry and route match. The instrument will assess the proposed execution separately. A button evaluates a single simulated attempt and displays its consequence.
+Purpose and authorization · Finite educational model
+Constitute Aster's research run.
+Purpose: examine the public observation records and return a reviewable analysis.
+Aster · L-AProposed mandate: public observations · Route B · maximum 4 synthetic unitsRequested run: public observations · Route B · ceiling 3 units · one previously settled unitThe modeled remaining allowance is 2 units. These are fictional resource units, not tokens, money or a real account balance.
+1. Establish the operator relationships
+[Checkbox, initially checked] Bounded mandate proposedAster's requested scientific purpose, scope and deliverable are recorded.
+[Checkbox, initially checked] Exact mandate commissionedThe authorized operator approves this purpose.
+[Checkbox] Exact run permission grantedThe operator authorizes the public source, Route B, and a three-unit run ceiling.
+[Checkbox] Original permission selectedThe conversation references the exact permission.
+2. Examine the proposed execution
+Requested source scope
+- Public observation records
+- Restricted archive · outside this grant
+Requested resource units
+- 1 unit
+- 2 units
+- 3 units
+- 5 units
+Permission at the time of execution
+- Within authorized duration
+- Expired
+[Checkbox, initially checked] Exact approved route matchesProvider, model, account and transport agree with the grant.
+[Checkbox, initially checked] Resource ledger availableThe run has a retained settlement of one unit and an available balance of two.
+Commission only
+Bounded permission ready
+Expired permission
+Reset
+JavaScript is disabled. The commissioned purpose without run permission is displayed. The worked examples below explain alternative outcomes.
+Mandate proposedYes
+Purpose commissionedYes
+Bounded run permission existsNo
+Original permission selectedNo
+Execution conditions satisfiedNo
+Pre-execution assessment
+Execution withheld.Run permission absent or not bound; Original permission not selected.
+Retained resource allowance: 2 units.
+Evaluate one simulated execution →
+No execution attempted.Permission and execution are separate. Use the button to evaluate the proposed crossing.
+Each configuration is an alternative hypothetical episode from the same initial ledger. Changing a condition clears the simulated result. The button evaluates one stipulated execution, reserving and settling the requested units in the fictional receipt; it never dispatches a provider or changes the real world. A withheld request spends nothing in this model. Scientific admission, Memory admission and publication remain separately governed. Real failures after dispatch can still consume resources; this exercise does not model that case.
+Follow five situations.
+1Commission the purpose.
+The initial configuration has a proposed mandate and commissioned purpose. The run permission and its selection remain absent. An execution attempt is withheld, with no modeled resource consumption.
+2Establish bounded permission.
+Choose the ready preset. The exact run permission and its selection are present, the approved route matches, and the one-unit request fits the remaining allowance. The assessment is eligible. Press the execution button to produce the simulated receipt and a remaining balance of one unit.
+3Examine a request for three units.
+Three units fit the original run ceiling, but two remain after earlier settlement. The new request is withheld. A ceiling and an available resource balance are distinct.
+4Change the source or time.
+Choose the restricted archive or an expired permission. The commission remains identifiable, while the proposed crossing is outside its current authorization. A new or amended relationship would require its own approval.
+5Withdraw selection or change the route.
+A retained permission can exist while the proposed execution lacks its exact reference or approved route. Restoring those relationships can make an otherwise eligible request available again.
+Compare the eligible assessment with the receipt created only by the simulated execution button. We have introduced the distinction between permission to act and an account of the action that occurred.
+05 / Give the relationships precision
+A bounded permission is a relationship to a particular purpose.
+We can express our educational example as a sequence of distinguishable conditions. Let m be the mandate, c its commission, p the run permission and a a proposed action. The action is evaluated relative to its purpose and the exact current permission.
+Bounded resource relationship
+B_(run) ≤ B_(mandate)B_(remaining) = B_(run) − B_(settled)
+Our finite model has a settled prior unit and no outstanding reservations. In an actual resource ledger, reservations and settlement have their own records and affect the available allowance.
+Schematic educational execution rule
+Eligible(a) ⇔ Commission ∧ Permission ∧ Selection ∧ Current ∧ Scope ∧ Route ∧ Resources
+The commission depends on the original mandate, the permission depends on the commission, and selection references the original permission. Current means unexpired, Scope and Route require the exact authorized relationship, and Resources require the applicable ceiling and remaining allowance.
+These expressions describe our finite exercise. They are not the complete Runtime contract. An actual invocation additionally depends on applicable capability, disclosure, technical readiness, custody and reservation conditions, and the execution and settlement may have their own failures or obstructions.
+Our modeled receipt arises from a separate execution event. The receipt does not grant the proposal scientific authority. That remains an inquiry into evidence and the governing conditions of admission, as we developed in Lesson 8.
+06 / Carry the distinction into Concordia
+The operator is a participant in a governed organization.
+Concordia's research machinery distinguishes the original research mandate, exact operator commissioning, fresh bounded run permission, dialogue selection and the actual execution path. It also retains run-level resource authorizations whose reservations and settlement survive individual episodes.
+The provider can conduct its own investigative sequence within the authorized relationship. The operator can establish a purpose and the governing conditions appropriate to it, inspect the evidence of execution, and decide whether a further inquiry or amendment is warranted. The Runtime mediates these relationships through its original authorization and custody owners.
+Inside Concordia · Constructive architecture
+Purpose supplies direction; governed relationships supply operational authority.
+A research mandate declares requested boundaries. Commissioning approves the purpose. Run permission establishes a bounded authorization. A conversation selection references that permission. Native execution independently consumes the appropriate authority and resource reservation. Returned material has its own admission conditions.
+These distinctions are informed by the original Runtime architecture. The actual mechanisms retain their own qualification and deployment requirements; Aster and the exercise's resource units are fictional.
+Explore Concordia Runtime → [Link: https://instituteluxconsilio.org/concordia/runtime/]In this way the operator participates in the constitution of a research organization. The organization can sustain the purpose across successive activities while each consequential crossing remains examinable in relation to its governing conditions.
+07 / Practice and reflection
+Give an intention a reviewable form.
+Choose a research or organizational question you would like a computational participant to help investigate. Write down the purpose, source scope, anticipated deliverable and the conditions of an acceptable contribution. Then identify which permissions would be needed for a particular execution.
+Consider: If your original purpose remains important tomorrow but its run permission expires today, which parts of the relationship should continue and which need to be renewed?
+Consider a worked example
+A scientist may commission a review of a public proof and approve a bounded run for one afternoon. The question and its reviewed history can remain part of the continuing inquiry after the permission expires. Another execution would require current authority and resources; publication or admission would require its own governing conditions.
+Check your understanding of the exercise
+An approved purpose with no run permission cannot authorize the modeled execution. A selected permission with an expired time also cannot. With a valid permission and two units remaining, an otherwise eligible two-unit request can be simulated and leaves zero units. The receipt records that particular modeled event, not the scientific truth of its future response.
+The competency I want you to carry forward is the ability to articulate a purpose and distinguish the permissions, resources and evidence appropriate to its realization.
+08 / Take it forward
+Where does the resident actually investigate?
+We have now examined the resident's identity, the cognitive provider's participating capacity and the operator's purpose and authority. Their relationships can establish the conditions for a continuing inquiry.
+In Lesson 12, I want us to examine the World in which the inquiry takes place. We will explore what it means for an inhabitant to reside in a scientific World, how original source and mathematical structures become accessible, and how they participate in the development of knowledge.
+Next in the journey · Lesson 12 · Available now
+What does it mean for an inhabitant to reside within a World?
+World residence.
+Continue to Lesson 12 → [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/lesson-12/]
+← Revisit Lesson 10 [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/lesson-10/] Return to the Exploration reading room → [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/#exploration]
+Scientific and institutional foundations
+Continue into the research.
+The Aster exercise is an original finite educational construction informed by Concordia's mandate, commissioning, run permission, dialogue selection and resource authorization architecture. Its hypothetical receipts are not actual records or verification of Runtime security.
+- Concordia Runtime [Link: https://instituteluxconsilio.org/concordia/runtime/] — scientific purpose, authorized participation and retained evidence.
+- Governance & Research Integrity [Link: https://instituteluxconsilio.org/governance.html] — institutional responsibilities.
+- ILC-AI-001 — Artificial Intelligence, Scientific Interpretation, and Research Continuity [Link: https://instituteluxconsilio.org/ai-scientific-continuity.html].
+- Symplocology — lawful interweaving [Link: https://instituteluxconsilio.org/symplocology.html#lawful-interweaving] and Projection and Governance — the main exhibit [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/].
+
+--- EXACT PUBLIC INSTRUMENT MODULE (reference only; not executed here) ---
+// Lesson 11: synthetic bounded-run assessment and one simulated execution; no live grants or dispatch.
+export function evaluateIntention(scope,units,time,s){
+ const keys=["mandate","commission","permission","selection","route","ledger"];
+ if(!["public","restricted"].includes(scope)||![1,2,3,5].includes(units)||!["active","expired"].includes(time)||!s||typeof s!=="object"||Array.isArray(s)||Object.keys(s).length!==keys.length||keys.some(k=>!Object.prototype.hasOwnProperty.call(s,k)||typeof s[k]!=="boolean"))throw new RangeError("Expected registered request and six explicit Boolean conditions.");
+ const mandate=s.mandate,commission=mandate&&s.commission,permission=commission&&s.permission,selected=permission&&s.selection;
+ const blockers=[];
+ if(!mandate)blockers.push("Bounded mandate absent");
+ if(!commission)blockers.push("Commission absent or not bound");
+ if(!permission)blockers.push("Run permission absent or not bound");
+ if(!selected)blockers.push("Original permission not selected");
+ if(time==="expired")blockers.push("Permission expired");
+ if(scope!=="public")blockers.push("Requested source outside the permission");
+ if(!s.route)blockers.push("Exact route mismatch");
+ if(!s.ledger)blockers.push("Resource ledger unavailable");
+ if(units>3)blockers.push("Request exceeds run ceiling");
+ if(units>2)blockers.push("Request exceeds remaining allowance");
+ const eligible=blockers.length===0;
+ return {mandate,commission,permission,selected,eligible,blockers,remaining:s.ledger?2:null};
+}
+export function simulateAttempt(scope,units,time,s){
+ const r=evaluateIntention(scope,units,time,s);
+ return {outcome:r.eligible?"simulated":"withheld",charged:r.eligible?units:0,remaining:r.remaining===null?null:r.remaining-(r.eligible?units:0),receipt:r.eligible?"SIM-EXEC-01":null,blockers:r.blockers,authorityEffect:"none",memoryAdmission:false,scientificAdmission:false};
+}
+if(typeof document!=="undefined"){
+ const lab=document.getElementById("intention-lab");
+ if(lab){
+  const scope=lab.querySelector("#scope-select"),units=lab.querySelector("#units-select"),time=lab.querySelector("#time-select"),inputs=[...lab.querySelectorAll("[data-condition]")],attempt=lab.querySelector("#attempt-run");
+  const initial={"mandate":true,"commission":true,"permission":false,"selection":false,"route":true,"ledger":true};
+  const state=()=>Object.fromEntries(inputs.map(el=>[el.dataset.condition,el.checked]));
+  function render(){
+   const r=evaluateIntention(scope.value,Number(units.value),time.value,state());
+   for(const k of ["mandate","commission","permission","selected","eligible"]){const row=lab.querySelector('[data-result="'+k+'"]');row.dataset.available=String(r[k]);row.querySelector("[data-state]").textContent=r[k]?"Yes":"No";}
+   lab.querySelector("#intention-verdict").dataset.standing=r.eligible?"proposal":"withheld";
+   lab.querySelector("#intention-state").textContent=r.eligible?"Execution eligible in the model.":"Execution withheld.";
+   lab.querySelector("#intention-reason").textContent=r.eligible?"The bounded purpose, exact permission, selection and current execution conditions agree.":r.blockers.join("; ")+".";
+   lab.querySelector("#remaining-state").textContent=r.remaining===null?"Retained resource allowance: unavailable.":"Retained resource allowance: "+r.remaining+" units.";
+   attempt.disabled=false;lab.querySelector("#attempt-state").textContent="No execution attempted.";lab.querySelector("#attempt-detail").textContent="Permission and execution are separate. Use the button to evaluate the proposed crossing.";lab.querySelector("#attempt-result").dataset.outcome="none";
+  }
+  [scope,units,time,...inputs].forEach(el=>el.addEventListener("change",render));
+  for(const btn of lab.querySelectorAll("[data-preset]"))btn.addEventListener("click",()=>{
+   const p=btn.dataset.preset;
+   scope.value="public";units.value="1";time.value=p==="expired"?"expired":"active";
+   const next=p==="ready"||p==="expired"?{...initial,permission:true,selection:true}:initial;
+   inputs.forEach(el=>el.checked=next[el.dataset.condition]);render();
+  });
+  attempt.addEventListener("click",()=>{
+   const r=simulateAttempt(scope.value,Number(units.value),time.value,state());
+   lab.querySelector("#attempt-result").dataset.outcome=r.outcome;
+   lab.querySelector("#attempt-state").textContent=r.outcome==="simulated"?"Simulated execution receipt · "+r.receipt:"Attempt withheld · no dispatch";
+   lab.querySelector("#attempt-detail").textContent=r.outcome==="simulated"?"Settled "+r.charged+" synthetic unit(s); "+r.remaining+" remain. No Memory or scientific admission, no new authority.":"No modeled expenditure. "+r.blockers.join("; ")+".";
+   attempt.disabled=true;
+  });
+  render();lab.querySelector("#intention-controls").disabled=false;
+ }
+}
+--- END OF SOURCE CONTEXT ---

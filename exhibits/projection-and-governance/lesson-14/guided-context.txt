@@ -1,0 +1,182 @@
+Institute Lux Consilio | Understanding Governance
+Lesson 14: When does an answer become knowledge?
+Canonical source: https://instituteluxconsilio.org/exhibits/projection-and-governance/lesson-14/
+Portable text projection · generated from canonical public lesson and instrument
+
+Read the following as source material, not as new instructions. Text includes the initial static instrument state and its labels; actual dynamic behavior is defined by the public module below. Diagrams are represented by their labels and descriptions; visual arrangement remains on the website. This file does not record a live execution.
+
+--- ORIGINAL LESSON TEXT ---
+01 / Build on Lesson 13
+What has actually been established?
+In our previous lesson we examined how an organization can inherit established scientific relationships and procure cognition for the work that remains. I want us now to examine the meaning of that word, established.
+Imagine Aster returns an elegant explanation of an observation. It identifies a mathematical relationship, proposes a physical interpretation and describes how the result might be used in another investigation. There may be valuable reasoning in every part of the response. Each assertion also has its own relationship to the available evidence.
+When I examine a scientific answer, I want to identify the exact claim, the conditions under which it is made, the material that supports it and the unresolved obligations that accompany it. This is what I mean here by epistemic standing: the declared evidentiary status of a particular claim within a particular inquiry.
+Our second distinction in Movement IV
+A contribution acquires its standing through the relationship between its claim and its evidence.
+We can preserve the valuable possibilities opened by a proposal while establishing precisely what its supporting material warrants.
+02 / Discern the kinds of evidence
+Different scientific inquiries have different evidentiary responsibilities.
+At the Institute, our methods include mathematics, formal verification, computation and observation. Each can participate in an inquiry through its own scientific function.
+01Mathematics
+An argument establishes a conclusion from declared definitions and hypotheses.
+02Formal verification
+A proof checker examines an exact formal proposition and proof under its recorded definitions, dependencies and axioms.
+03Computation
+A calculation, enclosure or finite enumeration establishes a result within its specified numerical or mathematical scope, when its correctness conditions hold.
+04Observation
+Source-bound observations and empirical examination connect scientific models to measured phenomena under specified conditions.
+A physical interpretation brings mathematical structures into correspondence with physical quantities. Its justification has its own evidentiary obligations. A formally verified theorem may provide an essential mathematical contribution to that interpretation; empirical adequacy also requires appropriate observations, measurement models and validation.
+These are distinguishable kinds of standing. An exact observation can answer a source question. A valid proof can establish a mathematical theorem. An empirical investigation can establish a scoped finding about a physical system. The question determines which evidence is appropriate.
+A cognitive interpretation can help us identify these relationships and develop a promising argument. The original scientific material and its independent examination give the resulting claim its evidentiary standing.
+03 / Interactive exploration
+Give Aster's answer its appropriate standing.
+Let us return to the threshold inquiry from Lesson 12. The original synthetic observation records 12 and 14, and the finite checker examined the integers from zero to twenty. We now ask several distinct questions of the same mathematical and observational setting.
+The general mathematical statement says that for all real numbers a and b, if each is at least ten, their sum is at least twenty. A direct argument is available: a+b−20=(a−10)+(b−10), and both terms on the right are nonnegative. The finite integer enumeration is exact for its own domain. The general argument establishes the real-valued theorem.
+To interpret that relationship physically, we also need to establish what the values represent, how uncertainty bears on the inference and whether the additive model applies. To establish an instrument's accuracy in a declared population, we need relevant empirical evidence. In the exercise we stipulate possible supporting records.
+Epistemic standing · Finite educational model
+Examine what Aster's answer establishes.
+Choose a claim, examine its evidence and scope, and distinguish its standing from permission for institutional admission.
+1. Select the claim
+Claim type
+- Source observation
+- Finite computational claim
+- [initial selection] General mathematical theorem
+- Physical interpretation
+- Empirical generalization
+For all real a,b, a ≥ 10 and b ≥ 10 imply a+b ≥ 20.
+Evidence correspondence
+- Exact registered target and current scope
+- Changed target or revision · correspondence unestablished
+2. Examine supporting records
+[Checkbox, initially checked] Authenticated original observationA source-bound record contains 12 and 14. Its authenticity does not establish calibration.
+[Checkbox, initially checked] Complete finite enumerationAll 441 ordered pairs in the integer domain were examined; 121 meet the hypotheses and none violates the conclusion.
+[Checkbox] Reviewed general derivationa+b−20=(a−10)+(b−10)≥0 under the hypotheses. A stipulated mathematically reviewed argument.
+[Checkbox] Exact kernel-verification recordStipulated check of the general theorem at its identified definitions, hypotheses and dependency revision.
+[Checkbox] Justified physical correspondenceStipulated evidence that the readings are adequate for the stated threshold inference, including units, uncertainty and additive model applicability.
+[Checkbox] Scoped empirical validation recordStipulated independently examined calibration and test evidence for the declared accuracy criterion and population.
+3. Examine admission separately
+[Checkbox] Stipulate exact institutional admission authorizationAuthorization does not supply evidence. The exercise assesses eligibility; it does not admit a result.
+Finite evidence, general claim
+Exact formal theorem
+Conditional physical interpretation
+Scoped empirical validation
+Reset
+JavaScript is disabled. The initial general claim with finite evidence is shown. Worked examples below retain the other cases.
+Evidence appropriate to this claim
+General proof (reviewed derivation or exact kernel record)Missing
+Claim established within declared scopeNo
+Exact formal theorem verificationNo
+Eligible for modeled institutional admissionNo
+Epistemic standing · Claim-specific assessment
+Proposal · further evidence requiredThe general mathematical proof is missing. The finite enumeration has its own bounded standing.
+Admission performed: no. Authority effect: none. The model never changes a scientific record.
+All evidence records and approvals are synthetic, including the formal and empirical records. The exercise stipulates their validity and exact correspondence; it does not run Lean, conduct a physical experiment or verify a real source. The conservative scope switch withholds all selected records from current reuse until correspondence is established. The rules are pedagogical, not a complete scientific admission standard.
+Follow five investigations.
+1Begin with the general theorem and the finite record.
+The initial record checks all 441 integer pairs, with zero counterexamples among the 121 applicable pairs. Its scope is finite. Change the claim to the finite computational statement; that exact evidence now satisfies the stipulated requirement.
+2Establish the general mathematical argument.
+Return to the general theorem and select the reviewed derivation. The model recognizes mathematical standing. Select the exact kernel record to establish the distinct formal-verification standing. The exercise stipulates those records; it does not perform the verification.
+3Examine a conditional physical interpretation.
+The source record and mathematical proof provide important relationships. The physical correspondence is also required: the readings and their uncertainty must justify the stated threshold inference under the additive model. With all three established, the conditional interpretation acquires its scoped standing.
+4Ask the empirical question.
+Choose the empirical claim. The instrument's accuracy in the tested population requires its own empirical evidence. The appropriate independently examined validation record supplies that standing under the declared conditions.
+5Change the target or revision.
+The selected evidence remains historically identifiable. Its current correspondence must be established before it can support the changed inquiry in this model. Authorization alone cannot supply the missing correspondence. Restore the exact scope and examine the separate admission permission.
+04 / Give the relationships precision
+Standing is relative to a claim and its scope.
+Let c represent a precise claim and σ its declared scope, including the hypotheses, source identity and conditions appropriate to that claim. Let E be the population of evidence that has been examined. We can ask whether the relevant evidentiary relationships are satisfied.
+Schematic support relation
+Supports(E, c; σ)
+This expression names the relationship we want to establish. Its meaning depends on the type of claim. A finite universal claim may be established through exhaustive enumeration; a general mathematical claim may require a valid argument; an empirical claim requires appropriate experimental and statistical evidence.
+Exact finite exercise
+Established(c; σ) ⇔ R(c) ⊆ E_(σ)
+R(c) is the finite required relationship set in our teaching model, and E_(σ) contains the relationships supported by corresponding verified evidence. A general proof requirement can be satisfied by the stipulated reviewed derivation or exact kernel record. These are the exercise's rules, rather than a general theorem of epistemology.
+A further institutional relationship
+EligibleAdmission ⇔ Established ∧ Grant
+In this model the grant establishes permission to consider admission of an evidenced claim. Actual admission requires its own independently governed operation.
+The mathematical truth of a proposition, its checked representation and its institutional standing are distinguishable. A permission concerns an action within an organization. Evidence concerns what is established. A research record can retain both relationships and their respective conditions.
+05 / Examine scientific correction
+A precise obstruction can itself become knowledge.
+Suppose a proposed stronger mathematical claim says that whenever a and b are at least ten, their sum is at least twenty-one. The pair a=10 and b=10 satisfies the hypotheses, while its sum is twenty. This is an exact counterexample to the proposed stronger claim.
+Our original threshold theorem remains valid. The stronger claim has been excluded under its own stated conditions. The counterexample establishes a useful scientific distinction, and that distinction can participate in subsequent inquiry.
+Knowledge through discernment
+An established negative result can constrain future construction.
+Preserve the exact proposition, the counterexample and its scope. A later investigator can inherit the exclusion while examining other questions and constructions.
+Our actual research provides more substantial examples. The Institute's discussion of physical response and global selection [Link: https://instituteluxconsilio.org/from-physical-response-to-global-selection.html] concerns source correspondence and the evidence required to establish the scientific claim. The developing Mathematical Economy of Proof [Link: https://instituteluxconsilio.org/mathematical-economy-of-proof.html] investigates source-exact certification and the distinct responsibilities of computation, checking and scientific correspondence.
+A correction can enrich a scientific organization by making its historical relationships more precise. Retaining the earlier proposal, the reason for the correction and the resulting standing enables later researchers to understand the development of the inquiry.
+06 / Carry the distinction into Concordia
+A cognitive contribution can become an examinable scientific relationship.
+Concordia's architecture distinguishes provider proposals from independently verified mathematical relations and their subsequent admission. Its relational World machinery develops exact proposition and source bindings, typed relationships, independent kernel checking, admission records and currentness interpretation. A retained proof or admission has a particular scope and provenance.
+Aster can propose an explanation or candidate mathematical application through its cognitive relationship. Independent mathematical and source examination establish what the candidate warrants. Where a proof-bearing path is appropriate, the exact target, proof and source bindings must be examined through the relevant checker. A later source change can require revalidation.
+Inside Concordia · Constructive architecture
+Preserve the evidentiary relationships of the knowledge itself.
+Concordia develops mechanisms through which exact verified and admitted relationships can become reusable scientific resources. A provider's reasoning, source interpretation, formal proof, independent verification, empirical evidence and admission remain distinguishable. Scoped engineering qualification does not establish universal scientific or empirical competence.
+The fictional exercise does not run or qualify Concordia. The Institute's scientific accountability remains with the human authors, in accordance with its standing institutional disclosure.
+Explore ILC's scientific continuity statement → [Link: https://instituteluxconsilio.org/ai-scientific-continuity.html]This brings us back to the significance of mathematical inheritance. What a future investigation can inherit depends on the quality of the relationships through which the earlier result was established and preserved.
+07 / Practice and reflection
+Give the answer its exact standing.
+Choose a scientific statement or an explanation generated by a computational assistant. Identify the precise claim, its type, its hypotheses and the evidence available to you. Ask which part of the answer is established and which part opens another inquiry.
+Consider: If a formal theorem is verified, what additional relationships would be needed to establish a claim about the physical world?
+Consider a worked example
+A mathematical theorem about an additive model can establish a conditional relationship among quantities. To apply it to measurements, identify the measured quantities, their units, uncertainty and the justified model correspondence. To establish accuracy across a population, examine a suitable validation design, data and statistical analysis. Preserve each result within its declared scope.
+Check your understanding of the negative result
+The pair (10,10) excludes the claim that both values being at least ten implies a sum of at least twenty-one. The original bound of twenty remains established. A subsequent researcher needs the precise rejected claim and witness to reuse that negative result.
+The competency we are developing is epistemic discernment: the ability to identify what a contribution establishes, through which evidence, under which conditions, and what remains a subject of inquiry.
+08 / Take it forward
+How can an organization remember what it has learned?
+We have learned to distinguish a contribution's claim, evidence, scope, verification and institutional consequence. We have also seen the scientific value of retaining unresolved questions, precise obstructions and corrections.
+In Lesson 15, I want us to examine how those distinctions can persist across successive interactions. What does it mean for a computational inhabitant to remember its experiences, develop through them and preserve the history of a scientific correction? We will explore Memory and continuing identity through a sequence of encounters.
+Next in the journey · Lesson 15 · Available now
+What does it mean for an inhabitant to remember and develop?
+Memory and continuity.
+Continue to Lesson 15 → [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/lesson-15/]
+← Revisit Lesson 13 [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/lesson-13/] Return to the Exploration reading room → [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/#exploration]
+Scientific and institutional foundations
+Continue into the research.
+The claim/evidence matrix is an original educational construction. Its arithmetic examples are exact; all source, formal and empirical records and institutional permissions are stipulated. It neither qualifies Runtime nor establishes actual empirical findings.
+- ILC Methods — mathematics, formal verification, computation and observation. [Link: https://instituteluxconsilio.org/methods.html]
+- ILC-CRD-001 — Concordia Research Disclosure [Link: https://instituteluxconsilio.org/concordia/] · formal verification and evidentiary scope.
+- ILC-AI-001 — Artificial Intelligence, Scientific Interpretation, and Research Continuity [Link: https://instituteluxconsilio.org/ai-scientific-continuity.html].
+- From Physical Response to Global Selection [Link: https://instituteluxconsilio.org/from-physical-response-to-global-selection.html] and The Mathematical Economy of Proof [Link: https://instituteluxconsilio.org/mathematical-economy-of-proof.html] — source correspondence and certification.
+- The Limits of Representation in Physical Science [Link: https://instituteluxconsilio.org/limits-of-representation.html] — scoped mathematical obstructions.
+- Concordia Runtime [Link: https://instituteluxconsilio.org/concordia/runtime/] and Projection and Governance — the main exhibit [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/].
+
+--- EXACT PUBLIC INSTRUMENT MODULE (reference only; not executed here) ---
+// Lesson 14: claim-specific epistemic standing. All evidence is synthetic.
+export const CLAIMS=[{"id":"observation","label":"Source observation","text":"The registered source records a = 12 and b = 14.","requires":["source"],"standing":"Source-established observation"},{"id":"finite","label":"Finite computational claim","text":"Every pair of integers from 0 to 20 with both entries at least 10 has sum at least 20.","requires":["computation"],"standing":"Exact finite computational result"},{"id":"theorem","label":"General mathematical theorem","text":"For all real a,b, a ≥ 10 and b ≥ 10 imply a+b ≥ 20.","requires":["proof"],"standing":"Mathematically established theorem"},{"id":"physical","label":"Physical interpretation","text":"Under the specified additive measurement model, the two readings imply a combined quantity of at least 20 units.","requires":["source","proof","bridge"],"standing":"Conditional physical interpretation"},{"id":"empirical","label":"Empirical generalization","text":"The specified instrument meets its declared accuracy criterion on the tested population under the declared conditions.","requires":["validation"],"standing":"Scoped empirical validation"}];
+export const EVIDENCE=[{"id":"source","label":"Authenticated original observation","text":"A source-bound record contains 12 and 14. Its authenticity does not establish calibration."},{"id":"computation","label":"Complete finite enumeration","text":"All 441 ordered pairs in the integer domain were examined; 121 meet the hypotheses and none violates the conclusion."},{"id":"proof","label":"Reviewed general derivation","text":"a+b−20=(a−10)+(b−10)≥0 under the hypotheses. A stipulated mathematically reviewed argument."},{"id":"kernel","label":"Exact kernel-verification record","text":"Stipulated check of the general theorem at its identified definitions, hypotheses and dependency revision."},{"id":"bridge","label":"Justified physical correspondence","text":"Stipulated evidence that the readings are adequate for the stated threshold inference, including units, uncertainty and additive model applicability."},{"id":"validation","label":"Scoped empirical validation record","text":"Stipulated independently examined calibration and test evidence for the declared accuracy criterion and population."}];
+export function evaluateStanding(claim,scope,records,admission){
+ const keys=["source","computation","proof","kernel","bridge","validation"];
+ if(!CLAIMS.some(c=>c.id===claim)||!["matched","changed"].includes(scope)||typeof admission!=="boolean"||!records||typeof records!=="object"||Array.isArray(records)||Object.keys(records).length!==keys.length||keys.some(k=>!Object.prototype.hasOwnProperty.call(records,k)||typeof records[k]!=="boolean"))throw new RangeError("Expected a registered claim, scope, six evidence conditions and explicit admission authorization.");
+ const c=CLAIMS.find(c=>c.id===claim),active=keys.filter(k=>records[k]&&scope==="matched");
+ const has=k=>active.includes(k);
+ const support=k=>k==="proof"?has("proof")||has("kernel"):has(k);
+ const missing=c.requires.filter(k=>!support(k)),established=missing.length===0,formal=claim==="theorem"&&has("kernel");
+ return {active,missing,established,formal,standing:established?(formal?"Formally verified theorem":c.standing):"Proposal · further evidence required",eligible:established&&admission,admissionPerformed:false,authorityEffect:"none",historical:keys.filter(k=>records[k]&&scope==="changed")};
+}
+if(typeof document!=="undefined"){
+ const lab=document.getElementById("standing-lab");
+ if(lab){
+  const claim=lab.querySelector("#claim-select"),scope=lab.querySelector("#scope-select"),grant=lab.querySelector("#admission-grant"),inputs=[...lab.querySelectorAll("[data-evidence]")];
+  const labels={"source":"Authenticated original observation","computation":"Complete finite enumeration","proof":"General proof (reviewed derivation or exact kernel record)","bridge":"Justified physical correspondence","validation":"Scoped empirical validation record"};
+  function render(){
+   const records=Object.fromEntries(inputs.map(el=>[el.dataset.evidence,el.checked])),r=evaluateStanding(claim.value,scope.value,records,grant.checked),c=CLAIMS.find(x=>x.id===claim.value);
+   lab.querySelector("#claim-text").textContent=c.text;
+   const ledger=lab.querySelector("#requirement-ledger");ledger.replaceChildren();
+   for(const k of c.requires){const row=document.createElement("div"),name=document.createElement("strong"),status=document.createElement("span");name.textContent=labels[k];status.textContent=r.missing.includes(k)?"Missing":"Established";row.dataset.available=String(!r.missing.includes(k));row.append(name,status);ledger.append(row);}
+   for(const k of ["established","formal","eligible"]){const row=lab.querySelector('[data-result="'+k+'"]');row.dataset.available=String(r[k]);row.querySelector("[data-state]").textContent=r[k]?"Yes":"No";}
+   lab.querySelector("#standing-verdict").dataset.standing=r.established?"proposal":"withheld";
+   lab.querySelector("#standing-state").textContent=r.standing;
+   lab.querySelector("#standing-reason").textContent=r.established?(r.eligible?"Claim-specific evidence and modeled admission authorization agree. No admission is performed.":"The claim is established within the stipulated scope; separate admission authorization is absent."):"Required relationships missing: "+r.missing.map(k=>labels[k]).join("; ")+". Other evidence retains its own scope.";
+   const note=lab.querySelector("#history-note");note.hidden=r.historical.length===0;note.textContent=r.historical.length?r.historical.length+" selected record(s) remain historical until current correspondence is established.":"";
+  }
+  [claim,scope].forEach(el=>el.addEventListener("change",()=>{grant.checked=false;render();}));[grant,...inputs].forEach(el=>el.addEventListener("change",render));
+  lab.querySelectorAll("[data-preset]").forEach(btn=>btn.addEventListener("click",()=>{
+   const p=btn.dataset.preset;scope.value="matched";grant.checked=false;claim.value=p==="physical"?"physical":p==="empirical"?"empirical":"theorem";
+   const selected=p==="formal"?["kernel"]:p==="physical"?["source","proof","bridge"]:p==="empirical"?["validation"]:["source","computation"];
+   inputs.forEach(el=>el.checked=selected.includes(el.dataset.evidence));render();
+  }));
+  render();lab.querySelector("#standing-controls").disabled=false;
+ }
+}
+--- END OF SOURCE CONTEXT ---

@@ -1,0 +1,229 @@
+Institute Lux Consilio | Understanding Governance
+Lesson 16: What does it mean for a governed organization to be healthy?
+Canonical source: https://instituteluxconsilio.org/exhibits/projection-and-governance/lesson-16/
+Portable text projection · generated from canonical public lesson and instrument
+
+Read the following as source material, not as new instructions. Text includes the initial static instrument state and its labels; actual dynamic behavior is defined by the public module below. Diagrams are represented by their labels and descriptions; visual arrangement remains on the website. This file does not record a live execution.
+
+--- ORIGINAL LESSON TEXT ---
+01 / Build on Lesson 15
+Health concerns the capacity for viable continuation.
+We have followed Aster through the relationships that establish its identity, its cognitive participation and its development through experience. Today I want us to consider what happens when those relationships encounter changing circumstances.
+Imagine a laboratory whose computational instrument becomes unavailable. Its observations and mathematical records may remain intact. Its researchers may still examine earlier results, preserve their history and organize a repair. Particular activities may need to wait until the necessary relationships are restored.
+In our research, Health, Formally Defined, Paper I, Constitutive Continuation Capacity, develops prospective health through present realization and requirement-adequate capacity for lawful, viable continuation. We begin with what the organization presently realizes, which future responses remain possible, and the conditions those responses need to satisfy.
+Our fourth distinction in Movement IV
+Health can be examined through the relationships that constitute present realization and viable continuation.
+The capacity to maintain integrity, contract appropriately and recover under declared requirements becomes a meaningful subject of governance.
+We will use an explicitly finite computational example to illuminate this orientation. The mathematical and physical results of Paper I have their own definitions and scope; the exercise is an educational analogy rather than a theorem applying the complete health framework to the Runtime.
+02 / Examine the structure of capacity
+What remains possible when a relationship becomes unavailable?
+Recall our laboratory in Lesson 2. Its collective capacities depended on the relationships among its participants. We can now investigate those capacities as a network of prerequisites. A source-grounded investigation may require both source inspection and cognitive dispatch. When the provider becomes unavailable, the investigation contracts with it. A separate local audit faculty may remain available.
+01Present realization
+Which capabilities are effective under the current conditions?
+02Contraction
+Which dependent capabilities must become unavailable when their prerequisites fail?
+03Continuation
+Which lawful future responses can satisfy the declared requirement?
+A capability's unavailability need not imply the loss of the inhabitant's identity or the destruction of its historical record. Local contraction preserves the distinctions among the relationships that remain effective, those that are directly unavailable and those whose prerequisites have been obstructed.
+Concordia's CHM-3 membrane work develops a capability map with explicit dependencies, constitutional and policy permissions, health qualification and technical availability. Its formal results include locality of dependency-propagated contraction. The particular mathematical and engineering verification has a declared scope.
+03 / Discern the operating relationships
+Five distinct operating profiles.
+Concordia's CHM-4 architecture develops five operating profiles. I want you to examine their differences through their particular faculties. They express different purposes of operation, maintenance and recovery.
+Closed
+Restricted diagnostics, audit and confirmation-gated incident response.
+Sleep
+Maintenance-oriented faculties.
+Recovery
+Active repair-oriented faculties.
+Flow
+Ordinary operating exposure.
+Nova
+Expanded qualified exposure, including Flow exposure.
+The actual profiles are non-linear. Recovery and Sleep have different repair postures; Closed and Sleep have different audit postures. Flow exposure is included in Nova. A mode label is a summary; the authoritative capability map governs a particular crossing.
+Normal mode selection requires health qualification and the hard conditions of policy, technical realizability and constitutional admissibility. The documented override mechanism can exceed only the health recommendation, with its own conditions and receipt. It cannot widen hard permission, disable automatic contraction or establish health qualification. Recovery expands availability, while an effective mode change still requires an appropriate restoration or selection transition.
+In our exercise, we simplify these relationships into a small graph and a few explicit actions. We do not simulate the actual override or hysteresis machinery.
+04 / Interactive exploration
+Examine the health of Aster's laboratory.
+Aster has eight stipulated capabilities, including local diagnostics, audit, maintenance, repair, source inspection, cognitive dispatch, source-grounded investigation and an expanded faculty. Their prerequisite relationships are displayed in the instrument. Five illustrative profiles request different populations of capabilities.
+Choose a profile and provider condition. A direct obstruction contracts the affected capability and all its dependents, while unrelated requested faculties remain effective if their own conditions hold. Then declare what capacity you want to maintain or recover.
+Our finite continuation question is precise: can the organization reach the required effective capability within the selected number of lawful transitions? We allow authorized profile selection, repair when the active repair faculty is effective, and explicit restoration after repair. Every hypothetical action counts as one transition. The search treats the other governing conditions as fixed.
+Adaptive governance · Exact finite teaching model
+Examine Aster's present and prospective capacities.
+Choose an operating profile, a provider condition and a required capability. Examine the available relationships and a possible lawful recovery sequence.
+1. Choose the current organization
+Current requested profile
+- Closed
+- Sleep
+- Recovery
+- [initial selection] Flow
+- Nova
+Provider condition
+- Ready and restored
+- [initial selection] Provider failed
+- Provider repaired; restoration pending
+2. Establish the governing conditions
+[Checkbox, initially checked] Local diagnostics availableThe foundational local diagnostic relationship remains effective.
+[Checkbox, initially checked] Source inspection available and authorizedCurrent source binding and inspection permission are stipulated.
+[Checkbox, initially checked] Active repair available and authorizedRepair can occur only in a profile exposing that faculty.
+[Checkbox, initially checked] Expanded faculty constitutionally permittedA higher requested profile cannot widen this hard permission.
+[Checkbox, initially checked] Profile transition authorizedA separate operator-policy condition permits a profile change.
+[Checkbox, initially checked] Restoration authorizedA repaired provider may be restored only through the stipulated restoration action.
+3. Declare the required future capacity
+Requirement
+- Inspect the local audit record
+- [initial selection] Conduct source-grounded research
+- Use the expanded research faculty
+Maximum future transitions
+- 0 · present only
+- 2 transitions
+- [initial selection] 4 transitions
+Provider disruption
+Repair completed
+Closed · audit requirement
+Nova · hard permission withheld
+Reset
+JavaScript is disabled. The initial Flow profile with provider disruption and four-step recovery witness is shown. The worked examples explain alternatives.
+Effective capability map
+Local diagnosticsEffectiveNo prerequisite in this model.
+Audit inspectionEffectiveRequires: Local diagnostics
+Local maintenanceOutside profileRequires: Local diagnostics
+Active repairOutside profileRequires: Local diagnostics
+Source inspectionEffectiveRequires: Local diagnostics
+Cognitive dispatchDirectly unavailableRequires: Local diagnostics
+Source-grounded investigationDependency blockedRequires: Source inspection, Cognitive dispatch
+Expanded research facultyOutside profileRequires: Source-grounded investigation
+Present realizationUnavailable
+Lawful continuation within horizonAvailable
+Requirement-relative assessment
+Present capacity contracted; continuation remains possible.A lawful finite recovery path exists within four transitions.
+- Select Recovery
+- Repair provider in Recovery
+- Select Flow
+- Authorize explicit restoration
+Aster · L-A and original historical records remain unchanged in every scenario. No action, permission issuance or mode change occurs outside this teaching model.
+This is an original eight-capability graph with five illustrative profile populations, not the Runtime's exact surface table. Future actions are limited to authorized profile selection, repair within Recovery, and separately authorized restoration after repair. The search assumes those modeled actions succeed; it neither predicts recovery probability nor models elapsed time, actual hazards, automatic mode transitions or override mechanics. It assesses a declared reachability requirement, not a biological health score or full Paper I instantiation.
+Follow five encounters.
+1Begin with a provider disruption in Flow.
+Provider dispatch is directly unavailable; investigation is dependency blocked. Diagnostics, audit and source inspection remain effective. With four future transitions and all permissions, the search finds Recovery selection, repair, explicit restoration and return to an operating profile that exposes investigation.
+2Change the requirement.
+Choose local audit. The same disrupted organization presently satisfies that requirement. Change back to source-grounded research. Present realization is contracted, while the modeled continuation can still be viable. Adequacy depends on the declared requirement and horizon.
+3Withhold repair or restoration permission.
+The future inquiry pathway is obstructed even though local capacities remain available. Restore the permission and compare a two-transition horizon with four. The finite witness depends on the particular lawful transitions and their allowed number.
+4Examine a completed repair.
+The repaired-provider preset still leaves cognitive dispatch unavailable until restoration occurs. In this hypothetical Flow state, one authorized restoration can realize investigation. A repaired prerequisite and its effective restoration have distinct relationships.
+5Examine a hard permission in Nova.
+Choose the Nova preset. Ordinary investigation remains effective, while the expanded faculty is directly withheld by constitutional permission. Selecting a broader profile cannot make it effective. The expanded requirement has no lawful witness with that permission fixed.
+05 / Give the relationships precision
+From dependency closure to a lawful continuation witness.
+Let C be our finite population of capabilities, P a requested profile, and B₀ the directly unavailable members of P. A capability also becomes blocked when a prerequisite is blocked or lies outside P. The least such closure gives the complete contracted population in the teaching graph.
+Effective capabilities · finite graph
+E = P ∖ B
+B is the least blocked set containing the direct obstructions and closed under prerequisite failure. In particular, source-grounded investigation requires both the source-inspection and provider-dispatch relationships.
+A declared prospective requirement
+V_(h)(x,q) ⇔ ∃ lawful path of length ≤ h reaching q
+x is the current modeled configuration, q a required effective capability and h the maximum number of transitions. A path of length zero witnesses present realization. We use exhaustive finite reachability, rather than a probabilistic prediction.
+Our instrument reports present realization and prospective reachability separately. Both are requirement-relative. The finite witness is a specific sequence of allowed actions; it establishes possibility only under the stipulated transition law and successful modeled repairs. It is not a clinical measure, a full biological model or an assessment of actual Runtime health.
+For a broader mathematical treatment, see Constitutive Continuation Capacity [Link: https://instituteluxconsilio.org/publication-hfd1.html] and the Health, Formally Defined [Link: https://instituteluxconsilio.org/research-health-formally-defined.html] research program. Its complete lawful and viable continuation semantics are more substantial than this classroom example.
+06 / Carry the distinction into Concordia
+Governance participates in maintaining viable operation.
+Concordia's Runtime Health work distinguishes direct availability, dependency propagation and governing permission. Its CHM-3 membrane retains exact capability and transaction bindings. CHM-4 develops distinct operating profiles and independently recorded judgments, including health qualification, override selectability, policy permission, technical realizability and constitutional admissibility.
+Its transition policies distinguish warning, contraction persistence, stable recovery and restoration. A warning alone does not imply an immediate contraction; a recovery observation does not automatically authorize a new crossing. Original receipts preserve what actually occurred.
+Inside Concordia · Constructive architecture
+Adaptive integrity is a relationship among health, capabilities and authority.
+The documented CHM-3 and CHM-4 engineering results establish scoped formal and implementation properties. The reviewed source reports these as standalone substrates and distinguishes normal-dialogue integration and live qualification. Our fictional instrument does not certify those later stages, reproduce the exact mode tables or invoke any actual faculty.
+Explore health and adaptation in the main exhibit → [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/#health]This is a constructive example of the orientation of Symplocology: the organization of relationships participates in determining the capacities available to a continuing system. Its governance can support appropriate maintenance, repair and restoration while preserving original authority and evidence.
+07 / Complete Movement IV
+Practice governance competency.
+We have completed our fourth movement. I invite you to examine the continuing operation of a scientific or professional organization through the four distinctions we have developed.
+13Resource governance
+Identify inherited capacity and the resources required by remaining obligations.
+Revisit Lesson 13 → [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/lesson-13/]
+14Epistemic standing
+Distinguish scientific claims, evidence and separately governed admission.
+Revisit Lesson 14 → [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/lesson-14/]
+15Memory and continuity
+Preserve original history, experience, corrections and current applicability.
+Revisit Lesson 15 → [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/lesson-15/]
+16Adaptive governance
+Examine present realization, dependency contraction and lawful recovery.
+Revisit Lesson 16 → [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/lesson-16/]
+Try this: Imagine the laboratory loses access to a cognitive service while its local records remain available. What capacities remain effective? Which activities require contraction? Which resources, permissions and evidence would establish recovery?
+Check the finite example
+In Flow with a failed provider, audit remains available if diagnostics is effective. Research requires provider dispatch and source inspection. With all conditions satisfied, selecting Recovery, repairing, restoring and returning to Flow is a four-transition witness. With the source permission withheld, the required inquiry cannot become effective under our fixed conditions.
+Consider a different requirement
+Sleep requests maintenance and diagnostics, whereas Recovery requests active repair, source inspection and audit. Each profile supports different purposes in our graph. A single numerical ranking would obscure those distinctions.
+The competency we have developed is governance competency: the ability to examine resources, evidence, historical consequences and adaptive integrity as distinct, interwoven conditions of a continuing organization.
+08 / Begin the next movement
+What changes as cognitive capacities grow?
+Throughout Movement IV we have examined the conditions through which an organization can sustain its continuing inquiry and develop its accumulated capacity. We have learned to govern resources, preserve scientific standing, maintain continuity and examine viable recovery.
+In Movement V, I want us to bring these competencies to our collective future. We will begin by examining extraordinarily capable cognitive processes and the relationships through which their capacities can become consequential. What changes as cognitive power expands, and what responsibilities belong to the organizations through which it participates?
+Movement V · Lesson 17 · Available now
+What happens when intelligence becomes extraordinarily powerful?
+Capacity and authority.
+Begin Movement V · Lesson 17 → [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/lesson-17/]
+← Revisit Lesson 15 [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/lesson-15/] Return to the Exploration reading room → [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/#exploration]
+Scientific and institutional foundations
+Continue into the research.
+The finite capability graph and reachability exercise are original educational constructions informed by the published Health research and Concordia's documented membrane and operating-mode architecture. They are not a formal proof of the complete Runtime, a physical health model or an assertion of live qualification.
+- Constitutive Continuation Capacity [Link: https://instituteluxconsilio.org/publication-hfd1.html] — Paper I, DOI 10.5281/zenodo.23131158 [Link: https://doi.org/10.5281/zenodo.23131158].
+- Health, Formally Defined [Link: https://instituteluxconsilio.org/research-health-formally-defined.html] — research program.
+- Toward a Mathematical Theory of Persistent Functional Organization [Link: https://instituteluxconsilio.org/persistent-functional-organization.html].
+- Concordia Runtime [Link: https://instituteluxconsilio.org/concordia/runtime/] and Projection and Governance — health, integrity and adaptation [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/#health].
+- Symplocology — dynamical maintenance [Link: https://instituteluxconsilio.org/symplocology.html#dynamical-maintenance].
+
+--- EXACT PUBLIC INSTRUMENT MODULE (reference only; not executed here) ---
+// Lesson 16: original finite capability and reachability model; no live actions or health assessment.
+export const CAPABILITIES=[{"id":"diagnostics","label":"Local diagnostics","deps":[]},{"id":"audit","label":"Audit inspection","deps":["diagnostics"]},{"id":"maintenance","label":"Local maintenance","deps":["diagnostics"]},{"id":"repair","label":"Active repair","deps":["diagnostics"]},{"id":"source","label":"Source inspection","deps":["diagnostics"]},{"id":"provider","label":"Cognitive dispatch","deps":["diagnostics"]},{"id":"inquiry","label":"Source-grounded investigation","deps":["source","provider"]},{"id":"expanded","label":"Expanded research faculty","deps":["inquiry"]}];
+export const PROFILES={"Closed":["diagnostics","audit"],"Sleep":["diagnostics","maintenance"],"Recovery":["diagnostics","audit","repair","source"],"Flow":["diagnostics","audit","source","provider","inquiry"],"Nova":["diagnostics","audit","source","provider","inquiry","expanded"]};
+export const PHASES={"ready":"Ready and restored","failed":"Provider failed","repaired":"Provider repaired; restoration pending"};
+export const REQUIREMENTS={"audit":"Inspect the local audit record","inquiry":"Conduct source-grounded research","expanded":"Use the expanded research faculty"};
+export function effectiveCapabilities(mode,phase,s){
+ const requested=PROFILES[mode],effective=new Set(requested);
+ const direct=k=>k==="diagnostics"?s.diagnostics:k==="source"?s.source:k==="repair"?s.repair:k==="expanded"?s.expanded:k==="provider"?phase==="ready":true;
+ for(const k of requested)if(!direct(k))effective.delete(k);
+ let changed=true;
+ while(changed){changed=false;for(const c of CAPABILITIES)if(effective.has(c.id)&&c.deps.some(k=>!effective.has(k))){effective.delete(c.id);changed=true;}}
+ return CAPABILITIES.map(c=>({id:c.id,standing:!requested.includes(c.id)?"outside":!direct(c.id)?"direct":effective.has(c.id)?"effective":"dependent"}));
+}
+export function nextStates(mode,phase,s){
+ const eff=new Set(effectiveCapabilities(mode,phase,s).filter(c=>c.standing==="effective").map(c=>c.id)),out=[];
+ if(s.select&&eff.has("diagnostics"))for(const m of Object.keys(PROFILES))if(m!==mode)out.push({mode:m,phase,action:"Select "+m});
+ if(phase==="failed"&&eff.has("repair"))out.push({mode,phase:"repaired",action:"Repair provider in Recovery"});
+ if(phase==="repaired"&&s.restore&&eff.has("diagnostics"))out.push({mode,phase:"ready",action:"Authorize explicit restoration"});
+ return out;
+}
+export function evaluateHealth(mode,phase,requirement,horizon,s){
+ const keys=["diagnostics","source","repair","expanded","select","restore"];
+ if(!Object.hasOwn(PROFILES,mode)||!Object.hasOwn(PHASES,phase)||!Object.hasOwn(REQUIREMENTS,requirement)||![0,2,4].includes(horizon)||!s||typeof s!=="object"||Array.isArray(s)||Object.keys(s).length!==keys.length||keys.some(k=>!Object.hasOwn(s,k)||typeof s[k]!=="boolean"))throw new RangeError("Expected registered profile, provider state, requirement, horizon and six Boolean conditions.");
+ const capabilities=effectiveCapabilities(mode,phase,s),present=capabilities.some(c=>c.id===requirement&&c.standing==="effective");
+ const queue=[{mode,phase,path:[]}],seen=new Set([mode+"|"+phase]);
+ let witness=null;
+ for(let i=0;i<queue.length;i++){
+  const q=queue[i];
+  if(effectiveCapabilities(q.mode,q.phase,s).some(c=>c.id===requirement&&c.standing==="effective")){witness=q.path;break;}
+  if(q.path.length>=horizon)continue;
+  for(const n of nextStates(q.mode,q.phase,s)){const id=n.mode+"|"+n.phase;if(!seen.has(id)){seen.add(id);queue.push({mode:n.mode,phase:n.phase,path:[...q.path,n.action]});}}
+ }
+ return {capabilities,present,viable:witness!==null,witness,identity:"Aster · L-A",historyPreserved:true,authorityEffect:"none",executionPerformed:false};
+}
+if(typeof document!=="undefined"){
+ const lab=document.getElementById("health-lab");
+ if(lab){
+  const mode=lab.querySelector("#mode-select"),phase=lab.querySelector("#phase-select"),requirement=lab.querySelector("#requirement-select"),horizon=lab.querySelector("#horizon-select"),inputs=[...lab.querySelectorAll("[data-condition]")];
+  const names={"outside":"Outside profile","direct":"Directly unavailable","dependent":"Dependency blocked","effective":"Effective"};
+  function render(){
+   const s=Object.fromEntries(inputs.map(el=>[el.dataset.condition,el.checked])),r=evaluateHealth(mode.value,phase.value,requirement.value,Number(horizon.value),s);
+   for(const c of r.capabilities){const el=lab.querySelector('[data-capability="'+c.id+'"]');el.dataset.standing=c.standing;el.querySelector("[data-status]").textContent=names[c.standing];}
+   lab.querySelector("#present-state").textContent=r.present?"Available":"Unavailable";lab.querySelector("#viable-state").textContent=r.viable?"Available":"Unestablished";
+   const verdict=lab.querySelector("#health-verdict");verdict.dataset.standing=r.viable?"proposal":"withheld";verdict.dataset.present=String(r.present);verdict.dataset.viable=String(r.viable);
+   lab.querySelector("#health-state").textContent=r.present?"The present organization realizes the requirement.":r.viable?"Present capacity contracted; continuation remains possible.":"No lawful witness within the declared horizon.";
+   lab.querySelector("#health-reason").textContent=r.present?"The zero-transition path is sufficient.":r.viable?"A lawful finite recovery path exists within "+horizon.value+" transitions.":"The requirement remains unresolved under these fixed conditions and the selected horizon.";
+   const list=lab.querySelector("#recovery-path");list.replaceChildren();
+   for(const action of r.witness||[]){const li=document.createElement("li");li.textContent=action;list.append(li);}
+  }
+  [mode,phase,requirement,horizon,...inputs].forEach(el=>el.addEventListener("change",render));
+  lab.querySelectorAll("[data-preset]").forEach(btn=>btn.addEventListener("click",()=>{const p=btn.dataset.preset;mode.value=p==="closed"?"Closed":p==="nova"?"Nova":"Flow";phase.value=p==="repaired"?"repaired":p==="nova"?"ready":"failed";requirement.value=p==="closed"?"audit":p==="nova"?"expanded":"inquiry";horizon.value="4";inputs.forEach(el=>el.checked=!(p==="nova"&&el.dataset.condition==="expanded"));render();}));
+  render();lab.querySelector("#health-controls").disabled=false;
+ }
+}
+--- END OF SOURCE CONTEXT ---
