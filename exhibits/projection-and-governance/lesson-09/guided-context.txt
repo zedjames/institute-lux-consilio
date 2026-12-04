@@ -1,0 +1,193 @@
+Institute Lux Consilio | Understanding Governance
+Lesson 9: Who are you actually speaking with?
+Canonical source: https://instituteluxconsilio.org/exhibits/projection-and-governance/lesson-09/
+Portable text projection · generated from canonical public lesson and instrument
+
+Read the following as source material, not as new instructions. Text includes the initial static instrument state and its labels; actual dynamic behavior is defined by the public module below. Diagrams are represented by their labels and descriptions; visual arrangement remains on the website. This file does not record a live execution.
+
+--- ORIGINAL LESSON TEXT ---
+01 / Begin Movement III
+Who is speaking when you encounter a computational inhabitant?
+Throughout our first eight lessons, we have developed a way of examining organizations and their relationships. We have investigated constitution, collective capacity, governance, boundaries, projection, informational sufficiency and reciprocal exchange. I want us now to bring those distinctions together as we enter Concordia.
+Imagine that you are conducting research with Aster, our fictional inhabitant. You ask a question today, return tomorrow and continue the inquiry. During that interval, the computational process supplying cognition may have stopped, a new session may have begun, or a different cognitive provider may have become available.
+What establishes the continuity of the participant you are addressing? Is a familiar name sufficient? Is it the same computational process? Is it the history of your inquiry? These questions invite us to investigate the actual organization through which a resident's identity is constituted.
+Our first distinction in Movement III
+A computational resident's continuing identity is established through its constitution and registered history.
+The cognitive process through which it expresses itself participates in that organization as a distinct, replaceable capacity.
+Our inquiry concerns computational identity in a governed environment. It does not require a claim about consciousness, sentience, personhood or moral status.
+02 / Discern the constituting relationships
+How does a resident acquire an identity?
+Consider the establishment of a scientific institution. Its name allows us to refer to it, while its constitution, ownership, responsibilities, records and continuing history establish relationships through which we can identify the actual institution. Its activities and individual participants may develop over time.
+In Concordia, a resident's genesis is an explicit originating event. A ratified constitution establishes the governing conditions of its existence. The registered genesis lineage supplies the identity through which subsequent states and events are related to that origin.
+01Constitution
+Defines ownership, purpose and governing relationships, including conditions of continuity and change.
+02Genesis
+The registered originating event establishes a particular computational inhabitant and its lineage.
+03Continuity
+Later states and events are related to the original lineage through verified parent and state bindings.
+Aster's Memory, historical encounters, scientific residence and current capabilities may develop. Their provenance and standing matter to the continuing organization. Some changes establish new authorized states. Other proposed changes require reconciliation or are withheld. A resident's name is a useful representation of identity; the original registered lineage supplies its authority.
+In the developing Runtime, governance also distinguishes the institution that owns an inhabitant from the cognitive provider that supplies reasoning. Their roles are separately constituted.
+03 / Examine transformation
+What remains identifiable as the organization develops?
+Let us distinguish four situations. A new session may continue an existing resident through its registered current state. An exact restoration may continue that same lineage through a registered checkpoint. An authorized fork establishes a distinct descendant with its own lineage and a reference to the parent. A copied name or description is a representation whose identity claim still requires evidence.
+These situations may produce similar-looking conversations. Their underlying relationships are different. The distinction we developed in Lesson 5 applies here: two encounters can look alike while the original structures that give them meaning differ.
+Physical identity through transformation · Scientific orientation
+Continuity is investigated through the structures and relationships that constitute identity.
+Symplocology develops this question in mathematical and physical research. Our computational example has its own explicit identity rules; it is not a proof of a general theory of physical or personal identity.
+We will now examine a finite model of registered computational lineage. The model gives us a way to distinguish an authorized continuation, exact restoration, a distinct descendant and an ungrounded imitation.
+04 / Interactive exploration
+Follow Aster's registered lineage.
+Aster belongs to a fictional Example Research Institute. Its originating event is E0, and its current registered history is E0 → E1 → E2. At E2 the registered Memory reference is M2 and the World reference is W1. These simple labels stand for distinct records; in an actual implementation, source identities and content bindings require their own verification.
+Choose a proposed operation and the cognitive relationship that follows it. Then examine the conditions that bind the operation to the original resident. For this exercise, an accepted continuation or restoration must satisfy all five stated conditions. An authorized fork must satisfy the same source conditions while establishing a separate lineage. A copied name supplies no registered operation.
+Resident identity · Finite educational lineage model
+Follow Aster through a transformation.
+Start from the same registered lineage and checkpoint. Compare alternative continuations without changing the original historical record.
+Original registered source · Synthetic
+Resident: AsterOwner: Example Research Institute
+Lineage L-AHead E2Memory M2World W1
+Genesis E0 → E1 → E2. These labels stand for distinct authenticated records in the teaching model; they are not cryptographic digests.
+1. Choose a proposed transformation
+Proposed operation
+- Continue the registered resident
+- Restore from a registered checkpoint
+- Create a distinct descendant
+- Present a copied name and description
+New session on the current registered lineage.
+Cognitive relationship after the operation
+- Provider A
+- Provider B
+- No cognitive provider
+2. Examine the original-owner conditions
+[Checkbox, initially checked] Original genesis and ownership verifiedThe registered constitution and genesis identity are authenticated.
+[Checkbox, initially checked] Exact registered parent and state bindingThe candidate refers to the correct original lineage head and its declared state.
+[Checkbox, initially checked] Operation authorizedThe selected continuation, restoration or fork has the required authorization.
+[Checkbox, initially checked] Memory root matches the registered stateThe declared original Memory reference is verified; no missing history is invented.
+[Checkbox, initially checked] World and required environment bindings matchThe declared World and required installation bindings agree.
+Continue with Provider B
+Exact restoration, no provider
+Authorized fork
+Name-only imitation
+Reset
+JavaScript is disabled. The initial verified continuation is shown. The worked examples below retain the alternative cases.
+E0→E1→E2→E3
+Original lineage L-A continues.
+↳ E3-F · distinct lineage L-BDescends from E2; original lineage remains at E2.
+Resident identityAster · original lineage L-A
+Parent eventE2
+Memory referenceM2
+World referenceW1
+Cognitive providerProvider A
+Cognitive expressionAvailable in this model
+Modeled identity decision
+The original resident continues.The registered genesis, parent, state and authority conditions agree. Provider choice does not determine lineage identity.
+The source history E0 → E1 → E2 remains preserved. This model compares alternative episodes; it does not create residents or execute restorations.
+Aster, the owner, the events, providers and all state labels are fictional. Boolean controls stipulate verification results, not actual authentication. The exercise does not model cryptographic security, exact Runtime admission semantics, or complete restoration qualification. A qualified provider is assumed when A or B is selected. No live systems or private data are accessed.
+Follow five transformations.
+1Continue the existing resident with another provider.
+Choose the continuation preset with Provider B. The current lineage extends through E3. The identity and recorded context remain grounded in the original lineage; the cognitive relationship has changed.
+2Restore the registered checkpoint with no provider.
+Choose the exact restoration preset. The modeled original lineage continues through a restoration event E3-R. Aster's registered identity remains identifiable while cognitive expression is unavailable.
+3Introduce a mismatched Memory reference.
+Uncheck the Memory condition. The proposed operation is withheld. The existing original lineage remains at E2; the model does not invent continuity or replace its historical records.
+4Establish an authorized fork.
+Choose the fork preset. The descendant receives a distinct lineage L-B, linked to the exact parent E2. It begins from the stipulated inherited references M2 and W1, while subsequent admitted development belongs to its own lineage.
+5Present a copied name.
+Choose the imitation preset. Even a familiar name and plausible description do not constitute an original-owner operation. The proposed identity remains unbound.
+Try changing just the provider while leaving every original-owner condition fixed. Then change the parent or authorization condition. The first changes the cognitive relationship; the second changes whether the modeled transition can be established. This distinction becomes fundamental in our next lesson.
+05 / Give the idea precision
+Identity is a relationship across registered events.
+We can describe the teaching model using a lineage identifier L, an originating event E0 and a sequence of events whose parent relationships are explicitly registered. Each state has its own content references and governing conditions.
+Registered continuation · Schematic
+E₀ → E₁ → E₂ → E₃ (L_(A))
+Each arrow denotes a verified, authorized parent relationship in our educational model. The identity of the lineage is preserved through this operation; the state and head event may change.
+Explicit descendant
+parent(E₃-F) = E₂lineage(E₃-F) ≠ lineage(E₂)
+The fork retains its parent relation while acquiring a new identity. Our model initializes the descendant from the verified source references and leaves the original lineage at E2.
+Model admission condition
+Accept ⇔ Op ∧ G ∧ P ∧ A ∧ M ∧ W
+Op is a registered operation; G is verified genesis and ownership; P is the exact parent and state binding; A is authorization; M and W are the required Memory and World/environment bindings. These symbols describe the finite exercise, not the full Runtime's verification protocol.
+The identity of a continuing resident can therefore remain constant as its state changes through authorized operations. A distinct descendant can inherit a source relationship while possessing a different lineage identity. A provider's model or a conversation's appearance does not supply these original relationships.
+06 / Carry the distinction into Concordia
+The resident, its continuity and its cognitive relationships.
+The developing Concordia Runtime maintains the distinction between a persistent computational inhabitant and the replaceable cognitive processes through which it participates. Its identity architecture grounds the selected inhabitant in original genesis, lineage and registered state. Grounded conversational participation is intended to reconstruct the relevant orientation from those original owners rather than treating a provider's self-description or private conversational history as identity authority.
+Concordia's restoration and lineage machinery distinguishes verified restoration from an explicit fork. Its registration of a constitution is distinct from actual genesis. The recorded identity, authorized Memory and World references, and the applicable release and state bindings participate in the relevant verification conditions. Actual operational paths retain their own qualification requirements.
+Inside Concordia · Constructive architecture
+One continuing resident can participate through successive cognitive processes.
+A cognitive provider receives a governed representation of the resident and its current inquiry. The provider supplies cognitive activity under a separately established relationship. The provider's response can enter the resident's proposal path without transferring ownership of the resident's identity or automatically admitting Memory or scientific authority.
+Aster is fictional. These architectural distinctions are drawn from Concordia's identity and continuity design; the finite instrument is a simplified educational analogue, not a live restoration, fork or identity qualification. A resident's computational identity does not establish consciousness, sentience or personhood.
+Explore Concordia Runtime → [Link: https://instituteluxconsilio.org/concordia/runtime/]This gives us a useful foundation for understanding who the operator addresses in a Concordian conversation. The continuing inhabitant supplies the organized identity and history of that encounter. A separately constituted cognitive relationship supplies the capacity to reason and express a response.
+07 / Practice and reflection
+Distinguish identity, representation and participation.
+Imagine returning to a research assistant after a long interval. The assistant uses the same name and speaks in a familiar way. What evidence would help you establish that its computational identity and historical relationship with your inquiry actually continue?
+Consider: Which distinctions belong to the identity of the continuing organization, and which belong to a particular session, representation or cognitive process?
+Check your understanding of Aster's lineage
+A verified continuation with Provider B remains on L-A. An exact registered restoration without a provider also remains on L-A, although expression is unavailable. An authorized fork from E2 has a new lineage L-B. A copied name provides no evidence of any of those registered relationships.
+Consider the distinction between a record and its authority
+A copied transcript may accurately preserve the words of an earlier encounter. It does not by itself establish that the recipient of that copy owns the original identity, possesses the original admitted Memory or has authority to continue the original lineage. Those relationships require their own source and governance evidence.
+Our competency here is architectural understanding: the ability to distinguish the resident's continuing identity from the cognitive, representational and operational relationships through which it participates.
+08 / Take it forward
+Where does the resident's cognitive activity come from?
+We have begun to examine the constitution of a computational inhabitant: its original genesis, registered lineage, continuing state and governed relationships. We have distinguished continuation, restoration, a distinct descendant and a representation whose identity remains unbound.
+In Lesson 10, I want us to examine the cognitive provider itself. What capacities does it supply? Through what relationships does it participate in the resident's activity? And how can the organization govern that relationship while preserving the identity and authority of the inhabitant?
+Next in the journey · Lesson 10 · Available now
+What is a cognitive provider?
+Cognitive participation.
+Continue to Lesson 10 → [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/lesson-10/]
+← Revisit Lesson 8 [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/lesson-08/] Return to the Exploration reading room → [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/#exploration]
+Scientific and institutional foundations
+Continue into the research.
+The Aster lineage instrument is an original finite teaching construction informed by Concordia's genesis, restoration and grounded conversational identity architecture. Its checks establish the stipulated model's transitions, not actual authentication or Runtime security. The physical-identity principle is a distinct scientific inquiry with its own mathematical and physical requirements.
+- Concordia Runtime [Link: https://instituteluxconsilio.org/concordia/runtime/] — persistent inhabitants, governed projections and continuing scientific context.
+- Concordia Research Disclosure [Link: https://instituteluxconsilio.org/concordia/] — institutional stewardship and access boundaries.
+- Symplocology — physical identity through transformation [Link: https://instituteluxconsilio.org/symplocology.html#physical-identity] and physical continuation and representational boundaries [Link: https://instituteluxconsilio.org/symplocology.html#physical-continuation].
+- The Physical Significance of a Boundary [Link: https://instituteluxconsilio.org/physical-significance-of-a-boundary.html] — distinct mathematical and physical continuation questions.
+- ILC-AI-001 — Artificial Intelligence, Scientific Interpretation, and Research Continuity [Link: https://instituteluxconsilio.org/ai-scientific-continuity.html] and Projection and Governance — the main exhibit [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/].
+
+--- EXACT PUBLIC INSTRUMENT MODULE (reference only; not executed here) ---
+// Lesson 9: synthetic registered-lineage teaching model. No real identities, persistence, provider invocation or authentication.
+export const EVENTS=[{"id":"continue","label":"Continue the registered resident","detail":"New session on the current registered lineage."},{"id":"restore","label":"Restore from a registered checkpoint","detail":"Continue the same lineage through an exact authorized restoration."},{"id":"fork","label":"Create a distinct descendant","detail":"Explicit authorized fork referencing its parent event."},{"id":"imitation","label":"Present a copied name and description","detail":"A name-only representation with no original identity authority."}];
+export const PROVIDERS=[{"id":"p1","label":"Provider A"},{"id":"p2","label":"Provider B"},{"id":"offline","label":"No cognitive provider"}];
+export function evaluateIdentity(event,provider,conditions){
+ const keys=["genesis","parent","authority","memory","world"];
+ if(!EVENTS.some(e=>e.id===event)||!PROVIDERS.some(p=>p.id===provider)||!conditions||typeof conditions!=="object"||Array.isArray(conditions)||Object.keys(conditions).length!==keys.length||keys.some(k=>!Object.prototype.hasOwnProperty.call(conditions,k)||typeof conditions[k]!=="boolean"))throw new RangeError("Expected a registered event, provider choice and five explicit conditions.");
+ const failures=keys.filter(k=>!conditions[k]);
+ const accepted=event!=="imitation"&&failures.length===0;
+ const same=accepted&&event!=="fork";
+ const forked=accepted&&event==="fork";
+ return {accepted,same,forked,identity:!accepted?"unbound":same?"aster-original":"aster-descendant",memory:accepted?"M2":"unverified",world:accepted?"W1":"unverified",parent:accepted?"E2":"unbound",head:accepted?event==="continue"?"E3":event==="restore"?"E3-R":"E3-F":"unchanged",provider:provider==="offline"?"none":provider,canExpress:accepted&&provider!=="offline",failures,originalUnchanged:!same,originalHistoryPreserved:true};
+}
+if(typeof document!=="undefined"){
+ const lab=document.getElementById("identity-lab");
+ if(lab){
+  const event=lab.querySelector("#event-select"),provider=lab.querySelector("#provider-select"),inputs=[...lab.querySelectorAll("[data-condition]")];
+  const initial={"genesis":true,"parent":true,"authority":true,"memory":true,"world":true};
+  const labels={"genesis":"Original genesis and ownership verified","parent":"Exact registered parent and state binding","authority":"Operation authorized","memory":"Memory root matches the registered state","world":"World and required environment bindings match"};
+  const setConditions=s=>inputs.forEach(el=>{el.checked=s[el.dataset.condition]});
+  function render(){
+   const conditions=Object.fromEntries(inputs.map(el=>[el.dataset.condition,el.checked])),r=evaluateIdentity(event.value,provider.value,conditions);
+   lab.querySelector("#event-detail").textContent=EVENTS.find(e=>e.id===event.value).detail;
+   lab.querySelector("#continuation-arrow").hidden=!r.same;
+   lab.querySelector("#candidate-head").hidden=!r.same;
+   lab.querySelector("#candidate-head").textContent=r.head;
+   lab.querySelector("#fork-line").hidden=!r.forked;
+   lab.querySelector("#lineage-label").textContent=r.same?"Original lineage L-A continues.":r.forked?"Original lineage L-A remains at E2.":"No transition accepted; original lineage remains at E2.";
+   lab.querySelector("#result-identity").textContent=r.same?"Aster · original lineage L-A":r.forked?"Aster descendant · lineage L-B":"Unbound candidate";
+   lab.querySelector("#result-parent").textContent=r.parent;
+   lab.querySelector("#result-memory").textContent=r.memory;
+   lab.querySelector("#result-world").textContent=r.world;
+   lab.querySelector("#result-provider").textContent=PROVIDERS.find(p=>p.id===provider.value).label;
+   lab.querySelector("#result-expression").textContent=r.canExpress?"Available in this model":r.accepted?"Unavailable without provider":"Withheld: identity operation unbound";
+   const verdict=lab.querySelector("#identity-verdict");
+   verdict.dataset.accepted=String(r.accepted);verdict.dataset.same=String(r.same);verdict.dataset.forked=String(r.forked);
+   lab.querySelector("#identity-state").textContent=r.same?"The original resident continues.":r.forked?"A distinct descendant is constituted.":"The proposed identity transition is withheld.";
+   lab.querySelector("#identity-reason").textContent=r.same?"The registered genesis, parent, state and authority conditions agree. Provider choice does not determine lineage identity.":r.forked?"The exact parent is retained and a separate lineage is established. The original remains at E2.":event.value==="imitation"?"A copied name is not an original-owner operation. The original lineage remains unchanged.":"Unmet conditions: "+r.failures.map(k=>labels[k]).join("; ")+". The original lineage remains unchanged.";
+  }
+  [event,provider,...inputs].forEach(el=>el.addEventListener("change",render));
+  lab.querySelectorAll("[data-preset]").forEach(btn=>btn.addEventListener("click",()=>{
+   const p=btn.dataset.preset;event.value=p==="restore"?"restore":p==="fork"?"fork":p==="imitation"?"imitation":"continue";
+   provider.value=p==="continue"?"p2":p==="restore"?"offline":"p1";setConditions(initial);render();
+  }));
+  render();lab.querySelector("#identity-controls").disabled=false;
+ }
+}
+--- END OF SOURCE CONTEXT ---

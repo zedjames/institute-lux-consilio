@@ -1,0 +1,189 @@
+Institute Lux Consilio | Understanding Governance
+Lesson 5: When we encounter something, what are we actually encountering?
+Canonical source: https://instituteluxconsilio.org/exhibits/projection-and-governance/lesson-05/
+Portable text projection · generated from canonical public lesson and instrument
+
+Read the following as source material, not as new instructions. Text includes the initial static instrument state and its labels; actual dynamic behavior is defined by the public module below. Diagrams are represented by their labels and descriptions; visual arrangement remains on the website. This file does not record a live execution.
+
+--- ORIGINAL LESSON TEXT ---
+01 / Begin Movement II
+What becomes accessible when we encounter someone?
+In our first four lessons, we developed a way of examining organizations. We learned to distinguish their constituents, the relationships through which they participate, the capacities those relationships establish, and the boundaries that govern their exchanges.
+Now I want to begin with an experience we all recognize. Imagine encountering a person through a photograph. Their appearance becomes accessible to you in a particular moment and from a particular perspective. Suppose you then have a conversation with them. Through that relationship, their expressions, questions and ways of thinking may begin to become accessible. Over years of friendship, still other aspects of their life may become known to you.
+Each of these encounters establishes its own conditions of accessibility. The person is a continuing organization whose life extends beyond the particular encounter. The photograph, the conversation and the friendship can each reveal meaningful distinctions.
+I want us to become attentive to the relationship through which something becomes accessible. This brings us to the nature of projection.
+Our first distinction in Movement II
+An underlying organization and its situated representation are distinguishable.
+The conditions of an encounter participate in determining which aspects of that organization become accessible.
+02 / Discern the relationship of accessibility
+A projection has a source, a relation and a result.
+For this inquiry, I will use projection in a broad representational sense: a rule through which selected aspects of an underlying structure become accessible in another form. A geometric projection is one precise example. A record or a computational view can be described through a different rule of representation.
+A conversation is a continuing interaction and can change the participants. A physical measurement can also alter the organization being measured. When we model a particular encounter as a projection, we must specify which state, history or material is represented and what the representational rule retains. We will develop that distinction further as our inquiry proceeds.
+01Source
+The underlying object, state or organization from which a representation is derived.
+02Projecting relationship
+The specified rule or observation through which certain distinctions become accessible.
+03Representation
+The resulting accessible form, with its own structure and informational content.
+These distinctions allow us to investigate a projection precisely. We can ask which source it represents, what it preserves and what remains outside the resulting representation.
+Let us develop a small geometric example in which we can examine all three aspects directly.
+03 / Interactive exploration
+Encounter one structure through different views.
+Imagine a small object made from cubes placed in a space with two positions along each of three directions, x, y and z. We have eight possible cube positions. Our first object, A, contains four cubes. Our second object, B, also contains four, with a different position for its upper cube.
+We can look at either object from above, from the front or from the side. The rule for our view is simple: a square is marked occupied if at least one cube lies along that viewing line. The resulting two-dimensional picture is an occupancy silhouette. It retains the location of an occupied viewing line and leaves the number and depth of cubes along that line unresolved.
+First keep Object A selected and change the viewing direction. Then return to the top view and change the underlying object. You can hide the source inspection for a moment to experience what it is like to encounter the object through the selected view alone.
+Projection · An exact finite educational model
+One object, several views.
+Choose an underlying structure and the direction through which it becomes accessible.
+Choose the encounter
+Underlying object
+- [initial selection] Object A
+- Object B
+Projection direction
+- [initial selection] Top · x–y
+- Front · x–z
+- Side · y–z
+[Checkbox, initially checked] Show underlying structure for comparison
+JavaScript is disabled. The instrument shows Object A from above. The static comparison table and worked examples below retain the other views.
+Underlying structure · Teaching inspection
+Object A
+Two horizontal layers, each with four possible positions.
+Upper layer · z = 1y / x | 0 | 1 |
+1 | ●Occupied | ○Empty |
+0 | ○Empty | ○Empty |
+Lower layer · z = 0y / x | 0 | 1 |
+1 | ●Occupied | ○Empty |
+0 | ●Occupied | ●Occupied |
+The source contains 4 occupied cubes.
+→Projection
+What the encounter retains
+Top · x–y
+y / x | 0 | 1 |
+1 | ●Occupied | ○Empty |
+0 | ●Occupied | ●Occupied |
+Retains x and y; records occupancy along z without retaining depth or multiplicity.
+3 occupied positions in the view.
+● Occupied○ Empty
+Current encounter
+Objects A and B have the same top projection.This view leaves their different upper-layer positions indistinguishable. The original objects remain distinct.
+This is a deterministic orthographic occupancy projection of a 2 × 2 × 2 grid, not a photographic simulation. An occupied position means at least one cube lies along that viewing line. The teaching inspection reveals synthetic source layers for comparison; no live or private data is involved.
+Follow three encounters.
+1One object, different views.
+Keep Object A selected and move from the top view to the front and side views. The source remains fixed while the accessible coordinates change. Each view retains a different aspect of its organization.
+2One view, different objects.
+Return to the top view. Change from A to B. Both representations contain the same three occupied squares, even though the upper cube has moved from (0, 1, 1) to (1, 0, 1). The two objects remain distinct.
+3Establish another relationship.
+Change to the front view and compare the objects again. Their upper cubes occupy different horizontal positions in that view. The additional observation establishes a distinction the top view left unresolved.
+Notice that the top view is accurate for both objects under its declared rule. Its accuracy is entirely compatible with its inability to resolve their different upper-layer positions. That is an important recognition for the science of representation.
+04 / Examine what is preserved
+A representation has its own informational structure.
+Here are the complete views of the two objects. Read each pair of rows from the larger vertical coordinate to the smaller one. The slash separates the rows.
+Projection | Object A | Object B | Compared |
+Top · x–y | ● ○ / ● ● | ● ○ / ● ● | Same |
+Front · x–z | ● ○ / ● ● | ○ ● / ● ● | Different |
+Side · y–z | ○ ● / ● ● | ● ○ / ● ● | Different |
+● = occupied; ○ = empty. The top view retains x–y, the front x–z, and the side y–z.
+We have established two distinct relationships between sources and representations. One underlying object can become accessible through several different representations. And several distinct underlying objects can give rise to the same representation under a particular rule.
+In Symplocology, the principle of relational distinguishability directs our attention to precisely this kind of question: the relationships through which physical properties become accessible participate in determining which distinctions we can establish.
+Our geometric example provides a finite illustration. The wider scientific principle is investigated through the mathematical and physical structures appropriate to particular domains, including gravitational observations and measurement science.
+05 / Give the idea precision
+Representing an underlying structure.
+We can express our example with a simple mathematical object. Let X be the set of possible configurations of cubes. Let Y be the set of possible two-dimensional occupancy pictures. For each declared viewing direction ρ, the projection is a function:
+A representation associated with a relationship
+P_(ρ) : X → Y
+For the top view, each retained pair (x, y) is occupied whenever at least one cube at (x, y, z) is present. The front and side views use their own coordinate pairs.
+Two distinct sources with one shared representation
+A ≠ B, P_(top)(A) = P_(top)(B)
+P_(front)(A) ≠ P_(front)(B)
+Equality of a representation is a statement about the relationship we have chosen. It leaves open distinctions in the underlying source that the relationship does not retain.
+The notation P here describes a general representation map; it is not a claim that every such map is a linear algebraic projection or an idempotent operator. In the geometric example, the occupancy rule is fully specified. In a physical or computational inquiry, the corresponding rule and its domain would require their own definition.
+In the next lesson, we will ask a further question: which distinctions must a representation retain in order to answer a particular inquiry? That question gives rise to a precise mathematical theory of informational sufficiency.
+06 / Carry the distinction into Concordia
+One resident, several conditions of accessibility.
+Recall Aster, our fictional computational inhabitant. Imagine that we encounter Aster through a public orientation, through an operator's authorized inspection, or through a cognitive provider participating in a particular investigation.
+A public orientation may describe Aster's educational role and purpose. An operator's inspection may make selected historical or operational information accessible. A cognitive provider may receive a task-specific representation of identity, selected Memory, relevant evidence and available faculties.
+VisitorOrientation
+Selected public description of purpose and institutional context.
+OperatorInspection
+Authorized aspects of the resident's organization and work.
+ProviderCognitive context
+Task-specific information made available for cognitive participation.
+The resident's continuing organization supplies a common source of reference. The actual projections differ in their purpose and constitution; some may include different kinds of information rather than simply more or less of the same material. A resident's full state, its identity and its represented context remain distinguishable.
+Inside Concordia · Constructive architecture
+Concordia governs the construction of cognitive projections.
+The Runtime develops mechanisms for grounding a cognitive projection in the selected inhabitant, its governed Memory, current inquiry and available evidence. Disclosure and capabilities have their own authorization conditions. A returned response can be examined in relation to the projection through which it was produced.
+Aster and these three encounters are fictional educational examples. Actual visitor access and operational mechanisms have separate activation and qualification conditions.
+Explore projection in the main exhibit → [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/#projection]By understanding the nature of a projection, we begin to understand a central mechanism through which human operators, residents and cognitive providers can participate in a common organization.
+07 / Practice and reflection
+Ask what your encounter actually preserves.
+Think of a report, a map, a photograph, a dashboard or a description generated by a computational assistant. Identify its source, the relationship through which it was produced and the distinctions it retains. Then identify something you would need another relationship to determine.
+Consider: Can two distinct underlying situations be represented identically, even when the representation is accurate according to its declared rule?
+Check your understanding of the cube model
+The top projections of A and B coincide. Both accurately record the same occupied x–y positions. The position of the upper cube differs, which is established by the front view. A top occupancy view alone cannot determine that upper cube's position among these alternatives.
+Consider a computational example
+Two hypothetical research sessions might both be represented by the summary “review completed.” One may have established a positive result, and another may have identified a substantive objection. A summary that records completion accurately can leave the review outcome unresolved. A separately constituted view could preserve that distinction.
+The skill we are beginning to cultivate is representational discernment: attending to the source, the projecting relationship and the accessible result as distinguishable aspects of an inquiry.
+08 / Take it forward
+What does our question require the representation to preserve?
+We have examined how one underlying structure can become accessible through different relationships, and how two distinct structures can share an accurate representation. We have also begun to recognize projection as an important relationship within Concordia.
+In Lesson 6, I want us to determine what makes a representation adequate for a particular question. We will carry our geometric understanding into a mathematical inquiry about informational sufficiency, drawing upon the research in Health, Formally Defined.
+Next in the journey · Lesson 06 · Available now
+How much do we need to know to answer a particular question?
+Informational sufficiency.
+Continue to Lesson 6 → [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/lesson-06/]
+← Revisit Lesson 4 [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/lesson-04/] Return to the Exploration reading room → [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/#exploration]
+Scientific foundations
+Continue into the research.
+The cube model is an original finite teaching construction. Its claims concern the specified occupancy projections. The linked research investigates physical and mathematical representation under its own hypotheses; the lesson does not identify all forms of encounter with the same mathematical map.
+- Symplocology — relational distinguishability [Link: https://instituteluxconsilio.org/symplocology.html#relational-distinguishability] and representational adequacy [Link: https://instituteluxconsilio.org/symplocology.html#representational-adequacy].
+- From Physical Constitution to Measurement [Link: https://instituteluxconsilio.org/from-physical-constitution-to-measurement.html] — measurement as a physical relationship.
+- The Limits of Representation in Physical Science [Link: https://instituteluxconsilio.org/limits-of-representation.html] — scoped mathematical obstructions in the celestial research.
+- Representation Sufficiency in Prospective Health [Link: https://instituteluxconsilio.org/publication-hfd3.html] — the scientific foundation for the next lesson.
+- Concordia Runtime [Link: https://instituteluxconsilio.org/concordia/runtime/] and Projection and Governance — the main exhibit [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/].
+
+--- EXACT PUBLIC INSTRUMENT MODULE (reference only; not executed here) ---
+// Lesson 5: exact finite occupancy projections, no network, storage or live data.
+export const OBJECTS={"A":[[0,0,0],[1,0,0],[0,1,0],[0,1,1]],"B":[[0,0,0],[1,0,0],[0,1,0],[1,0,1]]};
+export const VIEWS={"top":{"axes":["x","y"],"dropped":"z","label":"Top · x–y"},"front":{"axes":["x","z"],"dropped":"y","label":"Front · x–z"},"side":{"axes":["y","z"],"dropped":"x","label":"Side · y–z"}};
+export function projectVoxels(cells,view){
+ const indices={top:[0,1],front:[0,2],side:[1,2]};
+ if(!Object.prototype.hasOwnProperty.call(indices,view)||!Array.isArray(cells)||cells.some(c=>!Array.isArray(c)||c.length!==3||c.some(v=>v!==0&&v!==1))||new Set(cells.map(c=>c.join(","))).size!==cells.length)throw new RangeError("Expected distinct binary voxel coordinates and a registered view.");
+ const [u,v]=indices[view];return Array.from({length:2},(_,row)=>Array.from({length:2},(_,col)=>cells.some(c=>c[u]===col&&c[v]===1-row)));
+}
+export function compareObjects(view){return JSON.stringify(projectVoxels(OBJECTS.A,view))===JSON.stringify(projectVoxels(OBJECTS.B,view));}
+if(typeof document!=="undefined"){
+ const lab=document.getElementById("projection-lab");
+ if(lab){
+  const object=lab.querySelector("#object-select"),view=lab.querySelector("#view-select"),reveal=lab.querySelector("#reveal-source");
+  function paint(container,rows,axes,name){
+   const table=container.querySelector("table");table.setAttribute("aria-label",name);
+   table.querySelector("thead th").textContent=axes[1]+" / "+axes[0];
+   rows.forEach((row,i)=>row.forEach((on,j)=>{
+    const cell=table.querySelector('[data-cell="'+i+'-'+j+'"]');
+    cell.dataset.filled=String(on);cell.firstElementChild.textContent=on?"●":"○";cell.lastElementChild.textContent=on?"Occupied":"Empty";
+   }));
+  }
+  function layer(cells,z){return Array.from({length:2},(_,r)=>Array.from({length:2},(_,c)=>cells.some(v=>v[0]===c&&v[1]===1-r&&v[2]===z)));}
+  function render(){
+   const cells=OBJECTS[object.value],v=VIEWS[view.value],p=projectVoxels(cells,view.value);
+   lab.querySelector("#source-panel").hidden=!reveal.checked;
+   lab.querySelector(".pgl5-arrow").hidden=!reveal.checked;
+   lab.querySelector(".pgl5-panels").dataset.revealed=String(reveal.checked);
+   lab.querySelector("#source-name").textContent="Object "+object.value;
+   lab.querySelector("#source-count").textContent=String(cells.length);
+   paint(lab.querySelector("#layer-upper"),layer(cells,1),["x","y"],"Upper source layer");
+   paint(lab.querySelector("#layer-lower"),layer(cells,0),["x","y"],"Lower source layer");
+   lab.querySelector("#view-name").textContent=v.label;
+   paint(lab.querySelector("#view-grid"),p,v.axes,v.label+" projection");
+   lab.querySelector("#view-description").textContent="Retains "+v.axes.join(" and ")+"; records occupancy along "+v.dropped+" without retaining depth or multiplicity.";
+   lab.querySelector("#view-count").textContent=String(p.flat().filter(Boolean).length);
+   const same=compareObjects(view.value);
+   lab.querySelector("#projection-result").dataset.same=String(same);
+   lab.querySelector("#comparison-state").textContent="Objects A and B have "+(same?"the same":"different")+" "+view.value+" projection"+(same?".":"s.");
+   lab.querySelector("#comparison-reason").textContent=same?"This view leaves their different upper-layer positions indistinguishable. The original objects remain distinct.":"This view distinguishes the two underlying objects through the different positions of their upper cubes.";
+  }
+  [object,view,reveal].forEach(el=>el.addEventListener("change",render));
+  render();lab.querySelector("#projection-controls").disabled=false;
+ }
+}
+--- END OF SOURCE CONTEXT ---

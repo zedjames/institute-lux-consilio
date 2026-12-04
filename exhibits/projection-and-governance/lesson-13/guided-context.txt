@@ -1,0 +1,192 @@
+Institute Lux Consilio | Understanding Governance
+Lesson 13: How does an organization govern the resources it consumes?
+Canonical source: https://instituteluxconsilio.org/exhibits/projection-and-governance/lesson-13/
+Portable text projection · generated from canonical public lesson and instrument
+
+Read the following as source material, not as new instructions. Text includes the initial static instrument state and its labels; actual dynamic behavior is defined by the public module below. Diagrams are represented by their labels and descriptions; visual arrangement remains on the website. This file does not record a live execution.
+
+--- ORIGINAL LESSON TEXT ---
+01 / Begin Movement IV
+What does the organization already possess the capacity to do?
+In our previous movement we examined how a resident, an operator, a cognitive provider and a scientific World participate in a common organization. I want us now to consider the resources through which that organization continues its activity.
+Imagine returning to a research question that your laboratory has investigated for several years. You could ask a new investigator to begin every calculation again. You could also begin by examining the mathematical results, observations, obstructions and relationships the laboratory has already established.
+Those earlier contributions can change the work that remains. A proven relation may establish part of a new result. An exact counterexample may exclude a proposed approach. A retained source record may supply the conditions for applying a theorem. Each contributes through its actual scope and standing.
+Our first distinction in Movement IV
+Accumulated knowledge participates in determining the cognitive resources a new inquiry requires.
+We can examine what the organization already possesses, what remains unresolved and which resources would contribute to the remaining purpose.
+02 / Examine the existing capacity
+Mathematical inheritance as a resource.
+Recall our small scientific World from Lesson 12. Its threshold theorem, definitions and source observations are distinguishable objects. Their relationships give the organization the capacity to establish particular consequences. A later inquiry may reuse an established result when its precise target, hypotheses, scope and current evidence agree.
+In Concordia, the original scientific relationship carries the authority for that reuse. A similar title, a remembered explanation or a previous claim of success does not establish the necessary correspondence. Currentness and exact scope participate in the decision.
+01Established knowledge
+Current admitted evidence corresponding to the exact obligation.
+02Partial reduction
+Some necessary relationships have been established; others remain open.
+03Negative knowledge
+A current, scoped obstruction can exclude its exact construction while alternative routes remain open.
+This is why negative results are valuable scientific assets. They can prevent a later investigation from repeating a route already excluded under the same conditions. A different route or changed population requires its own examination.
+Our research perspective, The Mathematical Economy of Proof [Link: https://instituteluxconsilio.org/mathematical-economy-of-proof.html], develops a related but distinct inquiry into how the mathematical organization of proof can reduce repeated computation while preserving the original proposition and its formal authority. That scientific work has its own measured benchmarks and remaining obligations.
+03 / Discern what remains to be done
+Research Need Reduction and Residual Cognitive Need.
+In the developing Concordia architecture, Research Need Reduction examines the obligations of an inquiry against the available, interpreted admitted laboratory knowledge before routing the residual task to a cognitive provider. An obligation can be reused completely, partially reduced or unresolved. An admitted negative relationship can exclude a precisely scoped research route.
+The resulting Residual Cognitive Need identifies the obligations still requiring investigation and the remaining requirements for cognition. The provider's task can be more focused because the original organization already supplies part of the intellectual capacity.
+An important refinement
+Investigation and presentation are distinct cognitive activities.
+Even if all obligations are answered by existing knowledge, the organization may still procure cognition to present the evidence to its operator. The current reduction machinery distinguishes presentation from investigation rather than counting all exact reuse as a provider invocation avoided.
+Resource governance therefore concerns the actual work that remains, including inspection, interpretation and presentation. Observed reuse is not itself a measurement of hypothetical savings.
+04 / Interactive exploration
+Allocate cognitive resources to the remaining purpose.
+Aster has three obligations in its fictional laboratory. The first is to establish the threshold theorem from Lesson 12. The second is to establish its application to an original source observation; this requires both source evidence and an applicability relation. The third is to establish a separately specified stronger bound. A candidate direct construction may have been excluded by a scoped counterexample, leaving another research route open.
+Choose which exact admitted records are available and whether their original scope matches the present inquiry. The exercise evaluates each obligation. Then choose the authorized cognitive routes, available allowance and resource objective. This is an educational model of the separation between scientific reduction and route selection, not a live invocation.
+Resource governance · Finite educational model
+Reduce Aster's research need.
+Purpose: establish a threshold theorem, its application to a source observation, and a separate stronger bound.
+1. Examine the scientific World
+Scope of the current inquiry
+- Exact registered scope and current revision
+- Changed scope · no current correspondence established
+The following switches stipulate the availability of current, admitted evidence in the original scope. They do not perform admission or verification.
+[Checkbox, initially checked] Admitted threshold theoremExact current result for the declared finite domain.
+[Checkbox, initially checked] Admitted source observationThe original values and their domain membership are established.
+[Checkbox] Admitted applicability relationThe source values satisfy the theorem's hypotheses.
+[Checkbox] Admitted extensionA separate theorem establishes the requested stronger bound.
+[Checkbox, initially checked] Admitted scoped obstructionA counterexample excludes one exact proposed construction, not the entire question.
+Partial inheritance
+All obligations established
+Changed scope
+2. Govern the residual cognitive resources
+[Checkbox, initially checked] Authorize cognitive route ASynthetic slower, lower-cost route; all other eligibility conditions stipulated.
+[Checkbox, initially checked] Authorize cognitive route BSynthetic faster, higher-cost route; all other eligibility conditions stipulated.
+Available synthetic resource allowance
+- 0 units
+- 3 units
+- [initial selection] 6 units
+- 14 units
+Selection objective among eligible routes
+- Least resource cost
+- Least modeled latency
+JavaScript is disabled. The partial-inheritance scenario is shown. The worked examples below describe the other arrangements.
+Obligation ledger
+Establish the threshold theoremReused1 of 1 required relations available
+Establish the source applicationPartially reduced1 of 2 required relations available
+Establish the stronger boundUnresolved0 of 1 required relations available
+Reused obligations1
+Unresolved obligations2
+Synthetic work estimate5
+Scientific route examinationThe exact admitted obstruction excludes the direct construction. The alternative remains available for investigation; the extension obligation still needs an answer.
+Residual cognitive need
+Investigation and presentationTwo unresolved obligations require investigation; retained knowledge also requires presentation in this model.
+Cognitive route comparison
+A costs one unit and takes three latency units per work unit. B costs two units and takes one latency unit per work unit. These invented coefficients illustrate selection, not actual model prices, speed or measured savings.
+Route | Cost | Latency | Eligibility |
+A | 5 | 15 | Eligible |
+B | 10 | 5 | Withheld |
+Modeled route selection
+Route A selected for the residual need.Selection is restricted to authorized routes within the available allowance. No execution or expenditure has occurred.
+All records, scopes, routes and resource units are synthetic. We assign two work units to each unresolved obligation and one to presentation when reused or negative evidence exists. This is a teaching estimate, not a token estimator or a counterfactual saving. Inspection itself has costs in real systems. No provider is invoked, no actual resource is spent, and no authority, Memory or scientific admission is granted.
+Follow five discoveries.
+1Begin with partial inheritance.
+The theorem is reused, the source application is partially reduced, and the extension remains unresolved. Two obligations require investigation; presentation of the retained material also remains. The scoped negative result excludes only the direct construction.
+2Establish all required relations.
+Choose the all-obligations-established preset. The unresolved investigation count becomes zero, while presentation remains. Our synthetic estimate is one work unit, rather than zero. No provider invocation has occurred merely by evaluating it.
+3Change the inquiry's scope.
+The old records remain historically identifiable but their current correspondence has not been established. Neither positive reuse nor negative route exclusion applies in this new scope. The direct and alternative constructions both remain open to examination.
+4Compare eligible cognitive routes.
+With full reuse, an allowance of three units and both routes authorized, both are eligible. Least cost selects A; least latency selects B. The different objective changes the selection within the same eligible population.
+5Withhold the faster route's authorization.
+Even with least latency selected, B cannot be chosen. A remains eligible if its conditions hold. Withhold both authorizations or reduce the allowance to zero; the residual need remains identifiable while no route is selected.
+05 / Give the relationships precision
+Reduce obligations before selecting resources.
+Let O be the finite population of declared obligations. For each obligation o, let R(o) be its required relations and A(o) the corresponding currently admitted relations available for this inquiry.
+Complete reuse in this educational model
+U = {o ∈ O : R(o) ⊆ A(o)}
+Every required relation set is nonempty here. An obligation outside U remains unresolved even when some of its required relations are inherited. The residual population is O ∖ U.
+Scoped route exclusion
+C_(remaining) = C ∖ N_(exact)
+C denotes candidate scientific constructions and N_(exact) the exact current admitted exclusions. Removing a route is distinct from solving an obligation; another construction may still be required.
+Choose among eligible cognitive routes
+r* ∈ arg min_(r ∈ E) J(r)
+E contains the authorized routes within the stipulated allowance. J is the selected resource objective. If E is empty, no route is selected. Our two-route model uses invented cost and latency coefficients; no performance claim is implied.
+These equations are original teaching abstractions of the relationships. The actual Runtime requires original-source binding, independent admission and currentness interpretation, capability and disclosure conditions, resource authorization and settlement. It does not infer scientific admission from a reduction or a routing decision.
+06 / Carry the distinction into Concordia
+Governing the procurement of cognition.
+Concordia's developing relational World architecture distinguishes admitted knowledge reuse from the residual cognitive task. It preserves exact references to the original interpreted evidence, the unresolved obligations, and the provider-neutral description of what further cognition would contribute.
+The Resource Governor has a separate responsibility. It selects among already lawful routes according to a resource objective, such as cost, latency, context or a balanced criterion. A resource objective does not grant a faculty or widen disclosure. Actual dispatch and funding remain separately governed.
+Inside Concordia · Constructive architecture
+A World can supply part of the work of an inquiry.
+The source architecture records reused and unresolved obligations, scoped negative eliminations, inspection observations and the remaining investigation or presentation purpose. It explicitly distinguishes observed reuse from counterfactual savings. The scope of negative-route integration and currentness qualification depends on the relevant original owners and qualified path.
+The fictional instrument is an analogue, not a replica of the Runtime's complete policy, resource accounting or formal evidence interpreter.
+Explore Concordia Runtime → [Link: https://instituteluxconsilio.org/concordia/runtime/]Through these relationships a continuing organization can cultivate mathematical inheritance and procure further cognition where it contributes to the declared purpose. Its effectiveness depends upon the quality and applicability of its established knowledge, as well as the resources it makes available.
+07 / Practice and reflection
+Examine the resources a question actually needs.
+Choose a question in a research or professional activity familiar to you. Divide it into a few explicit obligations. Identify which can be answered through verified existing knowledge, which have only partial support, and which remain unresolved. Identify an earlier negative result whose scope is relevant to the question.
+Consider: If the existing material answers all the scientific obligations, what work is still required to present those results faithfully to another person?
+Check your understanding of Aster's investigation
+With the theorem and source available but the applicability relation absent, the application obligation remains partially reduced. A scoped obstruction to the direct construction does not establish the stronger bound. When all four positive relations are available in the exact scope, all three obligations are reused; the model still assigns a presentation need.
+Consider the resource decision
+With one work unit, A costs one and B costs two. A is slower in the teaching model. A budget of three permits both if authorized; a least-latency objective selects B only while B is authorized. If no route is eligible, the remaining inquiry can be retained without executing it.
+The competency we are cultivating is the ability to allocate cognitive resources in relation to purpose, established knowledge, remaining obligations and governing authority.
+08 / Take it forward
+What standing does the resulting answer deserve?
+We have learned to examine what an organization can inherit, which scientific routes it can exclude, what remains to be investigated and how further cognitive resources can be selected within governed conditions.
+In Lesson 14, I want us to return to the material that comes back from an investigation. How can we distinguish an interpretation, a source-grounded result, an independently checked mathematical proof and an empirical conclusion? This will lead us into epistemic standing and the conditions under which an answer becomes knowledge.
+Next in the journey · Lesson 14 · Available now
+When does an answer become knowledge?
+Epistemic standing.
+Continue to Lesson 14 → [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/lesson-14/]
+← Revisit Lesson 12 [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/lesson-12/] Return to the Exploration reading room → [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/#exploration]
+Scientific and institutional foundations
+Continue into the research.
+The obligation ledger and resource estimates are original finite educational constructions informed by Concordia's Research Need Reduction, Residual Cognitive Need, scoped negative knowledge and Resource Governor architecture. They are not actual performance measurements or security qualifications.
+- Concordia Research Disclosure [Link: https://instituteluxconsilio.org/concordia/] and Concordia Runtime [Link: https://instituteluxconsilio.org/concordia/runtime/] — institutional scientific continuity and governed participation.
+- The Mathematical Economy of Proof [Link: https://instituteluxconsilio.org/mathematical-economy-of-proof.html] — distinct research on source-exact certification and verification throughput.
+- The Limits of Representation in Physical Science [Link: https://instituteluxconsilio.org/limits-of-representation.html] — scoped mathematical obstructions.
+- ILC-AI-001 — Artificial Intelligence, Scientific Interpretation, and Research Continuity [Link: https://instituteluxconsilio.org/ai-scientific-continuity.html] and Projection and Governance — the main exhibit [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/].
+
+--- EXACT PUBLIC INSTRUMENT MODULE (reference only; not executed here) ---
+// Lesson 13: synthetic resource model; no execution, real resource consumption or authority.
+export function evaluateResources(scope,budget,objective,s){
+ const keys=["theorem","source","application","extension","negative","routeA","routeB"];
+ if(!["matched","changed"].includes(scope)||![0,3,6,14].includes(budget)||!["cost","latency"].includes(objective)||!s||typeof s!=="object"||Array.isArray(s)||Object.keys(s).length!==keys.length||keys.some(k=>!Object.prototype.hasOwnProperty.call(s,k)||typeof s[k]!=="boolean"))throw new RangeError("Expected registered scope, budget, objective and seven Boolean conditions.");
+ const current=scope==="matched";
+ const accepted=k=>current&&s[k];
+ const obligations=[
+ {id:"theorem",label:"Establish the threshold theorem",required:1,covered:Number(accepted("theorem"))},
+ {id:"application",label:"Establish the source application",required:2,covered:Number(accepted("source"))+Number(accepted("application"))},
+ {id:"extension",label:"Establish the stronger bound",required:1,covered:Number(accepted("extension"))}
+ ].map(o=>({...o,standing:o.covered===o.required?"reused":o.covered>0?"partial":"unresolved"}));
+ const reused=obligations.filter(o=>o.standing==="reused").length,residual=obligations.length-reused,negative=accepted("negative");
+ const investigation=residual>0,presentation=obligations.some(o=>o.covered>0)||negative;
+ const purpose=investigation?(presentation?"investigation and presentation":"investigation"):(presentation?"presentation":"none");
+ const work=2*residual+Number(presentation);
+ const routes=[{id:"A",authorized:s.routeA,cost:work,latency:3*work},{id:"B",authorized:s.routeB,cost:2*work,latency:work}].map(r=>({...r,eligible:work>0&&r.authorized&&r.cost<=budget}));
+ const eligible=routes.filter(r=>r.eligible).sort((a,b)=>a[objective]-b[objective]||a.id.localeCompare(b.id));
+ return {obligations,reused,residual,negative,remainingScientificRoutes:negative?["alternative"]:["direct","alternative"],investigation,presentation,purpose,work,routes,selected:eligible[0]?.id||null,authorityEffect:"none",dispatch:false,memoryAdmission:false,scientificAdmission:false};
+}
+if(typeof document!=="undefined"){
+ const lab=document.getElementById("resource-lab");
+ if(lab){
+  const scope=lab.querySelector("#scope-select"),budget=lab.querySelector("#budget-select"),objective=lab.querySelector("#objective-select"),inputs=[...lab.querySelectorAll("[data-condition]")];
+  const initial={"theorem":true,"source":true,"application":false,"extension":false,"negative":true,"routeA":true,"routeB":true},names={"reused":"Reused","partial":"Partially reduced","unresolved":"Unresolved"};
+  function render(){
+   const s=Object.fromEntries(inputs.map(el=>[el.dataset.condition,el.checked])),r=evaluateResources(scope.value,Number(budget.value),objective.value,s);
+   for(const o of r.obligations){const el=lab.querySelector('[data-obligation="'+o.id+'"]');el.dataset.standing=o.standing;el.querySelector("[data-standing-label]").textContent=names[o.standing];el.querySelector("[data-coverage]").textContent=o.covered+" of "+o.required+" required relations available";}
+   lab.querySelector("#reused-count").textContent=String(r.reused);lab.querySelector("#residual-count").textContent=String(r.residual);lab.querySelector("#work-count").textContent=String(r.work);
+   lab.querySelector("#negative-result").textContent=r.negative?"The exact admitted obstruction excludes the direct construction. The alternative remains open to examination if needed; exclusion does not solve an obligation.":"No exact current exclusion is available. Both candidate constructions remain open to examination if needed.";
+   lab.querySelector("#residual-verdict").dataset.purpose=r.purpose;
+   lab.querySelector("#residual-purpose").textContent=r.purpose.charAt(0).toUpperCase()+r.purpose.slice(1);
+   lab.querySelector("#residual-detail").textContent=r.residual+" unresolved obligation(s) require investigation. "+(r.presentation?"Presentation of the retained evidence remains a separate modeled need.":"No retained-evidence presentation need is stipulated.");
+   for(const route of r.routes){const tr=lab.querySelector('[data-route="'+route.id+'"]');tr.querySelector("[data-cost]").textContent=String(route.cost);tr.querySelector("[data-latency]").textContent=String(route.latency);tr.querySelector("[data-eligible]").textContent=route.eligible?"Eligible":!route.authorized?"Unauthorized":"Over allowance";}
+   lab.querySelector("#route-verdict").dataset.standing=r.selected?"proposal":"withheld";
+   lab.querySelector("#selected-route").textContent=r.selected?"Route "+r.selected+" selected for the residual need.":"No eligible route selected.";
+   lab.querySelector("#route-detail").textContent=r.selected?"Selection is restricted to authorized routes within the available allowance. No execution or expenditure has occurred.":"The residual inquiry remains identifiable. A resource objective cannot widen authority or the allowance.";
+  }
+  [scope,budget,objective,...inputs].forEach(el=>el.addEventListener("change",render));
+  lab.querySelectorAll("[data-preset]").forEach(btn=>btn.addEventListener("click",()=>{
+   const p=btn.dataset.preset;scope.value=p==="changed"?"changed":"matched";budget.value=p==="full"?"3":"6";objective.value="cost";
+   inputs.forEach(el=>el.checked=p==="full"?true:initial[el.dataset.condition]);render();
+  }));
+  render();lab.querySelector("#resource-controls").disabled=false;
+ }
+}
+--- END OF SOURCE CONTEXT ---

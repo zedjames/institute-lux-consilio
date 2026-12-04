@@ -1,0 +1,221 @@
+Institute Lux Consilio | Understanding Governance
+Lesson 7: Who should have access to what, and why?
+Canonical source: https://instituteluxconsilio.org/exhibits/projection-and-governance/lesson-07/
+Portable text projection · generated from canonical public lesson and instrument
+
+Read the following as source material, not as new instructions. Text includes the initial static instrument state and its labels; actual dynamic behavior is defined by the public module below. Diagrams are represented by their labels and descriptions; visual arrangement remains on the website. This file does not record a live execution.
+
+--- ORIGINAL LESSON TEXT ---
+01 / Build on our inquiry
+Begin with the purpose of the relationship.
+In our previous two lessons we discovered that a particular encounter preserves particular distinctions, and that the sufficiency of those distinctions depends upon the question we intend to answer.
+Consider a library. A visitor wants to know whether a particular book is available. A librarian may need to know where it belongs, whether it has been returned and what condition it is in. An accountant may need a record of its purchase. Each has a meaningful relationship with the same institution and each needs a different representation of its activities.
+We can understand the information requirements of these relationships by beginning with their purposes. We can also examine the institution's responsibilities: the information it has undertaken to preserve, the permissions it has established, and the conditions appropriate to making particular records accessible.
+Our next distinction
+A governed projection brings purpose, informational sufficiency and permission into a common relationship.
+Its constitution concerns both the distinctions necessary for the inquiry and the conditions under which those distinctions may become accessible.
+I want us to investigate how these considerations can work together, particularly when computational cognition participates in the activities of an institution.
+02 / Distinguish the governing conditions
+Enough information, and appropriate information.
+Imagine that you wish to consult a specialist about an experiment. The specialist may need the observation, its units, and the conditions under which it was acquired. These information requirements concern the scientific question. The original institution may also hold a private working note, a collaborator's unpublished material, or a contractual obligation that governs disclosure.
+The question of whether the available information is sufficient and the question of whether it is appropriate to disclose have distinct foundations. They can be examined together through an explicitly constituted relationship.
+01Purpose
+Which task or family of questions is the recipient participating in?
+02Sufficiency
+Does the representation preserve the distinctions required by that task?
+03Permission
+Has this recipient been authorized to encounter these particular materials for this purpose?
+Privacy participates in determining the conditions of disclosure. It involves custody, the nature of the information, responsibilities to others, and what additional distinctions may be inferred from a representation. The meaning of a permitted relationship develops through those conditions.
+Let us bring the distinction into a model we can examine ourselves.
+03 / Interactive exploration
+Constitute a purpose-specific projection.
+We return to Aster, the fictional Concordian resident introduced in Lesson 3. Imagine that Aster's institution holds five kinds of information: its role, the completion of a scientific review, the recorded review outcome, a reference to the associated evidence, and a private working note.
+In our finite model, a visitor may encounter a public orientation; an authorized operator can examine the specified research records; and a cognitive provider can participate in a task under a declared disclosure relationship. We will evaluate three tasks. For the more detailed provider outcome task, the institution requires an additional exact disclosure approval.
+The source bank contains every combination of the stipulated roles, review outcomes, references and private-note alternatives. You can choose the recipient and task, then propose a representation. The controls represent a hypothetical design; they do not grant real authority. The model will examine task eligibility, field permission and informational sufficiency independently.
+Governed accessibility · An exact finite educational model
+Construct Aster's cognitive projection.
+Choose a participant, a purpose and the fields to make accessible. Examine sufficiency and permission separately.
+1. Establish the relationship
+Recipient
+- Public visitor
+- Authorized operator
+- [initial selection] Cognitive provider
+Declared task
+- Understand the resident's role
+- Determine whether review is complete
+- [initial selection] Examine the review outcome and reference
+[Checkbox] Stipulate exact outcome-disclosure approvalApplies only to this provider and outcome task; role or task changes clear the approval.
+What is the recorded outcome, and which evidence reference accompanies it?
+Illustrative standing policy
+Visitors may receive orientation only. Operators may receive task-specific review material under the stipulated authorization. Providers require additional approval for the outcome and reference. Private working notes remain outside every modeled relationship. Approval grants eligibility for particular disclosure; it does not provide the information itself.
+2. Select the proposed representation
+[Checkbox, initially checked] Resident rolePublic description of institutional function.Permitted
+[Checkbox, initially checked] Review completionWhether the review has been completed.Permitted
+[Checkbox] Review outcomePending, positive or objection recorded.Withheld
+[Checkbox] Evidence referenceA synthetic reference to the supporting record, not its proof.Withheld
+[Checkbox] Private working noteReserved for the home institution; outside all three modeled tasks.Withheld
+Select all permitted fields
+Select direct task fields
+Clear proposed fields
+Reset exercise
+JavaScript is disabled. The initial provider outcome task and proposed role/completion projection are shown. The worked examples below remain available.
+Task eligibility
+Task permitted
+Disclosure permission
+Selected fields permitted
+Informational sufficiency
+Insufficient
+Distinction auditS01 and S03 share the selected representation but require different answers: Pending · E-17 versus Pending · E-23.
+Additional fields may be needed for this task.
+Modeled pre-dispatch decision
+Projection withheld: information is insufficient.The selected information is permitted, but it cannot determine the declared answers on the finite source bank.
+Candidate projection preview · Synthetic sample
+No payload is produced while the modeled conditions remain unsatisfied.
+Resident role
+Research resident
+Review completion
+Yes
+Review outcome
+Positive
+Evidence reference
+E-17
+Private working note
+Synthetic note α
+The source bank has 24 stipulated states (two roles, three outcomes, two evidence references and two private-note variants). Completion is derived from outcome; all other listed factors vary independently. Sufficiency is exact on this bank. This exercise is local and synthetic; no actual disclosure, permission grant, model invocation or Runtime connection occurs. The field policy alone is not a confidentiality proof.
+Follow five encounters.
+1Begin with the provider's outcome task.
+Role and completion are selected. Both fields are permitted. They leave the outcome and evidence reference unresolved, so the proposed projection is insufficient.
+2Select the direct task fields.
+Outcome and evidence reference supply exactly the requested answers on this source bank. The representation is sufficient, while both fields remain withheld under the initial provider policy. The projection is withheld.
+3Stipulate the outcome-disclosure approval.
+The selected outcome and reference now satisfy both the modeled permission and sufficiency conditions. A synthetic preview becomes available. No real transfer has occurred.
+4Add the private working note.
+The task answers remain determined, but the note is outside the permitted relationship. The proposal as a whole is withheld. Remove the note to restore the modeled eligibility.
+5Change the task to review completion.
+The prior approval is cleared. Select the direct task field: completion. It now provides a sufficient and permitted representation. The organization has constituted a different informational relationship with the same provider.
+Try the visitor and operator roles as well. The same field may be appropriate in one relationship and withheld in another. Notice also that outcome contains enough information to determine completion within this model; it remains withheld for the completion-only task. Logical adequacy alone cannot establish permission.
+04 / Give the idea precision
+The intersection of informational and governing conditions.
+In Lesson 6 we examined the sufficiency condition from Paper III of Health, Formally Defined. Let e represent our proposed projection, and let Q_(t) be the question family associated with a task t. The projection is sufficient when equality of its values implies agreement on every declared answer.
+Informational adequacy · Paper III
+e(x) = e(y) ⇒ ∀ q ∈ Q_(t), A(q,x) ↔ A(q,y)
+For non-Boolean answers in our educational model, the corresponding condition is equality of the declared answer values; equality of all Boolean equality questions yields the same grouping.
+A proposed governance construction for our finite exercise
+Eligible(r,t,e) ⇔ TaskAllowed(r,t) ∧ Permitted(r,t,e) ∧ Sufficient(e,Q_(t))
+Here r denotes the recipient, t the task, and e the proposed representation. The governing policy and approval context are held explicit in the model. A real crossing would additionally require source fidelity, current authority, resource and transport conditions, implementation integrity and other relevant obligations.
+These are two distinct mathematical contributions. The first is the established sufficiency criterion from Paper III. The second is an original educational conjunction describing our stipulated pre-dispatch decision. We are using the established theorem to inform a constructive governance inquiry, without claiming that the theorem proves a security or authorization property of Concordia.
+When a representation is sufficient, we may also ask whether any selected fields can be removed while preserving the answers. This is an inquiry into our particular field choices. The canonical query-visible quotient from Lesson 6 describes the coarsest sufficient distinction structure more generally. Neither minimality of fields nor minimality of distinctions establishes permission or privacy by itself.
+05 / Examine what information can reveal
+A permitted field may disclose more than its label suggests.
+Suppose a research institution publishes a single yes-or-no answer: whether a particular review concluded positively. That answer may be sufficient for a declared question. It can also disclose a sensitive fact about the scientific history. The privacy of a representation therefore depends on the distinctions it makes accessible, the recipient's other information and the consequences of its disclosure.
+Consider two reports that separately contain a measurement and a reference number. Each may appear appropriate when examined on its own. Together they might allow a recipient to associate the measurement with a protected source. The governing inquiry must consider the joint representation and the other information reasonably available to the recipient.
+An important further question
+What becomes distinguishable through the complete encounter?
+Purpose-specific field selection is a constructive step toward responsible disclosure. A full privacy assessment must additionally consider inference, repeated observations, combined information, source provenance and enforcement.
+Our finite exercise treats the private-note variants as independent of the other fields and withholds them explicitly. That is a stated simplification. The design of actual governed projections calls for careful examination of their relationships to the underlying organization and the knowledge of the recipient.
+06 / Carry the distinction into Concordia
+Concordia governs the relationship through which cognition becomes situated.
+Imagine Aster receiving a question from its operator. To procure cognition, the Runtime can establish a projection grounded in the inhabitant's identity, selected Memory, current inquiry and authorized evidence. The cognitive provider can reason with the information made accessible through that relationship.
+The purpose of the inquiry participates in determining what information is useful. The institution's governance participates in determining what may be disclosed. The source and its provenance establish the material to which the projection actually corresponds. Each is a necessary subject of examination.
+Inside Concordia · Constructive architecture
+Governed, versioned views of the underlying organization.
+The ILC's public Runtime description distinguishes the Formal and Source Worlds, authorized projections with explicit coverage, and continuing research inhabitants. It also distinguishes generated interpretations from evidence and admitted Memory. Concordia develops these relationships through its own authorization, provenance and operational mechanisms.
+The Aster instrument is a fictional finite illustration of governance design, not a replica of Runtime policies or a live access decision. Actual disclosure, enforcement and external access retain their respective qualification and activation conditions.
+Explore Concordia Runtime → [Link: https://instituteluxconsilio.org/concordia/runtime/]We are now able to understand a powerful constructive possibility. By establishing the conditions of a cognitive relationship, an institution can make appropriate scientific material available for reasoning while preserving the distinctions necessary to its continuing integrity.
+This makes the constitution of a projection a meaningful act of governance.
+07 / Practice and reflection
+Design an informational relationship of your own.
+Consider a classroom, laboratory, business or household. Choose a computational activity you would like to support. Identify the participant, the specific question, the distinctions required to answer it, and the information appropriate to disclose.
+Consider: Can the purpose be fulfilled through a smaller or differently organized representation? Would that representation expose a distinction that the recipient is not authorized to encounter?
+Check your understanding of the projection model
+For the completion task, the completion field itself suffices. The outcome field also determines completion within the stipulated source bank, but the completion policy withholds outcome. A logically sufficient representation can therefore fail the disclosure conditions. For the outcome-and-reference task, both direct fields are required on this bank because their values can vary independently.
+Consider an actual institutional question
+A research collaborator may need a derived result and its supporting assumptions. A private source might be subject to a separate agreement. The institution could investigate whether a permitted, source-bound summary preserves the necessary distinctions, or whether the inquiry requires a further access arrangement. The collaborator's need for information is a reason to examine that relationship; it is not itself an authorization.
+The competency we are developing is the ability to design a purpose-specific representation, examine its informational sufficiency, and articulate the conditions of its appropriate disclosure.
+08 / Take it forward
+What returns from a governed encounter?
+We have learned to distinguish a projection from its source, assess the information required by an inquiry, and examine whether that information can appropriately become accessible within a particular relationship.
+In our next lesson, I want us to follow the other direction of this interaction. A cognitive provider may return a mathematical proposal, an interpretation or a suggestion for further research. What standing does that return have, and how might it contribute to the continuing organization? We will examine observation, interpretation, admission and consequence.
+Next in the journey · Lesson 08 · Available now
+What returns from an interaction?
+Reciprocal exchange.
+Continue to Lesson 8 → [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/lesson-08/]
+← Revisit Lesson 6 [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/lesson-06/] Return to the Exploration reading room → [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/#exploration]
+Scientific and institutional foundations
+Continue into the research.
+The sufficiency criterion is drawn from Paper III of Health, Formally Defined, as introduced in Lesson 6. The Aster source bank, field policy and pre-dispatch decision are original synthetic educational constructions. They neither assert real resident permissions nor establish a theorem of confidentiality or Runtime security.
+- Representation Sufficiency in Prospective Health [Link: https://instituteluxconsilio.org/publication-hfd3.html] — published mathematical foundation.
+- Symplocology — representational adequacy [Link: https://instituteluxconsilio.org/symplocology.html#representational-adequacy] and relational distinguishability [Link: https://instituteluxconsilio.org/symplocology.html#relational-distinguishability].
+- Concordia Runtime [Link: https://instituteluxconsilio.org/concordia/runtime/] — governed projections, scope and coverage.
+- ILC-AI-001 — Artificial Intelligence, Scientific Interpretation, and Research Continuity [Link: https://instituteluxconsilio.org/ai-scientific-continuity.html] — scientific accountability and source standing.
+- Governance & Research Integrity [Link: https://instituteluxconsilio.org/governance.html] and Projection and Governance — the main exhibit [Link: https://instituteluxconsilio.org/exhibits/projection-and-governance/].
+
+--- EXACT PUBLIC INSTRUMENT MODULE (reference only; not executed here) ---
+// Lesson 7: original finite governance design exercise. No live information, network, grants or transport.
+export const FIELDS=[{"id":"role","label":"Resident role","help":"Public description of institutional function."},{"id":"complete","label":"Review completion","help":"Whether the review has been completed."},{"id":"outcome","label":"Review outcome","help":"Pending, positive or objection recorded."},{"id":"reference","label":"Evidence reference","help":"A synthetic reference to the supporting record, not its proof."},{"id":"privateNote","label":"Private working note","help":"Reserved for the home institution; outside all three modeled tasks."}];
+export const ROLES=[{"id":"visitor","label":"Public visitor"},{"id":"operator","label":"Authorized operator"},{"id":"provider","label":"Cognitive provider"}];
+export const TASKS=[{"id":"orientation","label":"Understand the resident's role","question":"What is the resident's institutional role?"},{"id":"completion","label":"Determine whether review is complete","question":"Has the review been completed?"},{"id":"outcome","label":"Examine the review outcome and reference","question":"What is the recorded outcome, and which evidence reference accompanies it?"}];
+export const STATES=[{"id":"S01","role":"Research resident","complete":false,"outcome":"Pending","reference":"E-17","privateNote":"Synthetic note α"},{"id":"S02","role":"Research resident","complete":false,"outcome":"Pending","reference":"E-17","privateNote":"Synthetic note β"},{"id":"S03","role":"Research resident","complete":false,"outcome":"Pending","reference":"E-23","privateNote":"Synthetic note α"},{"id":"S04","role":"Research resident","complete":false,"outcome":"Pending","reference":"E-23","privateNote":"Synthetic note β"},{"id":"S05","role":"Research resident","complete":true,"outcome":"Positive","reference":"E-17","privateNote":"Synthetic note α"},{"id":"S06","role":"Research resident","complete":true,"outcome":"Positive","reference":"E-17","privateNote":"Synthetic note β"},{"id":"S07","role":"Research resident","complete":true,"outcome":"Positive","reference":"E-23","privateNote":"Synthetic note α"},{"id":"S08","role":"Research resident","complete":true,"outcome":"Positive","reference":"E-23","privateNote":"Synthetic note β"},{"id":"S09","role":"Research resident","complete":true,"outcome":"Objection recorded","reference":"E-17","privateNote":"Synthetic note α"},{"id":"S10","role":"Research resident","complete":true,"outcome":"Objection recorded","reference":"E-17","privateNote":"Synthetic note β"},{"id":"S11","role":"Research resident","complete":true,"outcome":"Objection recorded","reference":"E-23","privateNote":"Synthetic note α"},{"id":"S12","role":"Research resident","complete":true,"outcome":"Objection recorded","reference":"E-23","privateNote":"Synthetic note β"},{"id":"S13","role":"Orientation resident","complete":false,"outcome":"Pending","reference":"E-17","privateNote":"Synthetic note α"},{"id":"S14","role":"Orientation resident","complete":false,"outcome":"Pending","reference":"E-17","privateNote":"Synthetic note β"},{"id":"S15","role":"Orientation resident","complete":false,"outcome":"Pending","reference":"E-23","privateNote":"Synthetic note α"},{"id":"S16","role":"Orientation resident","complete":false,"outcome":"Pending","reference":"E-23","privateNote":"Synthetic note β"},{"id":"S17","role":"Orientation resident","complete":true,"outcome":"Positive","reference":"E-17","privateNote":"Synthetic note α"},{"id":"S18","role":"Orientation resident","complete":true,"outcome":"Positive","reference":"E-17","privateNote":"Synthetic note β"},{"id":"S19","role":"Orientation resident","complete":true,"outcome":"Positive","reference":"E-23","privateNote":"Synthetic note α"},{"id":"S20","role":"Orientation resident","complete":true,"outcome":"Positive","reference":"E-23","privateNote":"Synthetic note β"},{"id":"S21","role":"Orientation resident","complete":true,"outcome":"Objection recorded","reference":"E-17","privateNote":"Synthetic note α"},{"id":"S22","role":"Orientation resident","complete":true,"outcome":"Objection recorded","reference":"E-17","privateNote":"Synthetic note β"},{"id":"S23","role":"Orientation resident","complete":true,"outcome":"Objection recorded","reference":"E-23","privateNote":"Synthetic note α"},{"id":"S24","role":"Orientation resident","complete":true,"outcome":"Objection recorded","reference":"E-23","privateNote":"Synthetic note β"}];
+export const SAMPLE={"id":"S05","role":"Research resident","complete":true,"outcome":"Positive","reference":"E-17","privateNote":"Synthetic note α"};
+export function evaluateProjection(role,task,grant,selected){
+ if(!ROLES.some(r=>r.id===role)||!TASKS.some(t=>t.id===task)||typeof grant!=="boolean"||!Array.isArray(selected)||selected.some(k=>!FIELDS.some(f=>f.id===k))||new Set(selected).size!==selected.length)throw new RangeError("Expected registered role, task, explicit authorization and distinct fields.");
+ const ordered=FIELDS.map(f=>f.id).filter(k=>selected.includes(k));
+ const taskAllowed=role!=="visitor"||task==="orientation";
+ const allowed=taskAllowed?(task==="orientation"?["role"]:task==="completion"?["role","complete"]:role==="operator"||(role==="provider"&&grant)?["role","complete","outcome","reference"]:["role","complete"]):[];
+ const unauthorized=ordered.filter(k=>!allowed.includes(k));
+ const permitted=taskAllowed&&unauthorized.length===0;
+ const target=s=>task==="orientation"?[s.role]:task==="completion"?[s.complete]:[s.outcome,s.reference];
+ const encode=(s,fields)=>JSON.stringify(fields.map(k=>s[k]));
+ function findWitness(fields){
+  const groups=new Map();
+  for(const state of STATES){const key=encode(state,fields),answer=JSON.stringify(target(state));if(groups.has(key)&&groups.get(key).answer!==answer){const previous=groups.get(key);return {a:previous.id,b:state.id,aAnswer:previous.answerValue,bAnswer:target(state)};}if(!groups.has(key))groups.set(key,{id:state.id,answer,answerValue:target(state)});}
+  return null;
+ }
+ const witness=findWitness(ordered),sufficient=witness===null;
+ const removable=sufficient?ordered.filter(k=>findWitness(ordered.filter(x=>x!==k))===null):[];
+ const eligible=permitted&&sufficient;
+ return {ordered,allowed,taskAllowed,unauthorized,permitted,sufficient,witness,removable,eligible,preview:eligible?ordered.map(k=>({field:k,value:SAMPLE[k]})):[]};
+}
+if(typeof document!=="undefined"){
+ const lab=document.getElementById("governed-projection");
+ if(lab){
+  const role=lab.querySelector("#role-select"),task=lab.querySelector("#task-select"),grant=lab.querySelector("#outcome-grant"),inputs=[...lab.querySelectorAll("[data-field]")];
+  const labels=Object.fromEntries(FIELDS.map(f=>[f.id,f.label]));
+  const display=v=>typeof v==="boolean"?(v?"Yes":"No"):String(v);
+  const direct={orientation:["role"],completion:["complete"],outcome:["outcome","reference"]};
+  const choose=ids=>inputs.forEach(el=>{el.checked=ids.includes(el.dataset.field);});
+  function render(){
+   const r=evaluateProjection(role.value,task.value,grant.checked,inputs.filter(el=>el.checked).map(el=>el.dataset.field));
+   lab.querySelector("#grant-control").hidden=role.value!=="provider"||task.value!=="outcome";
+   lab.querySelector("#task-question").textContent=TASKS.find(t=>t.id===task.value).question;
+   for(const row of lab.querySelectorAll("[data-field-row]")){
+    const allowed=r.allowed.includes(row.dataset.fieldRow);row.dataset.permitted=String(allowed);
+    row.querySelector("[data-allowed]").textContent=allowed?"Permitted":"Withheld";
+   }
+   lab.querySelector("#task-status").textContent=r.taskAllowed?"Task permitted":"Task outside role";
+   lab.querySelector("#permission-status").textContent=r.permitted?"Selected fields permitted":!r.taskAllowed?"Task withheld":r.unauthorized.length+" selected field(s) withheld";
+   lab.querySelector("#sufficiency-status").textContent=r.sufficient?"Sufficient":"Insufficient";
+   lab.querySelector("#witness-text").textContent=r.witness?r.witness.a+" and "+r.witness.b+" share the selected representation but require different answers: "+r.witness.aAnswer.map(display).join(" · ")+" versus "+r.witness.bAnswer.map(display).join(" · ")+".":"All 24 source states agree on the task answers whenever the selected representation agrees.";
+   lab.querySelector("#redundancy-text").textContent=!r.sufficient?"Additional or different information may be needed for this task.":r.removable.length?"Individually removable fields (sufficiency alone): "+r.removable.map(k=>labels[k]).join(", ")+".":"Each selected field is needed within this particular selection.";
+   const verdict=lab.querySelector("#projection-verdict");
+   verdict.dataset.eligible=String(r.eligible);verdict.dataset.permitted=String(r.permitted);verdict.dataset.sufficient=String(r.sufficient);
+   lab.querySelector("#decision-state").textContent=r.eligible?"Projection eligible under the modeled rule.":!r.permitted&&!r.sufficient?"Projection withheld: permission and sufficiency conditions fail.":!r.permitted?"Projection withheld: disclosure conditions fail.":"Projection withheld: information is insufficient.";
+   lab.querySelector("#decision-reason").textContent=r.eligible?"The selected representation is permitted and preserves the declared answers. No actual disclosure occurs.":!r.taskAllowed?"The declared task is outside this recipient's standing role.":r.unauthorized.length?"Selected fields outside the policy: "+r.unauthorized.map(k=>labels[k]).join(", ")+".":"The selected information is permitted, but it cannot determine the declared answers on the finite source bank.";
+   lab.querySelector("#preview-empty").hidden=r.eligible;
+   lab.querySelector("#preview-values").hidden=!r.eligible;
+   for(const row of lab.querySelectorAll("[data-preview]"))row.hidden=!r.preview.some(p=>p.field===row.dataset.preview);
+  }
+  [role,task].forEach(el=>el.addEventListener("change",()=>{grant.checked=false;render();}));
+  [grant,...inputs].forEach(el=>el.addEventListener("change",render));
+  for(const button of lab.querySelectorAll("[data-preset]"))button.addEventListener("click",()=>{
+   const preset=button.dataset.preset;
+   if(preset==="reset"){role.value="provider";task.value="outcome";grant.checked=false;choose(["role","complete"]);}
+   else if(preset==="task")choose(direct[task.value]);
+   else if(preset==="permitted")choose(evaluateProjection(role.value,task.value,grant.checked,[]).allowed);
+   else choose([]);
+   render();
+  });
+  render();lab.querySelector("#projection-controls").disabled=false;
+ }
+}
+--- END OF SOURCE CONTEXT ---
