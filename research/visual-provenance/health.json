@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "asset": "assets/img/health-formally-defined.png",
+  "sha256": "4d7f6328b39feb31abd575fe0562230a088b0db0b2c9d746c107377743084ade",
+  "kind": "theorem-grounded-geometric-presentation",
+  "publications": [
+    {
+      "id": "hfd1",
+      "title": "Constitutive Continuation Capacity",
+      "href": "publication-hfd1.html"
+    },
+    {
+      "id": "hfd3",
+      "title": "Representation Sufficiency in Prospective Health",
+      "href": "publication-hfd3.html"
+    }
+  ],
+  "formal_source_revision": "dda7e2049ba216aa9d45f2b4debda725f91abe99",
+  "formal_sources": [
+    {
+      "declaration": "Tier33.RelationalHealth.Paper.ResponseSemantics.specHealth_normal_form",
+      "relationship": "Present realization and adequacy of collected capacity are jointly equivalent to SpecHealth."
+    },
+    {
+      "declaration": "TowerLaw.observedAtoms",
+      "relationship": "The observed atom set ranges over every proof-carrying viable continuation."
+    },
+    {
+      "declaration": "TowerLaw.capacity",
+      "relationship": "Capacity is the collector applied to that complete observed atom set."
+    },
+    {
+      "declaration": "Tier33.RelationalHealth.Paper.ResponseSemantics.capacityEquivalent_iff_signature_equal",
+      "relationship": "Two capacities are equivalent exactly when their adequacy signatures agree across the declared requirements."
+    }
+  ],
+  "reading": "Read the gold and teal curves as a visual arrangement of the lawful/viable history and adequacy relationships. Capacity is an observation and collection of the viable family, not the raw history set. Adequacy applies to collected capacity; an individual path need not decide adequacy. The equivalence relation is relative to the full declared requirement family, or a single requirement if that family is a singleton.",
+  "rendering": "User-approved AI-generated geometric diagram of the formal relationships. The manifold, paths, regions and projection geometry are graphic choices, not extracted numerical data, a proved symplectic realization or a computed dynamical solution. The general theorem assumes neither a symplectic manifold nor a scalar threshold.",
+  "verification": "Source declarations inspected at the recorded Concordia revision. No independent Lean replay or geometric verification of the image is asserted."
+}
