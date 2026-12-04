@@ -186,7 +186,8 @@
           "summary": "Explore capability dependencies, disruption, contraction and recovery.",
           "competency": "Determine which capacities can continue, which must contract and what recovery requires.",
           "leadsTo": "What does this imply as cognitive capacities grow?",
-          "status": "planned"
+          "status": "published",
+          "route": "exhibits/projection-and-governance/lesson-16/"
         }
       ]
     },
