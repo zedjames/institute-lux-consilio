@@ -82,7 +82,8 @@
           "summary": "Compare the information required and permitted in different relationships.",
           "competency": "Design a purpose-specific projection with explicit scope and disclosure.",
           "leadsTo": "What comes back from an encounter?",
-          "status": "planned"
+          "status": "published",
+          "route": "exhibits/projection-and-governance/lesson-07/"
         },
         {
           "number": 8,
