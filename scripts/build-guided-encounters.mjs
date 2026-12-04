@@ -106,7 +106,7 @@ const guidance=[
 ];
 function escapeHtml(s){return s.replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;")}
 function decode(s){return s.replace(/&(#x[0-9a-f]+|#\d+|amp|lt|gt|quot|apos|nbsp);/gi,(_,e)=>e[0]==="#"?String.fromCodePoint(e[1].toLowerCase()==="x"?parseInt(e.slice(2),16):Number(e.slice(1))):({amp:"&",lt:"<",gt:">",quot:'"',apos:"'",nbsp:" "})[e.toLowerCase()])}
-function stripFeature(html){return html.replace(/\n?<!-- GCE:BEGIN -->[\s\S]*?<!-- GCE:END -->\n?/g,"").replace(/\n?<!-- GCE:ASSETS -->[\s\S]*?<!-- GCE:ASSETS:END -->\n?/g,"")}
+function stripFeature(html){return html.replace(/\n?<!-- GCE:BEGIN -->[\s\S]*?<!-- GCE:END -->\n?/g,"").replace(/<!-- GCE:ASSETS -->[\s\S]*?<!-- GCE:ASSETS:END -->\n/g,"")}
 function readableArticle(html){
  const a=stripFeature(html),start=a.indexOf('<div class="pgl-article">'),end=a.indexOf("</main>",start);
  if(start<0||end<0)throw Error("Missing canonical article");
