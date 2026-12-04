@@ -937,7 +937,7 @@ assert.ok(leadershipMarkup.includes('src="assets/img/zed-james-portrait.webp"')&
 for(const p of ["index.html","institute.html","methods.html","research.html","concordia/index.html","symplocology.html"])assert.ok(fs.readFileSync(p,"utf8").includes("Symplectic Architecture")&&!fs.readFileSync(p,"utf8").includes("Scientific Architecture"),"Institutional architecture terminology out of sync: "+p);
 
 // Program artwork is intentionally illustrative, distinct from formal theorem statements.
-const healthArtwork="assets/img/health-formally-defined.png";
+const healthArtwork="assets/img/health-formally-defined-e92b2416.png";
 assert.ok(fs.existsSync(healthArtwork),"Approved Health research artwork must be present before publication");
 const healthArtworkBytes=fs.readFileSync(healthArtwork);
 assert.equal(healthArtworkBytes.subarray(0,8).toString("hex"),"89504e470d0a1a0a","Health artwork must be PNG");
