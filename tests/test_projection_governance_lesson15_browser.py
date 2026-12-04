@@ -60,8 +60,8 @@ try:
         page.set_viewport_size({"width":1440,"height":950})
         page.screenshot(path=str(out/"lesson-desktop.png"))
         page.locator(".pgl-next-card a").click()
-        assert page.url.endswith("exhibits/projection-and-governance/#lesson-16")
-        assert page.locator("#lesson-16").count()==1
+        assert page.url==origin+"exhibits/projection-and-governance/lesson-16/"
+        assert page.locator("h1").inner_text()=="What does it mean for a governed organization to be healthy?"
         page.goto(origin+"exhibits/projection-and-governance/lesson-14/",wait_until="domcontentloaded")
         page.locator(".pgl-next-card a").click()
         assert page.url==origin+route
