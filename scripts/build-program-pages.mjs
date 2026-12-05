@@ -38,7 +38,7 @@ function renderProgramContent(d,id){
  const seriesDownloads=pubs.length && series.length===1
   ? (()=>{const sid=series[0].id;if(!/^[a-z0-9-]+$/.test(sid))throw Error("Invalid series ID");
       const name="ilc-"+sid+"-latest.zip";
-      const href="https://github.com/zedjames/institute-lux-consilio/releases/download/series-latest/"+name;
+      const href="https://github.com/zedjames/ilc-public-releases/releases/download/series-latest/"+name;
       return `<div class="series-download" style="margin:24px 0 28px;padding:20px 24px;border:1px solid var(--line,rgba(18,49,65,.18));border-radius:12px"><a class="action action--light" href="${htmlSafe(href)}" aria-label="Download all ${pubs.length} published papers in the ${htmlSafe(series[0].label)} series as a single ZIP archive">Download complete series (ZIP) ↓</a><p style="margin:12px 0 0;font-size:14px;line-height:1.5">All ${pubs.length} published papers · latest verified editions · individual DOI and checksum manifest included.</p></div>`;
      })()
   : "";
