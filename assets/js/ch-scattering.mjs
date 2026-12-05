@@ -66,12 +66,60 @@ window.addEventListener('resize',()=>draws.forEach(d=>d()));
  s.addEventListener('input',()=>{set(false);stage=+s.value;draw()});
 }
 {
- const r=$('#fock-lab'),c=$('canvas',r);let n=1;
- function draw(){const interacting=n===1||n===2;$$('[data-sector]',r).forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.sector===n)));$('[data-sector-name]',r).textContent=n===5?'5+':String(n);$('[data-sector-action]',r).textContent=interacting?'Supported in one/pair block':'Exactly zero';
- $('[data-sector-detail]',r).textContent=interacting?'The selected sector belongs to the interacting one/pair image; the source block can couple those two sectors.':'The selected sector lies in the free orthogonal complement. Its finite-time and limiting wave comparisons are the identity.';
- const {g,w,h}=canvas(c),x=12,pw=w-24,gap=5,bw=(pw-gap*5)/6;
- for(let i=0;i<6;i++){const bx=x+i*(bw+gap);g.fillStyle=i===1||i===2?'#77d9c844':'#314e60';g.fillRect(bx,42,bw,104);g.strokeStyle=i===n?gold:i===1||i===2?teal:line;g.lineWidth=i===n?3:1;g.strokeRect(bx,42,bw,104);text(g,i===5?'5+':String(i),bx+bw/2,63,ink,13,'center');for(let k=0;k<Math.min(i,4);k++)dot(g,bx+bw/2+(k-(Math.min(i,4)-1)/2)*Math.min(8,bw/5),99,2.5,i===1||i===2?teal:muted)}
- const l=x+bw+gap,rr=x+3*bw+2*gap;seg(g,l,154,l,162,teal);seg(g,l,162,rr,162,teal);seg(g,rr,154,rr,162,teal);text(g,'One/pair interaction',w/2,185,teal,11,'center');text(g,'Exact wave limits on every sector',w/2,207,muted,11,'center');text(g,'Completed radiative Fock carrier',w/2,23,ink,12,'center');
- }$$('[data-sector]',r).forEach(b=>b.addEventListener('click',()=>{n=+b.dataset.sector;draw()}));draws.push(draw);draw();
+ const r=$('#poisson-lab'),s=input(r,'epsilon'),c=$('canvas',r);
+ const cauchy=(x,center,width)=>width/(Math.PI*((x-center)**2+width**2));
+ function draw(){
+  const e=+s.value;out(r,'epsilon',fmt(e,2));$('[data-poisson-width]',r).textContent=fmt(e,2);
+  const {g,w,h}=canvas(c),x=36,y=30,pw=w-51,ph=h-92,base=y+ph;
+  const xx=u=>x+(u+5)*pw/10,yy=v=>base-v*ph/1.05;
+  for(const u of [-4,-2,0,2,4]){seg(g,xx(u),y,xx(u),base);text(g,String(u),xx(u),base+16,muted,10,'center')}
+  for(const v of [0,.25,.5,.75,1]){seg(g,x,yy(v),x+pw,yy(v));text(g,fmt(v,2),x-5,yy(v)+3,muted,9,'right')}
+  const curve=(center,width,amp)=>Array.from({length:401},(_,i)=>{const u=-5+i/40;return [xx(u),yy(amp*cauchy(u,center,width))]});
+  g.setLineDash([4,5]);path(g,curve(-1,.35,1),teal,1.2);path(g,curve(1,.5,.6),gold,1.2);g.setLineDash([]);
+  path(g,curve(-1,.35+e,1),teal);path(g,curve(1,.5+e,.6),gold);
+  text(g,'Real',x,16,teal,11);text(g,'Imaginary',x+55,16,gold,11);
+  text(g,'Energy (teaching units)',x+pw,base+31,muted,10,'right');
+  text(g,'Dashed: input · solid: smoothed',w/2,h-10,muted,10,'center');
+ }s.addEventListener('input',draw);draws.push(draw);draw();
+}
+{
+ const r=$('#fock-lab'),c=$('canvas',r);let n=3,mode='uncut';
+ const active=k=>k>0&&(mode==='uncut'||k<=2);
+ const contact=k=>active(k)&&k>=2;
+ const link=k=>k>=1&&(mode==='uncut'||k===1);
+ const names={reduced:'Nonlinear reduced zero extension',cutoff:'Original bound-one cutoff',uncut:'Original uncut chosen extension'};
+ function draw(){
+  const interacting=active(n);
+  $$('[data-sector]',r).forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.sector===n)));
+  $$('[data-fock-mode]',r).forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.fockMode===mode)));
+  $('[data-sector-name]',r).textContent=n===5?'5+':String(n);
+  $('[data-sector-action]',r).textContent=!interacting?'Exactly zero':mode==='uncut'?(n===1?'Cubic raising':'Raising, lowering, contact'):'Supported in one/pair block';
+  $('[data-sector-wave]',r).textContent=interacting?'Established isometries':'Exact identity';
+  $('[data-sector-scattering]',r).textContent=interacting?'Contractive globally':'Exact identity';
+  $('[data-sector-detail]',r).textContent=!interacting
+    ? (n===0?'The vacuum is fixed by this construction. Both wave maps and the scattering comparison act as the identity.':'The selected higher occupation sector is exactly free in this construction; both wave maps and its scattering comparison act as the identity.')
+    :mode==='uncut'
+    ? (n===1?'The one-graviton input admits the cubic raising channel into the pair sector. The chosen uncut wave maps exist; a nonzero scattering transition is not asserted.':'The selected occupation admits the original lowering, raising and contact rows. The chosen uncut wave maps exist; their asymptotic comparison may involve intermediate occupations. The drawn channels do not assert nonzero scattering transitions.')
+    :mode==='cutoff'
+    ? 'The original normalized bound-one cutoff retains the one/pair interaction, with an exact free complement. Equality to the nonlinear reduced block is not established.'
+    : 'The nonlinear reduced cubic/contact block is supported in the embedded one/pair image, with an exact free complement.';
+  const {g,w,h}=canvas(c),x=10,pw=w-20,gap=Math.max(9,Math.min(22,pw*.035)),bw=(pw-gap*5)/6,center=i=>x+i*(bw+gap)+bw/2;
+  text(g,names[mode],w/2,21,ink,w<380?10:13,'center');
+  for(let i=0;i<6;i++){
+   const bx=x+i*(bw+gap);
+   g.fillStyle=active(i)?'#77d9c833':'#314e60';g.fillRect(bx,43,bw,94);
+   g.strokeStyle=i===n?gold:active(i)?teal:line;g.lineWidth=i===n?2.5:1;g.strokeRect(bx,43,bw,94);
+   text(g,i===5?'5+':String(i),center(i),62,ink,12,'center');
+   for(let k=0;k<Math.min(i,5);k++)dot(g,center(i)+(k%3-(Math.min(i,3)-1)/2)*Math.min(7,bw/4),82+Math.floor(k/3)*9,2.4,active(i)?teal:muted);
+   if(contact(i)){g.strokeStyle=gold;g.lineWidth=1.5;g.beginPath();g.arc(center(i),120,Math.min(7,bw*.2),-.3,Math.PI*1.65);g.stroke();dot(g,center(i)+Math.min(7,bw*.2)*Math.cos(Math.PI*1.65),120+Math.min(7,bw*.2)*Math.sin(Math.PI*1.65),2,gold)}
+   text(g,i===0?'Fixed':active(i)?'Active':'Free',center(i),151,active(i)?teal:muted,w<380?9:11,'center');
+   if(i<5&&link(i)){const a=bx+bw+1,b=bx+bw+gap-1,m=101;seg(g,a,m,b,m,teal,1.5);const h0=Math.min(3,(b-a)/2);path(g,[[a+h0,m-3],[a,m],[a+h0,m+3]],teal,1.2);path(g,[[b-h0,m-3],[b,m],[b-h0,m+3]],teal,1.2)}
+  }
+  text(g,mode==='uncut'?'Occupation hierarchy continues → ∞':'One/pair support · exact free complement',w/2,178,teal,w<380?10:12,'center');
+  text(g,'Wave limits established on every occupation',w/2,205,muted,w<380?10:12,'center');
+ }
+ $$('[data-sector]',r).forEach(b=>b.addEventListener('click',()=>{n=+b.dataset.sector;draw()}));
+ $$('[data-fock-mode]',r).forEach(b=>b.addEventListener('click',()=>{mode=b.dataset.fockMode;draw()}));
+ draws.push(draw);draw();
 }
 document.documentElement.dataset.chReady='true';requestAnimationFrame(frame);
