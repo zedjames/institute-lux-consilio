@@ -17,9 +17,10 @@ on:
 permissions:
   contents: read
 
-# Shares the release lock with the English series archive publisher.
+# English and Chinese publishers own disjoint, pre-seeded release assets. Separate
+# concurrency groups prevent GitHub from cancelling one pending language job.
 concurrency:
-  group: ${{ github.event_name == 'pull_request' && 'ilc-health-zh-preview' || 'ilc-series-release-latest' }}
+  group: ${{ github.event_name == 'pull_request' && format('ilc-health-zh-preview-{0}', github.event.pull_request.number) || 'ilc-series-release-chinese' }}
   cancel-in-progress: false
 
 jobs:
@@ -55,11 +56,8 @@ jobs:
           set -euo pipefail
           test -n "$GH_TOKEN" || { echo "Missing ILC_PUBLIC_RELEASES_TOKEN"; exit 1; }
           test "$(gh repo view --json visibility --jq .visibility)" = PUBLIC
-          if ! gh release view series-latest >/dev/null 2>&1; then
-            gh release create series-latest --target main \
-              --title "ILC research series — verified latest published editions" \
-              --notes "Version-aware, checksum-verified paper collections."
-          fi
+          # Bootstrap pre-seeded this shared release. A missing release is a hard failure.
+          gh release view series-latest >/dev/null
           gh release upload series-latest \
             /tmp/ilc-health-zh/ilc-health-formally-defined-zh-latest.zip --clobber
           echo "Published the Chinese collection with a DOI and SHA-256 manifest."
