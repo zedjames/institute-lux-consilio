@@ -21,7 +21,7 @@ from zenodo_latest_sync import API, get, identifier, normalize, pdf_file, verifi
 
 ROOT = Path(__file__).resolve().parents[1]
 RELEASE_TAG = "series-latest"
-RELEASE_BASE = "https://github.com/zedjames/institute-lux-consilio/releases/download/" + RELEASE_TAG + "/"
+RELEASE_BASE = "https://github.com/zedjames/ilc-public-releases/releases/download/" + RELEASE_TAG + "/"
 INDEX_NAME = "series-index.json"
 
 
