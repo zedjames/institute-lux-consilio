@@ -26,6 +26,10 @@ class SeriesDownloadsTest(unittest.TestCase):
             self.assertEqual([p["order"] for p in pubs], list(range(1, len(pubs) + 1)))
             self.assertEqual(len({p["seriesId"] for p in pubs}), 1)
 
+    def test_public_distribution_destination(self):
+        self.assertEqual(archives.RELEASE_BASE,
+                         "https://github.com/zedjames/ilc-public-releases/releases/download/series-latest/")
+
     def test_filenames_match_public_download_contract(self):
         expected = {
             "health": "ilc-health-formally-defined-latest.zip",
