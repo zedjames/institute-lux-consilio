@@ -61,7 +61,11 @@ try:
         offline.route("**/*", lambda r: r.continue_() if r.request.url.startswith(origin) else r.abort())
         offline.goto(origin+route, wait_until="domcontentloaded")
         assert offline.locator("#score-rows tr").count()==3
-        assert offline.locator("#ensemble-controls").is_disabled()
+        # Native fieldset disabling is checked on the markup and its actual form
+        # controls; Playwright fieldset-level is_disabled() differs by version.
+        assert offline.locator("#ensemble-controls").get_attribute("disabled") is not None
+        for control in offline.locator("#ensemble-controls select, #ensemble-controls button").all():
+            assert control.is_disabled()
         assert "JavaScript is disabled" in offline.locator("noscript").inner_text()
         browser.close()
 finally:
