@@ -9,10 +9,10 @@ const raw=fs.readFileSync("assets/data/research.js","utf8").trim();
 const catalog=JSON.parse(raw.replace(/^window\.ILC_DATA=/,"").replace(/;\s*$/,""));
 const directions=loadDirections(process.cwd(),catalog);
 const links=enumerateResearchConnections(directions);
-assert.equal(directions.length,6);
-assert.equal(links.length,4);
+assert.equal(directions.length,7);
+assert.equal(links.length,9);
 assert.deepStrictEqual(links.map(x=>x.edge.id).sort(),
- ["CH-D01-R0001","EPC-D01-R0001","QG-D01-R0001","QG-D02-R0001"]);
+ ["CH-D01-R0001","CH-D01-R0002","CH-D02-R0001","CH-D02-R0002","CH-D02-R0003","CH-D02-R0004","EPC-D01-R0001","QG-D01-R0001","QG-D02-R0001"]);
 assert.ok(links.every(x=>x.edge.standing==="research_question"),
  "Pilot relationships must not silently assert a mathematical bridge");
 for(const x of links){
@@ -21,7 +21,7 @@ for(const x of links){
   "Each connection needs a known scientific source record");
 }
 const html=renderRelationshipAtlas(directions,catalog);
-assert.equal((html.match(/class="atlas-rel-card"/g)||[]).length,4);
+assert.equal((html.match(/class="atlas-rel-card"/g)||[]).length,9);
 assert.equal((html.match(/class="atlas-rel-group"/g)||[]).length,directions.length);
 assert.ok(html.includes("No public cross-direction relationship has been registered"),
  "Directions without declared connections need a truthful representation");
@@ -66,4 +66,4 @@ try{
  const edited=clone();edited.relationships.push(extra.relationships[1]);
  assert.throws(()=>checkDirectionRevision(current,edited),/scientific changes without an appended event/);
 }finally{fs.rmSync(temp,{recursive:true,force:true});}
-console.log("RDA-03 checks passed: four evidence-scoped relationships, source IDs, local routing and adversarial qualifications.");
+console.log("RDA-03 checks passed: nine evidence-scoped relationships, source IDs, local routing and adversarial qualifications.");
