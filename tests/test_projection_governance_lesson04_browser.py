@@ -71,7 +71,9 @@ try:
         offline=browser.new_page(java_script_enabled=False)
         offline.route("**/*",lambda r:r.continue_() if r.request.url.startswith(origin) else r.abort())
         offline.goto(origin+route,wait_until="domcontentloaded")
-        assert offline.locator("#boundary-controls").is_disabled()
+        assert offline.locator("#boundary-controls").get_attribute("disabled") is not None
+        for control in offline.locator("#boundary-controls input, #boundary-controls select, #boundary-controls button, #boundary-controls textarea").all():
+            assert control.is_disabled()
         assert offline.locator("#boundary-verdict").get_attribute("data-compatible")=="true"
         assert "JavaScript is disabled" in offline.locator("noscript").inner_text()
         browser.close()
