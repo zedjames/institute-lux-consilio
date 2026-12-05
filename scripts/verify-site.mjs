@@ -857,10 +857,23 @@ assert.ok(kx.includes('src="assets/js/kinetic-exhibit.mjs?v=1"')&&kx.includes('h
 assert.ok(siteSitemap.includes("research-kinetic-global-selection.html"),"Kinetic exhibit missing sitemap");
 for(const page of ["research-kinetic-organization-biological-function.html","publication-kobf5.html","research.html","from-physical-response-to-global-selection.html","support/concordia/research/index.html","mathematical-economy-of-proof.html"])assert.ok(fs.readFileSync(page,"utf8").includes("research-kinetic-global-selection.html"),"Kinetic exhibit missing discovery link: "+page);
 
-// December 2 CH scientific development, never a newly published paper.
+// December 2–5 CH scientific development, never a newly published paper.
 const chBrief=fs.readFileSync("when-gravitational-interaction-becomes-scattering.html","utf8");
-for(const id of ["wave-lab","dominance-lab","energy-lab","routes-lab","fock-lab"])assert.ok(chBrief.includes('id="'+id+'"'),"Missing CH instrument "+id);
-assert.ok(chBrief.includes("Original unit-coupling nonidentity")&&chBrief.includes("exact ambient interaction")&&chBrief.includes("not a gravitational calculation")&&chBrief.includes("Surjectivity, equal wave ranges, unitarity and nonidentity have not yet been asserted")&&chBrief.includes("full normalized all-sector Bose interaction"));
+for(const id of ["wave-lab","dominance-lab","energy-lab","poisson-lab","routes-lab","fock-lab"])assert.ok(chBrief.includes('id="'+id+'"'),"Missing CH instrument "+id);
+assert.ok(chBrief.includes("not a gravitational calculation"),"Independent teaching model remains explicitly qualified");
+assert.ok(chBrief.includes("a nonzero tested original unit-coupling boundary witness"),"Original restricted nonidentity remains open");
+assert.ok(chBrief.includes("Surjectivity, equal wave ranges, unitarity and nonidentity have not yet been asserted"),"Reduced comparison retains separate open obligations");
+assert.ok(chBrief.includes("Nonlinearly reduced zero extension"),"Historical reduced model retained");
+assert.ok(chBrief.includes("original normalized source cutoff likewise annihilates the vacuum and every sector n ≥ 3"),"Exact cutoff spectator boundary");
+assert.ok(chBrief.includes("A real-compatible self-adjoint extension has been constructed"),"Chosen extension standing");
+assert.ok(chBrief.includes("Equal wave ranges, full scattering unitarity and nonidentity remain open for the chosen uncut extension"),"Uncut scattering standing");
+assert.ok(chBrief.includes("its unique selection by the original physical action"),"Physical extension selection remains open");
+assert.ok(chBrief.includes("The zero-width tested limit is established; pointwise boundary convergence"),"Weak versus pointwise spectral distinction");
+assert.ok(chBrief.includes("not yet an invariant all-time phase"),"Physical phase restriction");
+assert.ok(chBrief.includes("The original loaded recurrence does not preserve"),"Exact source noninvariance");
+assert.ok(chBrief.includes("data-fock-mode=\"reduced\""),"Reduced mode");
+assert.ok(chBrief.includes("data-fock-mode=\"cutoff\""),"Cutoff mode");
+assert.ok(chBrief.includes("data-fock-mode=\"uncut\""),"Uncut mode");
 assert.ok(siteSitemap.includes("when-gravitational-interaction-becomes-scattering.html"),"CH briefing missing sitemap");
 const chObs=fs.readFileSync("research-ch-scattering-observatory.html","utf8");
 for(const id of ["spectral","operators","geometry","preparation","packet","carrier","source-record","model-definition"])assert.ok(chObs.includes('id="'+id+'"'),"Missing observatory panel "+id);

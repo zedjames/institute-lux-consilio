@@ -21,8 +21,8 @@ try:
         page.route("**/*", lambda r: r.continue_() if r.request.url.startswith("http://127.0.0.1:") else r.abort())
         page.goto(url, wait_until="domcontentloaded")
         page.wait_for_function("document.documentElement.dataset.chReady === 'true'")
-        assert page.locator(".ch-lab").count() == 5
-        assert page.locator(".ch-lab canvas").count() == 4
+        assert page.locator(".ch-lab").count() == 6
+        assert page.locator(".ch-lab canvas").count() == 5
         def set_range(scope, name, value):
             scope.locator(f'[data-input="{name}"]').evaluate("(e,v)=>{e.value=v;e.dispatchEvent(new Event('input',{bubbles:true}))}", str(value))
         wave = page.locator("#wave-lab")
@@ -59,16 +59,37 @@ try:
         page.wait_for_function("document.querySelector('#routes-lab [data-value=stage]').textContent === '2 / 6'")
         page.locator("#ch-pause-all").click()
         assert page.locator("[data-play][aria-pressed=true]").count() == 0
+        poisson = page.locator("#poisson-lab")
+        set_range(poisson, "epsilon", .05)
+        assert poisson.locator("[data-poisson-width]").inner_text() == "0.05"
+        initial_plot = poisson.locator("canvas").evaluate("(c)=>c.toDataURL()")
+        set_range(poisson, "epsilon", 1.5)
+        assert poisson.locator("[data-poisson-width]").inner_text() == "1.50"
+        assert poisson.locator("canvas").evaluate("(c)=>c.toDataURL()") != initial_plot
         fock = page.locator("#fock-lab")
-        fock.locator('[data-sector="0"]').click()
-        assert fock.locator("[data-sector-action]").inner_text() == "Exactly zero"
-        fock.locator('[data-sector="2"]').click()
-        assert fock.locator("[data-sector-action]").inner_text() == "Supported in one/pair block"
+        assert fock.locator('[data-fock-mode="uncut"]').get_attribute("aria-pressed") == "true"
+        assert fock.locator('[data-sector="3"]').get_attribute("aria-pressed") == "true"
+        for mode in ("uncut", "cutoff", "reduced"):
+            fock.locator(f'[data-fock-mode="{mode}"]').click()
+            assert fock.locator('[data-fock-mode][aria-pressed=true]').count() == 1
+            for n in (0, 1, 2, 3, 4, 5):
+                fock.locator(f'[data-sector="{n}"]').click()
+                assert fock.locator('[data-sector][aria-pressed=true]').count() == 1
+                assert fock.locator("[data-sector-name]").inner_text() == ("5+" if n == 5 else str(n))
+                active = n > 0 and (mode == "uncut" or n <= 2)
+                action = ("Cubic raising" if n == 1 else "Raising, lowering, contact") if mode == "uncut" else "Supported in one/pair block"
+                assert fock.locator("[data-sector-action]").inner_text() == (action if active else "Exactly zero")
+                assert fock.locator("[data-sector-wave]").inner_text() == ("Established isometries" if active else "Exact identity")
+                assert fock.locator("[data-sector-scattering]").inner_text() == ("Contractive globally" if active else "Exact identity")
+        fock.locator('[data-fock-mode="uncut"]').click()
+        fock.locator('[data-sector="3"]').click()
         assert not errors, errors
         out = pathlib.Path("/tmp/ch-scattering-screenshots")
         out.mkdir(exist_ok=True)
         wave.screenshot(path=str(out/"wave-packet.png"))
         routes.screenshot(path=str(out/"comparison.png"))
+        fock.screenshot(path=str(out/"full-fock.png"))
+        poisson.screenshot(path=str(out/"poisson.png"))
         for width in (1440,768,390,320):
             page.set_viewport_size({"width":width,"height":850})
             page.wait_for_timeout(100)

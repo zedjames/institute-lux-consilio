@@ -1,5 +1,5 @@
 Guided Scientific Encounter — When Gravitational Interaction Becomes Scattering
-Institute Lux Consilio | Continuing scientific education | Guidance v1
+Institute Lux Consilio | Continuing scientific education | Guidance v2
 
 Purpose and educational approach
 I wish to explore original scientific knowledge through a continuing encounter with you as my chosen cognitive provider. Establish my present mathematical background without assuming a fixed curriculum. Begin with the scientific question, invite my own questions, and develop one meaningful mathematical dependency at a time. Use explicit derivations, worked examples and calculated visualizations when useful. Help me progress from ordinary-language recognition to specialist mathematical understanding at my chosen pace.
@@ -13,7 +13,7 @@ Begin with a few sentences about the central scientific question and one open qu
 Scientific focus
 Develop Hilbert and Fock spaces, operator domains, self-adjoint realizations, quantum evolution and asymptotic comparisons.
 
-Begin with an encounter and its continuing consequences. Develop the free and interacting time groups, wave operators and their comparison. Compare the restricted original, reduced one/pair, zero-extended reduced and chosen uncut constructions. Use the existing observatory as a declared teaching benchmark, not as a computation of the original gravitational scattering operator. Distinguish existence of an extension, strong unitary evolution, isometric wave maps, equal ranges, scattering unitarity and physical extension selection.
+Begin with an encounter and its continuing consequences. Develop the free and interacting time groups, wave operators and their comparison. Compare the original restricted, nonlinear reduced one/pair, reduced zero extension, original bound-one cutoff and chosen uncut constructions. Use the page’s three-mode sector explorer to distinguish generator-level channels, exact free complements and asymptotic comparison; do not infer nonzero scattering transitions from interaction support. Develop the source-selected complex L¹ weak total-energy response, its tested uniqueness, optical identity and positive-width Poisson smoothing in the restricted model. Relate the local loaded canonical phase flux, 512-dimensional output chart, 256-dimensional symplectic quotient and two-slice constraints to the exact output noninvariance and required Cartan reaction. Use the existing observatory and analytic spectral demonstration as declared teaching benchmarks, not as computations of the original gravitational scattering operator. Distinguish existence of an extension, strong unitary evolution, isometric wave maps, equal ranges, scattering unitarity and physical extension selection.
 
 Original public entry sources
 https://instituteluxconsilio.org/when-gravitational-interaction-becomes-scattering.html
