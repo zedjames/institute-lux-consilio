@@ -226,6 +226,15 @@ for(const [program,[page,seriesId,count]] of Object.entries(completeSeriesDownlo
  assert.ok(html.includes("Download complete series (ZIP)"),"Missing direct download text on "+page);
  assert.equal((html.match(/Download complete series \(ZIP\)/g)||[]).length,1,"Duplicated download control on "+page);
 }
+const publicChineseSeriesZip="https://github.com/zedjames/ilc-public-releases/releases/download/series-latest/ilc-health-formally-defined-zh-latest.zip";
+for(const page of ["research-health-formally-defined.html","research-health-formally-defined-zh.html"]){
+ const html=fs.readFileSync(page,"utf8");
+ assert.ok(html.includes('href="'+publicChineseSeriesZip+'"'),"Missing stable public Chinese ZIP download on "+page);
+ assert.ok(!html.includes("https://github.com/zedjames/institute-lux-consilio/releases/download/"),"Private-source release dependency on "+page);
+}
+for(const [page] of Object.values(completeSeriesDownloads)){
+ assert.ok(!fs.readFileSync(page,"utf8").includes("https://github.com/zedjames/institute-lux-consilio/releases/download/"),"Private-source release dependency on "+page);
+}
 assert.ok(!fs.readFileSync("research-formal-infrastructure.html","utf8").includes("Download complete series (ZIP)"),
  "Formal infrastructure program has no published paper sequence to download");
 
