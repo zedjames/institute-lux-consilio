@@ -1,0 +1,37 @@
+{
+  "schema": "ilc-public-stewardship-evidence/v1",
+  "sourceRevision": "216a313996734c0f9c180de821e5fa0f16b925de",
+  "scope": "Curated exact copies of previously public source files used by the dated stewardship baseline, including the preceding original HTML report as a text download. This is not an archive of the entire development repository.",
+  "files": [
+    {
+      "sourcePath": "research/catalog.json",
+      "archivePath": "support/stewardship/evidence/216a313996734c0f9c180de821e5fa0f16b925de/research/catalog.json",
+      "gitBlobSha": "c2d46d9274f1db84b7869ad5264c4813e2242638"
+    },
+    {
+      "sourcePath": "research/directions/index.json",
+      "archivePath": "support/stewardship/evidence/216a313996734c0f9c180de821e5fa0f16b925de/research/directions/index.json",
+      "gitBlobSha": "3831a64ffdec7118cbdf88fe42ef05617ecef7f6"
+    },
+    {
+      "sourcePath": "concordia/inventory/snapshots.json",
+      "archivePath": "support/stewardship/evidence/216a313996734c0f9c180de821e5fa0f16b925de/concordia/inventory/snapshots.json",
+      "gitBlobSha": "89219be0dd84e58ec022fc6dc1d68173383af7a3"
+    },
+    {
+      "sourcePath": "research/symplocology-principles.json",
+      "archivePath": "support/stewardship/evidence/216a313996734c0f9c180de821e5fa0f16b925de/research/symplocology-principles.json",
+      "gitBlobSha": "bd87798e7ab3ff46dd155d8f938cebec4fa17fa4"
+    },
+    {
+      "sourcePath": "research/scientific-correspondences.json",
+      "archivePath": "support/stewardship/evidence/216a313996734c0f9c180de821e5fa0f16b925de/research/scientific-correspondences.json",
+      "gitBlobSha": "0a3dccc901714083d27a76a325356a59ad8f41ec"
+    },
+    {
+      "sourcePath": "support/stewardship/2026-baseline/index.html",
+      "archivePath": "support/stewardship/evidence/216a313996734c0f9c180de821e5fa0f16b925de/support/stewardship/2026-baseline/index.html.txt",
+      "gitBlobSha": "03cb43bf3b99a6e8492686f9e2c0df3a066fecac"
+    }
+  ]
+}

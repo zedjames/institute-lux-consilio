@@ -66,7 +66,9 @@ try:
         offline=browser.new_page(java_script_enabled=False)
         offline.route("**/*",lambda r:r.continue_() if r.request.url.startswith(origin) else r.abort())
         offline.goto(origin+route,wait_until="domcontentloaded")
-        assert offline.locator("#power-controls").is_disabled()
+        assert offline.locator("#power-controls").get_attribute("disabled") is not None
+        for control in offline.locator("#power-controls input, #power-controls select, #power-controls button, #power-controls textarea").all():
+            assert control.is_disabled()
         assert offline.locator("#eligible-count").inner_text()=="0 / 3"
         assert "JavaScript is disabled" in offline.locator("noscript").inner_text()
         browser.close()

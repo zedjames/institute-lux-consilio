@@ -1,3 +1,4 @@
+import crypto from "node:crypto";
 import fs from "node:fs";
 import assert from "node:assert/strict";
 const read=p=>fs.readFileSync(p,"utf8");
@@ -54,3 +55,18 @@ assert.ok(baselinePage.includes("not counts of independently checked or scientif
 if(baseline.inventory.fullLeanBuildPassed)assert.ok(baselinePage.includes("institution-reported successful full Lean build")&&baselinePage.includes("independent build log was not supplied"));
 assert.ok(baselinePage.includes("not established collaborations")&&baselinePage.includes("not a count of universal laws"));
 assert.ok(sourceMap.get("support/stewardship/index.html").includes(baseline.period));
+
+// Preserve the exact formerly public evidence without requiring public Git access.
+for(const revision of new Set([baseline.sourceRevision,...baseline.revisionHistory.flatMap(x=>[x.sourceRevision,x.editionRevision])])){
+ const manifest=JSON.parse(read("support/stewardship/evidence/"+revision+"/index.json"));
+ assert.equal(manifest.sourceRevision,revision);
+ assert.equal(manifest.schema,"ilc-public-stewardship-evidence/v1");
+ assert.ok(manifest.files.length);
+ for(const f of manifest.files){
+  assert.ok(f.archivePath.startsWith("support/stewardship/evidence/"+revision+"/"));
+  const bytes=fs.readFileSync(f.archivePath);
+  const gitBlob=crypto.createHash("sha1").update("blob "+bytes.length+"\0").update(bytes).digest("hex");
+  assert.equal(gitBlob,f.gitBlobSha,"Archived evidence bytes differ: "+f.sourcePath);
+ }
+}
+assert.ok(!baselinePage.includes("https://github.com/zedjames/institute-lux-consilio/"),"Baseline must use public evidence links");

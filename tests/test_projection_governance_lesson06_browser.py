@@ -66,7 +66,9 @@ try:
         offline=browser.new_page(java_script_enabled=False)
         offline.route("**/*",lambda r:r.continue_() if r.request.url.startswith(origin) else r.abort())
         offline.goto(origin+route,wait_until="domcontentloaded")
-        assert offline.locator("#sufficiency-controls").is_disabled()
+        assert offline.locator("#sufficiency-controls").get_attribute("disabled") is not None
+        for control in offline.locator("#sufficiency-controls input, #sufficiency-controls select, #sufficiency-controls button, #sufficiency-controls textarea").all():
+            assert control.is_disabled()
         assert offline.locator("#sufficiency-verdict").get_attribute("data-sufficient")=="false"
         assert offline.locator("#representation-count").inner_text()=="1 class"
         assert "JavaScript is disabled" in offline.locator("noscript").inner_text()
