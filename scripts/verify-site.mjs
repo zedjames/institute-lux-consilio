@@ -220,7 +220,7 @@ const completeSeriesDownloads={
 for(const [program,[page,seriesId,count]] of Object.entries(completeSeriesDownloads)){
  const papers=data.publications.filter(p=>p.program===program&&(program!=="rmmo"||p.seriesId==="rmmo"));
  assert.equal(papers.length,count,"Series count or archive expectation changed: "+program);
- const expected="https://github.com/zedjames/institute-lux-consilio/releases/download/series-latest/ilc-"+seriesId+"-latest.zip";
+ const expected="https://github.com/zedjames/ilc-public-releases/releases/download/series-latest/ilc-"+seriesId+"-latest.zip";
  const html=fs.readFileSync(page,"utf8");
  assert.ok(html.includes('href="'+expected+'"'),"Missing stable ZIP download on "+page);
  assert.ok(html.includes("Download complete series (ZIP)"),"Missing direct download text on "+page);
