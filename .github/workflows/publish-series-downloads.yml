@@ -28,7 +28,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: ilc-series-release-latest
+  group: ${{ github.event_name == 'pull_request' && format('ilc-series-preview-{0}', github.event.pull_request.number) || 'ilc-series-release-english' }}
   cancel-in-progress: false
 
 jobs:
@@ -82,11 +82,8 @@ jobs:
           set -euo pipefail
           test -n "$GH_TOKEN" || { echo "Missing ILC_PUBLIC_RELEASES_TOKEN"; exit 1; }
           test "$(gh repo view --json visibility --jq .visibility)" = PUBLIC
-          if ! gh release view series-latest >/dev/null 2>&1; then
-            gh release create series-latest --target main \
-              --title "ILC research series — complete latest published editions" \
-              --notes "Version-aware PDF collections of published ILC scientific series. Each archive includes the original papers, DOI links, and a SHA-256 manifest. The latest editions are verified from Zenodo before publication."
-          fi
+          # Bootstrap pre-seeded this shared release. A missing release is a hard failure.
+          gh release view series-latest >/dev/null
           mkdir -p /tmp/ilc-series-previous /tmp/ilc-series-out
           gh release download series-latest --pattern series-index.json \
             --dir /tmp/ilc-series-previous || true
