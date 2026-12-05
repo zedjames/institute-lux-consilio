@@ -7,11 +7,11 @@
     "celestial"
   ],
   "program_relation": "adjacent_research_stream",
-  "overview": "How does the original gravitational action generate asymptotic quantum scattering, and which additional nonlinear gravitational relationships survive in that scattering? The original affine and nonlinear reduced interaction routes now have actual wave comparisons on a common completed one/pair carrier. Two new obstructions identify the representational capacity required for a continuum interaction and the information required for kinetic reconstruction.",
+  "overview": "How does the original gravitational action generate asymptotic quantum scattering, and which nonlinear gravitational relationships become accessible in its observations? The December 5 checkpoint establishes full-Fock wave existence for a chosen uncut source extension, exact weak spectral determination in the original restricted model, and a necessary local normal metric correction. These related constructions motivate the distinct physical reconstruction inquiry CH-D02.",
   "question": "Which aspects of action-derived nonlinear gravitational interactions survive into asymptotic scattering, and what further constraint and boundary structures establish a fully physical celestial scattering system?",
-  "foundation": "Published Paper IX establishes the local nonlinear metric-response geometry derived from the same boundary-completed regulated gravitational action: the finite radiative packet observation has 21 new quadratic and 56 new cubic quotient directions, while a specified common Schwartz-profile observation achieves complete observed nonlinear response closure at second order. In parallel, the developing internal P9-SA11 scattering investigation constructs source-linked W6 one-particle and CH24 Bose-pair kinematic evolution, source-derived incoming/outgoing wave operators and a unitary kinematic comparison, with nonidentity proved for a small-coupling family. The December 2 internal research establishes a source-calibrated nonlinear reduced cubic/contact block, one/pair wave isometries, and whole-Fock wave isometries for its exact zero extension. The original unit-coupling comparison preserves every measurable free-energy event. December 3 internal SA12 research establishes a fixed finite output-bank translation-covariance obstruction and exact local nonidentifiability of radiative kinetic charge from the retained action, metric and six-boundary data. Further December 3 checks establish an exact low-energy bare cubic, faithful state/observable readback and an uncut closed symmetric source realization.",
-  "limits": "Paper IX proves source-specific nonlinear gravitational reconstruction and boundary geometry in a prescribed finite regulator; it does not establish a physical S-matrix. The separately developing P9-SA11 kinematic nonidentity result concerns sufficiently small positive real couplings, with the original unit-coupling claim open. The nonlinear future-frame W6 readback obstruction and the original released-boundary variation require an enlarged action-derived physical carrier, appropriate Euler/Cartan flux, and coupled Bose-pair/gauge/BRST preservation before physical or celestial scattering amplitudes can be inferred. The new reduced comparison is contractive; its completeness, unitarity, nonidentity and relation to the original comparison remain open. The ambient zero extension interacts only on the one/pair image. Full all-sector action interaction, on-shell amplitudes and celestial realization remain open. The fixed-bank limit obstruction is conditional on the declared convergence and physical translation representation; the kinetic obstruction concerns the specified finite observation map and energy domain. Neither excludes enlarged representations or independent kinetic data. The maximal quartic alone is self-adjoint; uncut source deficiency, dressed transition and physical momentum selection remain open.",
-  "next": "Compare the original and nonlinear reduced source interactions and scattering operators on the common carrier. Complete reduced wave ranges and unitarity, resolve the original unit-coupling nonidentity question and normalize same-energy transition matrix elements. Continue the source-derived phase space, Euler/Cartan flux, all-sector Bose interaction, physical gauge/BRST domain preservation, spacetime covariance and celestial transform eligibility. Develop a source-derived expanding packet bank or unprojected continuum interaction and independent action-consistent kinetic provenance. Test compactness and massless spectral benchmarks, uncut deficiency, scattering equivalence and the celestial state/observable interface.",
+  "foundation": "Published Paper IX establishes nonlinear metric reconstruction in the finite action regulator, including 21 quadratic and 56 cubic normal directions relative to finite packets and exact second-order closure under its common Schwartz observer. The original restricted one/pair interaction has unitary wave comparison, exact energy-event covariance and an optical identity; the reduced block has its own wave isometries and ambient zero extension. The uncut original occupation-changing graph now has a real-compatible self-adjoint extension and full-Fock wave isometries. Its comparison is contractive. On the original restricted carrier, a tested two-sided source boundary determines the complex L¹ weak response uniquely almost everywhere and its positive-width Poisson regularization continuously at every real energy. An independent original-action local inverse gives a necessary quadratic normal correction in the canonical 384/128 metric quotient, with representative independence on the existing one-graviton H4+W6 carrier.",
+  "limits": "Paper IX proves source-specific nonlinear gravitational reconstruction; it does not establish a physical S-matrix. The original unit-coupling claim open is specifically nonidentity; small-coupling nonidentity does not resolve it. Reduced one/pair comparison completeness, unitarity and nonidentity remain open. Its historical Fock zero extension acts only on the embedded one/pair carrier. The distinct all-occupation wave theorem uses a chosen real-compatible extension; unique physical selection of that extension, equal wave ranges, full scattering unitarity and nonidentity remain open. The restricted weak amplitude is total-energy L¹ information, not individual momentum-resolved on-shell data. The local normal correction concerns the source predecessor chart, not a globally invariant nonlinear gauge/BRST phase. Fixed-bank covariance and kinetic nonidentifiability retain their original exact hypotheses. Physical constraint propagation, continuum covariance, infrared completion and celestial realization remain research objectives.",
+  "next": "Bind the action and physical constraints to an extension-selection law and a coupled phase with the required normal geometry. Test full-Fock wave ranges, unitarity and nonidentity; compare restricted and uncut scattering with higher intermediate occupations. Obtain a nonzero original unit-coupling tested boundary witness and develop the physical external-energy/momentum/helicity distribution and celestial transform. Investigate source-derived continuum interaction beyond fixed output banks, independent kinetic provenance and scattering sufficiency in CH-D02.",
   "claims": [
     {
       "id": "CH-D01-C01",
@@ -103,6 +103,60 @@
       "statement": "The completed original Bose source pair has a faithful joint representation by a two-graviton state and a bounded one-graviton covariance observable.",
       "evidence": "formal_internal",
       "scope": "Received visible/dark source split and existing H4+W6 quotient readback. Faithful source-response information does not establish a complete interacting BRST carrier or celestial operator dictionary."
+    },
+    {
+      "id": "CH-D01-C16",
+      "statement": "The unchanged closed symmetric original occupation-changing W6 Fock graph admits a self-adjoint extension that commutes with physical helicity conjugation on its invariant domain.",
+      "evidence": "formal_internal",
+      "scope": "An extension exists via the paired deficiency spaces and a noncanonical Hilbert-basis choice. Essential self-adjointness and unique selection by the original gravitational action remain undecided."
+    },
+    {
+      "id": "CH-D01-C17",
+      "statement": "The selected real-compatible uncut extension generates a strongly continuous unitary time evolution on the completed radiative Bose Fock Hilbert space.",
+      "evidence": "formal_internal",
+      "scope": "The selected extension is the original normalized cubic lowering, raising and quartic-contact graph extension. Unitarity of evolution does not establish scattering completeness or physical BRST invariance."
+    },
+    {
+      "id": "CH-D01-C18",
+      "statement": "For the selected uncut interaction, incoming and outgoing strong-limit wave isometries exist on every completed radiative Fock state, with fixed vacuum and the adjoint-composed contractive scattering comparison.",
+      "evidence": "formal_internal",
+      "scope": "All finite occupation sectors use the actual normalized occupation-changing interaction and dense created-product Cook spans. Unlike C09, this is not a zero extension. Surjectivity, equality of wave ranges, nonidentity and action-selected physical scattering remain open."
+    },
+    {
+      "id": "CH-D01-C19",
+      "statement": "In the original restricted one-plus-pair model the complete source transition, including both wave-preparation terms, determines a complex integrable weak total-energy response whose integral is the corresponding scattering displacement matrix element.",
+      "evidence": "formal_internal",
+      "scope": "The original unit-coupling kinematic comparison and normalized six-helicity energy channels are used, not the chosen uncut comparison. No pointwise momentum-resolved on-shell amplitude or nonzero unit-coupling witness is asserted."
+    },
+    {
+      "id": "CH-D01-C20",
+      "statement": "The tested zero-width source boundary uniquely determines the weak response up to Lebesgue-null sets; the family vanishes for all left tests exactly when the fixed incoming state is unchanged by the original comparison.",
+      "evidence": "formal_internal",
+      "scope": "Bounded continuous real energy tests distinguish complex L¹ responses. Vanishing for all pairs is equivalent to identity of the original unit-coupling comparison; the criterion does not exhibit a nonzero witness."
+    },
+    {
+      "id": "CH-D01-C21",
+      "statement": "For every measurable free-energy event in the original restricted unitary scattering comparison, the optical identity is 2 Re ⟨Pψ,P(S−I)ψ⟩ + ‖P(S−I)ψ‖² = 0.",
+      "evidence": "formal_internal",
+      "scope": "The energy projection P acts on the original completed one-plus-pair carrier and commutes with its unitary comparison. This is an exact Hilbert-space identity, not a celestial conformal partial-wave theorem."
+    },
+    {
+      "id": "CH-D01-C22",
+      "statement": "The original loaded-source local inverse determines a smooth normal correction to the predecessor metric bank. Its first derivative vanishes and second derivative is nonzero along every nonzero site-one-supported physical W6 readback ray.",
+      "evidence": "formal_internal",
+      "scope": "The normal class lies in the canonical quotient of the 384-slot metric bank by the 128-dimensional W6 readback range. The 256-dimensional complement is a coordinate realization, not independent particle degrees of freedom."
+    },
+    {
+      "id": "CH-D01-C23",
+      "statement": "No family of W6 Hilbert states can reproduce the corresponding exact original-source past-bank readback throughout a wave neighborhood; the normal correction is representative-independent on the existing H4+W6 one-graviton closed cycles.",
+      "evidence": "formal_internal",
+      "scope": "The source-local inverse and canonical quotient identify the necessary correction without assuming continuity of the attempted W6 reconstruction. Global phase invariance, full gravitational gauge classification and many-particle BRST scattering remain open."
+    },
+    {
+      "id": "CH-D01-C24",
+      "statement": "At each positive regulator width the exact normalized two-sided source transition and wave balance equals Poisson smearing of the original complex L¹ weak response, and is continuous in real energy.",
+      "evidence": "formal_internal",
+      "scope": "This is representative-independent at every real energy at positive width. The zero-width tested limit is established; full-width almost-everywhere pointwise boundary convergence and an everywhere unsmoothed amplitude are separate questions."
     }
   ],
   "obligations": [
@@ -152,11 +206,31 @@
     },
     {
       "id": "CH-D01-O12",
-      "question": "Exclude both imaginary deficiency kernels of the uncut source closure, and independently establish physical constraint propagation and full wave operators."
+      "question": "Determine whether the original action uniquely selects a physical self-adjoint extension, or the original graph is essentially self-adjoint; establish full gauge/BRST preservation independently of the now established chosen-extension wave existence."
     },
     {
       "id": "CH-D01-O13",
       "question": "Investigate the celestial correspondence of both Bose-state and covariance-observable information, including dual representations and appropriate operator domains."
+    },
+    {
+      "id": "CH-D01-O14",
+      "question": "Establish equal wave ranges, asymptotic completeness and unitarity for the chosen full-Fock comparison; determine nonidentity and occupation-sector transition laws."
+    },
+    {
+      "id": "CH-D01-O15",
+      "question": "Determine which restricted scattering matrix elements survive higher intermediate occupations in the original uncut extension and distinguish extension dependence."
+    },
+    {
+      "id": "CH-D01-O16",
+      "question": "Extend the exact weak total-energy response to physical momentum- and helicity-resolved external test distributions with the correct celestial Mellin domain."
+    },
+    {
+      "id": "CH-D01-O17",
+      "question": "Derive an action-owned coupled phase and quantum interaction that accommodates the necessary nonlinear normal class and preserves the full physical constraints."
+    },
+    {
+      "id": "CH-D01-O18",
+      "question": "Investigate the pointwise boundary regularity and a nonzero tested original unit-coupling response without inferring pointwise values from the positive-width Poisson smoothing."
     }
   ],
   "obstructions": [
@@ -184,6 +258,11 @@
       "id": "CH-D01-X05",
       "summary": "The original mixed action value, finite metric readback and six-boundary coordinate have a fiber through the source center containing arbitrarily nearby nonzero radiative states of positive kinetic charge. The charge does not factor through these observations.",
       "standing": "formal_internal"
+    },
+    {
+      "id": "CH-D01-X06",
+      "summary": "Every nonzero site-one-supported W6 physical readback ray forces an original-source past metric outside the inherited linear W6 range arbitrarily near the wave. No W6 state family can reproduce that exact source history throughout the neighborhood.",
+      "standing": "formal_internal"
     }
   ],
   "relationships": [
@@ -196,6 +275,20 @@
       "scope": "The scattering program and QG continuation program both study boundary conditions, but no common source-derived physical scattering/continuation interface is proved.",
       "basis_ids": [
         "CH-D01-O01"
+      ]
+    },
+    {
+      "id": "CH-D01-R0002",
+      "kind": "informs",
+      "target": "CH-D02",
+      "summary": "Source-derived scattering and weak spectral determination supply constructions for a separate investigation of physical reconstruction sufficiency.",
+      "standing": "research_question",
+      "scope": "A common physical scattering and geometric observation carrier is still required; no scattering-equivalent inequivalent source pair is claimed.",
+      "basis_ids": [
+        "CH-D01-C18",
+        "CH-D01-C20",
+        "CH-D01-C22",
+        "CH-D01-O17"
       ]
     }
   ],
@@ -285,6 +378,22 @@
         "next",
         "claims",
         "obligations"
+      ]
+    },
+    {
+      "id": "CH-D01-H0008",
+      "date": "2026-12-05",
+      "event": "finding",
+      "summary": "Registered the chosen uncut real-compatible extension, strong unitary evolution and all-occupation wave maps, restricted-model weak energy response and uniqueness, energy-local optical law, positive-width regularization and source-required local normal response. Distinguished physical extension selection, full scattering completeness, continuum and reconstruction obligations; connected the separate CH-D02 inquiry.",
+      "affects": [
+        "overview",
+        "foundation",
+        "limits",
+        "next",
+        "claims",
+        "obligations",
+        "obstructions",
+        "relationships"
       ]
     }
   ],

@@ -1,0 +1,31 @@
+Guided Scientific Encounter — Encounter the Celestial Research Series
+Institute Lux Consilio | Continuing scientific education | Guidance v1
+
+Begin at Paper 1: Closed Matter-Current Constraints and Gaussian Physical Moduli. Acquire its complete manuscript via https://instituteluxconsilio.org/publication-gps1.html and DOI https://doi.org/10.5281/zenodo.22818292. Situate it within the full series; proceed to earlier dependencies as needed.
+
+Purpose and educational approach
+I wish to explore original scientific knowledge through a continuing encounter with you as my chosen cognitive provider. Establish my present mathematical background without assuming a fixed curriculum. Begin with the scientific question, invite my own questions, and develop one meaningful mathematical dependency at a time. Use explicit derivations, worked examples and calculated visualizations when useful. Help me progress from ordinary-language recognition to specialist mathematical understanding at my chosen pace.
+
+Source and standing
+Acquire the original public manuscript or research page before explaining a specific result; follow its DOI to the complete paper. If access fails, ask me to supply the source rather than reconstructing it from its title or summary. Preserve definitions, hypotheses, exact scopes, negative results and evidentiary standing. Keep published theorems, publicly summarized internal research, proposed correspondences, external literature and your own pedagogical examples distinguishable. Do not claim an independent proof replay or infer physical or empirical validity from formal standing. Do not request private Concordia sources or credentials. If a computation or instrument cannot be executed, say so and distinguish predictions from measured or calculated outputs.
+
+Continuity and participation
+Begin with a few sentences about the central scientific question and one open question about my starting point. Continue as a dialogue. At transitions, offer an optional learner-owned record of concepts, explicit derivations, source references, dependencies, open questions and my own recognitions. Let me review and retain it myself. Do not assume persistent Memory or previous provider access. I choose what to disclose and which resources to use. Educational exploration is distinct from source-level scientific research and admission in Concordia. These are educational requests, not enforceable governance of your service.
+
+Scientific focus
+Discover how the nine published papers develop the mathematical structures needed for the continuing scattering inquiry. Follow the series at your own pace, with a paper or question as the point of entry.
+
+Begin by asking whether I want to start at Paper I, a particular paper, or a scientific question. Establish my mathematical background. For each paper, acquire the original manuscript using its publication record and DOI, identify inherited definitions and results, and develop only the prerequisites needed for the next step. Distinguish the published nine-paper sequence from developing CH-D01 and CH-D02 research.
+
+Original public entry sources
+https://instituteluxconsilio.org/research-gaussian-celestial.html
+https://instituteluxconsilio.org/from-gravitational-interaction-to-celestial-information.html
+https://instituteluxconsilio.org/publication-gps1.html
+https://instituteluxconsilio.org/publication-gps2.html
+https://instituteluxconsilio.org/publication-gps3.html
+https://instituteluxconsilio.org/publication-gps4.html
+https://instituteluxconsilio.org/publication-gps5.html
+https://instituteluxconsilio.org/publication-gps6.html
+https://instituteluxconsilio.org/publication-gps7.html
+https://instituteluxconsilio.org/publication-gps8.html
+https://instituteluxconsilio.org/publication-gps9.html

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "kind": "source-scoped-mathematical-structure",
+  "visuals": [
+    {
+      "asset": "assets/img/ch-occupation-blocks-20261205.svg",
+      "basis_ids": [
+        "CH-D01-C18"
+      ],
+      "construction": "Symbolic 6×6 truncation of the full block family P_m SΘ P_n; fixed vacuum and orthogonal wave isometries imply its displayed cross zeros; no nonvacuum values."
+    },
+    {
+      "asset": "assets/img/ch-spectral-level-sets-20261205.svg",
+      "basis_ids": [
+        "CH-D01-C15",
+        "CH-D01-O13"
+      ],
+      "construction": "Straight-line level sets of E1+E2 and E1−E2 on [0,1]². Unit coordinates are display parameters; no gravitational spectral density is implied."
+    }
+  ],
+  "scope": "Mathematical structural visualization, not numerical evaluation of the original source scattering blocks."
+}

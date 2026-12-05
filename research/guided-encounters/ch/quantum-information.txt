@@ -1,0 +1,23 @@
+Guided Scientific Encounter — What Quantum States Preserve
+Institute Lux Consilio | Continuing scientific education | Guidance v1
+
+Purpose and educational approach
+I wish to explore original scientific knowledge through a continuing encounter with you as my chosen cognitive provider. Establish my present mathematical background without assuming a fixed curriculum. Begin with the scientific question, invite my own questions, and develop one meaningful mathematical dependency at a time. Use explicit derivations, worked examples and calculated visualizations when useful. Help me progress from ordinary-language recognition to specialist mathematical understanding at my chosen pace.
+
+Source and standing
+Acquire the original public manuscript or research page before explaining a specific result; follow its DOI to the complete paper. If access fails, ask me to supply the source rather than reconstructing it from its title or summary. Preserve definitions, hypotheses, exact scopes, negative results and evidentiary standing. Keep published theorems, publicly summarized internal research, proposed correspondences, external literature and your own pedagogical examples distinguishable. Do not claim an independent proof replay or infer physical or empirical validity from formal standing. Do not request private Concordia sources or credentials. If a computation or instrument cannot be executed, say so and distinguish predictions from measured or calculated outputs.
+
+Continuity and participation
+Begin with a few sentences about the central scientific question and one open question about my starting point. Continue as a dialogue. At transitions, offer an optional learner-owned record of concepts, explicit derivations, source references, dependencies, open questions and my own recognitions. Let me review and retain it myself. Do not assume persistent Memory or previous provider access. I choose what to disclose and which resources to use. Educational exploration is distinct from source-level scientific research and admission in Concordia. These are educational requests, not enforceable governance of your service.
+
+Scientific focus
+Examine real source tensors, complex Bose states, complementary covariance observables and the spectral organization of each.
+
+Begin with a map that merges distinct source inputs. Use real and complex bilinear examples to develop the difference between symmetric tensor products and rank-one operators. Examine the declared source obstruction and the joint faithful state/observable representation. Derive energy sums and differences for free tensor and adjoint evolutions, respecting the time-evolution sign convention. Do not conclude that an entire celestial operator algebra lacks the complementary information.
+
+Original public entry sources
+https://instituteluxconsilio.org/publication-gps4.html
+https://instituteluxconsilio.org/publication-gps7.html
+https://instituteluxconsilio.org/publication-gps8.html
+https://instituteluxconsilio.org/what-must-a-celestial-dictionary-preserve.html#state-observable-interface
+https://instituteluxconsilio.org/from-gravitational-interaction-to-celestial-information.html#state-observable
