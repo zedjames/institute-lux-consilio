@@ -488,8 +488,8 @@ assert.ok(fs.readFileSync("sitemap.xml","utf8").includes('<loc>https://institute
 const researchPage=fs.readFileSync("research.html","utf8");
 assert.ok(researchPage.includes("<!-- ILC_QUESTION_INDEX_START -->\n"+questionCards(data)+"\n<!-- ILC_QUESTION_INDEX_END -->"),"Research questions must be present in static HTML");
 const directions=loadDirections(process.cwd(),data);
-assert.equal(directions.length,6,"RDA-01 register must include the five original public summaries and CPC");
-assert.deepStrictEqual(directions.map(d=>d.id),["QG-D01","QG-D02","KIN-D01","EPC-D01","CH-D01","CPC-D01"],
+assert.equal(directions.length,7,"RDA-01 register includes CH reconstruction");
+assert.deepStrictEqual(directions.map(d=>d.id),["QG-D01","QG-D02","KIN-D01","EPC-D01","CH-D01","CPC-D01","CH-D02"],
  "Stable identity and editorial priority of registered directions changed");
 assert.ok(researchPage.includes(renderDirectionsSection(directions,data)),
  "Research Atlas section must be identical to generated canonical direction records");
@@ -522,9 +522,9 @@ assert.ok(epcDirectionsMarkup.includes("<!-- ILC_EPC_DIRECTIONS_START -->\n"+
 // RDA-06: Qualified CH scientific progress is visible through a native
 // evidence disclosure without changing CH's scientific identity or paper standing.
 const chDirection=directions.find(d=>d.id==="CH-D01");
-assert.ok(chDirection&&chDirection.claims.length===15&&chDirection.obligations.length===13&&
- chDirection.obstructions.length===5,"CH scattering source record missing qualified new results and obligations");
-assert.ok(chDirection.claims.filter(c=>c.evidence==="formal_internal").length===14&&
+assert.ok(chDirection&&chDirection.claims.length===25&&chDirection.obligations.length===17&&
+ chDirection.obstructions.length===7,"CH scattering source record missing qualified new results and obligations");
+assert.ok(chDirection.claims.filter(c=>c.evidence==="formal_internal").length===24&&
  chDirection.claims.some(c=>c.id==="CH-D01-C05"&&c.evidence==="published"&&c.publication_id==="gps9")&&
  chDirection.publication_status==="unpublished_direction",
  "Published geometric Paper IX must support CH while separate kinematic scattering remains internal research");
@@ -541,7 +541,7 @@ assert.ok(chProgram.includes("original unit-coupling claim open")&&
  chProgram.includes("does not establish a physical S-matrix"),
  "CH limits must separate the published geometric Paper IX from internal physical-scattering obligations");
 const relations=enumerateResearchConnections(directions);
-assert.equal(relations.length,4,"Initial RDA-03 source-backed relation count changed");
+assert.equal(relations.length,7,"Qualified RDA-03 relation count changed");
 assert.ok(relations.every(({edge})=>edge.standing==="research_question"),
  "Pilot research connections must not be described as established formal bridges");
 for(const {source,target,edge} of relations){

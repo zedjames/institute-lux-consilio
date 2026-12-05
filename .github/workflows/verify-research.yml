@@ -50,6 +50,8 @@ jobs:
       - run: node scripts/verify-site.mjs
       - run: node --check assets/js/guided-encounter.mjs
       - run: node scripts/build-guided-encounters.mjs --check
+      - run: node --check assets/js/ch-guided-encounters.mjs
+      - run: node tests/test_ch_guided_encounters.mjs
       - run: node --check assets/js/projection-governance-lesson01.mjs
       - run: node tests/test_projection_governance_lesson01.mjs
       - run: node --check assets/js/projection-governance-lesson02.mjs
@@ -96,6 +98,8 @@ jobs:
           python3 -m playwright install --with-deps chromium
       - name: Verify Guided Cognitive Encounters
         run: python3 tests/test_guided_encounters_browser.py
+      - name: Test CH guided scientific encounters in browser
+        run: python3 tests/test_ch_guided_encounters_browser.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
