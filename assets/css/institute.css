@@ -271,3 +271,6 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(-
 .emerging-card:hover{background:linear-gradient(140deg,#153e55 0%,#285974 100%);text-decoration:none;border-color:#527d95}
 .emerging-card:hover .emerging-card__link{text-decoration:underline;text-underline-offset:4px}
 .emerging-card:focus-visible{outline:3px solid #2b98ca;outline-offset:3px}
+
+/* Statement links must remain readable within the single-column mobile layout. */
+@media(max-width:900px){.statement{grid-template-columns:minmax(0,1fr)}.statement>div{min-width:0}.statement .arrow-link{white-space:normal;overflow-wrap:anywhere}}
