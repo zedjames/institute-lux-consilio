@@ -1,0 +1,22 @@
+{
+  "schema": "ilc-public-stewardship-evidence/v1",
+  "sourceRevision": "f384f4b9987a3c641fba3dff9c53790eb81a8c69",
+  "scope": "Curated exact copies of previously public evidence used by the November 28 stewardship baseline. This is not an archive of the entire development repository.",
+  "files": [
+    {
+      "sourcePath": "research/catalog.json",
+      "archivePath": "support/stewardship/evidence/f384f4b9987a3c641fba3dff9c53790eb81a8c69/research/catalog.json",
+      "gitBlobSha": "ef39a907d366a07ebbc01c51c0d4b5ce0391e9c0"
+    },
+    {
+      "sourcePath": "research/directions/index.json",
+      "archivePath": "support/stewardship/evidence/f384f4b9987a3c641fba3dff9c53790eb81a8c69/research/directions/index.json",
+      "gitBlobSha": "237bf5fbfbbe6bf42d8e017baa2a8b7217a2c7fe"
+    },
+    {
+      "sourcePath": "concordia/inventory/snapshots.json",
+      "archivePath": "support/stewardship/evidence/f384f4b9987a3c641fba3dff9c53790eb81a8c69/concordia/inventory/snapshots.json",
+      "gitBlobSha": "5916e3101dd89d0dae20cd4bea4240c13e2d265c"
+    }
+  ]
+}
