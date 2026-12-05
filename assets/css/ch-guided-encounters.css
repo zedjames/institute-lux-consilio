@@ -1,0 +1,1 @@
+.gse-choices:not([hidden]){display:grid;grid-template-columns:minmax(0,1fr);gap:6px;margin:14px 0}.gse-choices label{font-size:13px;font-weight:600;color:var(--blue-deep)}.gse-choices select{max-width:100%;width:100%;min-width:0;padding:9px;font:inherit;font-size:14px;border:1px solid #9eb1bd;background:white;color:var(--ink);border-radius:2px}.gse-choices[hidden]{display:none}
