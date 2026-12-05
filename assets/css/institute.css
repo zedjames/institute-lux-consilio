@@ -273,4 +273,9 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(-
 .emerging-card:focus-visible{outline:3px solid #2b98ca;outline-offset:3px}
 
 /* Statement links must remain readable within the single-column mobile layout. */
-@media(max-width:900px){.statement{grid-template-columns:minmax(0,1fr)}.statement>div{min-width:0}.statement .arrow-link{white-space:normal;overflow-wrap:anywhere}}
+@media(max-width:900px){
+ .statement,.layout-2,.essay__grid,.program-layout,.research-split{grid-template-columns:minmax(0,1fr)}
+ .statement>*,.layout-2>*,.essay__grid>*,.program-layout>*,.research-split>*{min-width:0}
+ .arrow-link{white-space:normal;overflow-wrap:anywhere}
+ .prose,.essay__main,.program-main{overflow-wrap:anywhere}
+}
