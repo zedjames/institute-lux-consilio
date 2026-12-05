@@ -3,6 +3,11 @@ on:
   push:
     branches: [main]
   pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
 jobs:
   verify:
     runs-on: ubuntu-latest
@@ -301,3 +306,64 @@ jobs:
           if-no-files-found: ignore
       - run: python3 scripts/verify_health_zh.py
       - run: python3 -m unittest discover -s tests -p "test_zenodo_sync_*.py"
+  stage-public:
+    name: Stage exact approved public Pages artifact
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify staging contract
+        run: python3 -m unittest discover -s tests -p 'test_stage_public_site.py'
+      - name: Stage only the exact admitted public files
+        run: |
+          python3 scripts/stage_public_site.py --approved deployment/public-pages-paths.json \
+            --output /tmp/ilc-pages --report /tmp/ilc-public-audit/report.json
+      - name: Save reviewed build inventory
+        uses: actions/upload-artifact@v4
+        with:
+          name: approved-public-pages-inventory
+          path: /tmp/ilc-public-audit/report.json
+          if-no-files-found: error
+          retention-days: 7
+      - name: Upload public Pages artifact
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && vars.ILC_CONTROLLED_PAGES_ENABLED == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: /tmp/ilc-pages
+
+  deploy-public:
+    name: Deploy validated public website
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && vars.ILC_CONTROLLED_PAGES_ENABLED == 'true'
+    needs: [verify, stage-public]
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency:
+      group: ilc-controlled-pages-deployment
+      cancel-in-progress: false
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Reject superseded source revisions
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SOURCE_REPO: ${{ github.repository }}
+          SOURCE_SHA: ${{ github.sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          current="$(gh api "repos/$SOURCE_REPO/git/ref/heads/main" --jq '.object.sha')"
+          test "$current" = "$SOURCE_SHA" || { echo "A newer main revision supersedes this build"; exit 1; }
+      - name: Configure existing Pages site
+        uses: actions/configure-pages@v5
+      - name: Deploy the staged public artifact
+        id: deployment
+        uses: actions/deploy-pages@v4
