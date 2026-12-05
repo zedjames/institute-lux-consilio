@@ -1,0 +1,104 @@
+name: Bootstrap approved public distribution archives
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ilc-series-release-latest
+  cancel-in-progress: false
+
+jobs:
+  seed:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Rebuild approved published archives from verified Zenodo records
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 scripts/build_series_downloads.py --output /tmp/ilc-public-bootstrap
+          python3 scripts/build_health_zh_zip.py --output /tmp/ilc-public-bootstrap
+      - name: Check exact release allowlist, PDF checksums and edition correspondence
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import hashlib, json, zipfile
+          from pathlib import Path
+          root = Path('/tmp/ilc-public-bootstrap')
+          index = json.loads((root / 'series-index.json').read_text())
+          expected = {
+              'health': 'ilc-health-formally-defined-latest.zip',
+              'kinetic': 'ilc-kinetic-organization-biological-function-latest.zip',
+              'rmmo': 'ilc-rmmo-latest.zip',
+              'celestial': 'ilc-gaussian-latest.zip',
+              'qg': 'ilc-schwarzschild-qg-latest.zip',
+              'ns': 'ilc-navier-stokes-latest.zip',
+          }
+          chinese = 'ilc-health-formally-defined-zh-latest.zip'
+          assert {k: v['filename'] for k,v in index['series'].items()} == expected
+          assert {p.name for p in root.iterdir()} == set(expected.values()) | {chinese, 'series-index.json'}
+          def verify(path, expected_dois, doi_key, expected_hashes):
+              with zipfile.ZipFile(path) as z:
+                  assert z.testzip() is None
+                  m = json.loads(z.read('manifest.json'))
+                  papers = m['papers']
+                  assert [p[doi_key] for p in papers] == expected_dois
+                  names = [p['filename'] for p in papers]
+                  assert len(set(names)) == len(names)
+                  assert sorted(z.namelist()) == sorted(names + ['README.txt','manifest.json'])
+                  for p, pin in zip(papers, expected_hashes):
+                      raw = z.read(p['filename'])
+                      assert raw.startswith(b'%PDF-')
+                      assert hashlib.sha256(raw).hexdigest() == p['sha256']
+                      assert not pin or pin == p['sha256']
+                  print('Verified', path.name, len(papers), 'published PDFs')
+          for program, info in index['series'].items():
+              verify(root / expected[program], [p['doi'] for p in info['papers']], 'doi',
+                     [p['pdfSha256'] for p in info['papers']])
+          records = json.loads(Path('research/health-zh-editions.json').read_text())['records']
+          verify(root / chinese, [p['chineseDoi'] for p in records], 'chineseVersionDoi',
+                 [p['pdfSha256'] for p in records])
+          PY
+      - name: Seed only the approved public release assets
+        env:
+          GH_TOKEN: ${{ secrets.ILC_PUBLIC_RELEASES_TOKEN }}
+          GH_REPO: zedjames/ilc-public-releases
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -n "$GH_TOKEN" || { echo "Missing ILC_PUBLIC_RELEASES_TOKEN"; exit 1; }
+          test "$(gh repo view --json visibility --jq .visibility)" = PUBLIC
+          if ! gh release view series-latest >/dev/null 2>&1; then
+            gh release create series-latest --target main \
+              --title "ILC research series — verified latest published editions" \
+              --notes "Approved public paper archives with individual DOIs and SHA-256 manifests. See https://instituteluxconsilio.org/research.html."
+          fi
+          cd /tmp/ilc-public-bootstrap
+          gh release upload series-latest \
+            ilc-health-formally-defined-latest.zip \
+            ilc-kinetic-organization-biological-function-latest.zip \
+            ilc-rmmo-latest.zip ilc-gaussian-latest.zip \
+            ilc-schwarzschild-qg-latest.zip ilc-navier-stokes-latest.zip \
+            ilc-health-formally-defined-zh-latest.zip --clobber
+          gh release upload series-latest series-index.json --clobber
+      - name: Verify anonymous public downloads byte for byte
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/ilc-public-readback
+          for asset in /tmp/ilc-public-bootstrap/*; do
+            name="$(basename "$asset")"
+            curl --fail --silent --show-error --location --retry 4 --retry-all-errors \
+              "https://github.com/zedjames/ilc-public-releases/releases/download/series-latest/$name" \
+              -o "/tmp/ilc-public-readback/$name"
+            cmp "$asset" "/tmp/ilc-public-readback/$name"
+            echo "Anonymous byte-exact download verified: $name"
+          done
