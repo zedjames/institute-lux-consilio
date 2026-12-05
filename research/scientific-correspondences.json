@@ -51,7 +51,7 @@
     },
     {
       "id": "CH-EXT-04",
-      "date": "2026-12-03",
+      "date": "2026-12-05",
       "direction_id": "CH-D01",
       "topic": "Multiparticle celestial OPE and correlation functions",
       "references": [
@@ -61,28 +61,30 @@
       ],
       "basis_ids": [
         "CH-D01-C15",
+        "CH-D01-C18",
         "CH-D01-O13"
       ],
       "standing": "prospective_interface",
-      "interface": "Faithful Bose-state and covariance-observable source representation",
-      "next": "Derive both celestial transformations and test recoverability from the operator algebra or correlators."
+      "interface": "Joint Bose-state/covariance source information and occupation-changing full-Fock wave construction for the chosen extension.",
+      "next": "Derive both celestial transformations and test recoverability from composite operators and correlators."
     },
     {
       "id": "CH-EXT-05",
-      "date": "2026-12-03",
+      "date": "2026-12-05",
       "direction_id": "CH-D01",
       "topic": "Celestial bootstrap",
       "references": [
         "https://doi.org/10.1103/PhysRevD.111.025017"
       ],
       "basis_ids": [
-        "CH-D01-C13",
-        "CH-D01-C14",
-        "CH-D01-O12"
+        "CH-D01-C18",
+        "CH-D01-C21",
+        "CH-D01-O14",
+        "CH-D01-O17"
       ],
       "standing": "active_inquiry",
-      "interface": "Uncut generator and deficiency equations",
-      "next": "Establish physical wave operators and scattering unitarity before testing partial-wave identities."
+      "interface": "Exact original restricted energy-local optical identity; chosen-extension full-Fock wave existence.",
+      "next": "Establish full comparison unitarity and transport the relevant optical identities to conformal partial waves."
     },
     {
       "id": "CH-EXT-06",
@@ -119,7 +121,7 @@
     },
     {
       "id": "CH-EXT-08",
-      "date": "2026-12-03",
+      "date": "2026-12-05",
       "direction_id": "CH-D01",
       "topic": "Celestial topology and convergence",
       "references": [
@@ -128,11 +130,30 @@
       ],
       "basis_ids": [
         "CH-D01-X04",
-        "CH-D01-O10"
+        "CH-D01-C19",
+        "CH-D01-C24",
+        "CH-D01-O17"
       ],
       "standing": "prospective_interface",
-      "interface": "Fixed-bank obstruction and proposed compactness extension; earlier strict interaction topology",
-      "next": "Compare test spaces and regular-amplitude prescription under source-specific convergence hypotheses."
+      "interface": "Strict interaction topology, weak spectral determination and positive-width regularization; fixed-bank convergence obstruction.",
+      "next": "Develop external-energy test spaces and the distributional Mellin correspondence with actual source hypotheses."
+    },
+    {
+      "id": "CH-EXT-09",
+      "date": "2026-12-05",
+      "direction_id": "CH-D02",
+      "topic": "Correlation-function and physical geometry reconstruction",
+      "references": [
+        "https://doi.org/10.1103/PhysRevLett.133.241601"
+      ],
+      "basis_ids": [
+        "CH-D02-O04",
+        "CH-D02-O06",
+        "CH-D02-O08"
+      ],
+      "standing": "research_question",
+      "interface": "Test whether the nonlinear source geometry descends through scattering information or requires additional correlation-function observables.",
+      "next": "Classify physical fibers on a common carrier and compare the information retained by alternative dictionaries."
     }
   ]
 }
