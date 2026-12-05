@@ -25,7 +25,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: ilc-series-release-latest
@@ -38,6 +38,8 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - name: Check Python archive generator and deterministic series index
         run: |
           python3 -m py_compile scripts/build_series_downloads.py
@@ -64,18 +66,22 @@ jobs:
           PY
 
   publish:
-    if: github.event_name != 'pull_request'
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 55
-    env:
-      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      GH_REPO: ${{ github.repository }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - name: Prepare permanent release container and prior edition index
+        env:
+          GH_TOKEN: ${{ secrets.ILC_PUBLIC_RELEASES_TOKEN }}
+          GH_REPO: zedjames/ilc-public-releases
         shell: bash
         run: |
           set -euo pipefail
+          test -n "$GH_TOKEN" || { echo "Missing ILC_PUBLIC_RELEASES_TOKEN"; exit 1; }
+          test "$(gh repo view --json visibility --jq .visibility)" = PUBLIC
           if ! gh release view series-latest >/dev/null 2>&1; then
             gh release create series-latest --target main \
               --title "ILC research series — complete latest published editions" \
@@ -92,10 +98,51 @@ jobs:
             --output /tmp/ilc-series-out \
             --previous-index /tmp/ilc-series-previous/series-index.json \
             --available-assets /tmp/ilc-series-previous/available-assets.txt
-      - name: Publish ZIP assets and index under stable download URLs
+      - name: Verify approved archive filenames before publication
         shell: bash
         run: |
           set -euo pipefail
+          python3 - <<'PY'
+          import json, zipfile, hashlib
+          from pathlib import Path
+          root = Path('/tmp/ilc-series-out')
+          idx = json.loads((root / 'series-index.json').read_text())
+          expected = {
+              'health': 'ilc-health-formally-defined-latest.zip',
+              'kinetic': 'ilc-kinetic-organization-biological-function-latest.zip',
+              'rmmo': 'ilc-rmmo-latest.zip',
+              'celestial': 'ilc-gaussian-latest.zip',
+              'qg': 'ilc-schwarzschild-qg-latest.zip',
+              'ns': 'ilc-navier-stokes-latest.zip',
+          }
+          assert {k:v['filename'] for k,v in idx['series'].items()} == expected
+          assert all(p.is_file() and not p.is_symlink() and p.name in set(expected.values()) | {'series-index.json'} for p in root.iterdir())
+          for info in idx['series'].values():
+              path = root / info['filename']
+              if not path.exists():
+                  continue
+              with zipfile.ZipFile(path) as z:
+                  assert z.testzip() is None
+                  papers = json.loads(z.read('manifest.json'))['papers']
+                  assert [p['doi'] for p in papers] == [p['doi'] for p in info['papers']]
+                  names = [p['filename'] for p in papers]
+                  assert len(set(names)) == len(names)
+                  assert sorted(z.namelist()) == sorted(names + ['README.txt', 'manifest.json'])
+                  for p, pin in zip(papers, info['papers']):
+                      raw = z.read(p['filename'])
+                      assert raw.startswith(b'%PDF-')
+                      assert hashlib.sha256(raw).hexdigest() == p['sha256']
+                      assert not pin['pdfSha256'] or pin['pdfSha256'] == p['sha256']
+          PY
+      - name: Publish changed ZIP assets to the public distribution repository
+        env:
+          GH_TOKEN: ${{ secrets.ILC_PUBLIC_RELEASES_TOKEN }}
+          GH_REPO: zedjames/ilc-public-releases
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -n "$GH_TOKEN" || { echo "Missing ILC_PUBLIC_RELEASES_TOKEN"; exit 1; }
+          test "$(gh repo view --json visibility --jq .visibility)" = PUBLIC
           shopt -s nullglob
           archives=(/tmp/ilc-series-out/*.zip)
           if (( ${#archives[@]} > 0 )); then
@@ -103,7 +150,54 @@ jobs:
           else
             echo "All series ZIPs already match current verified publication editions."
           fi
-          # Upload this last: only advertise the new release state when all
-          # changed series archives are successfully published.
+      - name: Verify anonymous public ZIPs before advancing the index
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/ilc-public-readback
+          for name in ilc-health-formally-defined-latest.zip ilc-kinetic-organization-biological-function-latest.zip ilc-rmmo-latest.zip ilc-gaussian-latest.zip ilc-schwarzschild-qg-latest.zip ilc-navier-stokes-latest.zip; do
+            curl --fail --silent --show-error --location --retry 4 --retry-all-errors \
+              "https://github.com/zedjames/ilc-public-releases/releases/download/series-latest/$name" -o "/tmp/ilc-public-readback/$name"
+            if test -f "/tmp/ilc-series-out/$name"; then
+              cmp "/tmp/ilc-series-out/$name" "/tmp/ilc-public-readback/$name"
+            fi
+            echo "Anonymous download verified: $name"
+          done
+          python3 - <<'PY'
+          import hashlib, json, zipfile
+          from pathlib import Path
+          idx = json.loads(Path('/tmp/ilc-series-out/series-index.json').read_text())
+          for info in idx['series'].values():
+              path = Path('/tmp/ilc-public-readback') / info['filename']
+              with zipfile.ZipFile(path) as z:
+                  assert z.testzip() is None
+                  papers = json.loads(z.read('manifest.json'))['papers']
+                  assert [p['doi'] for p in papers] == [p['doi'] for p in info['papers']]
+                  names = [p['filename'] for p in papers]
+                  assert len(set(names)) == len(names)
+                  assert sorted(z.namelist()) == sorted(names + ['README.txt', 'manifest.json'])
+                  for p, pin in zip(papers, info['papers']):
+                      raw = z.read(p['filename'])
+                      assert raw.startswith(b'%PDF-')
+                      assert hashlib.sha256(raw).hexdigest() == p['sha256']
+                      assert not pin['pdfSha256'] or pin['pdfSha256'] == p['sha256']
+                  print('Public archive verified against catalog:', path.name)
+          PY
+      - name: Publish the verified series index last
+        env:
+          GH_TOKEN: ${{ secrets.ILC_PUBLIC_RELEASES_TOKEN }}
+          GH_REPO: zedjames/ilc-public-releases
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -n "$GH_TOKEN" || { echo "Missing ILC_PUBLIC_RELEASES_TOKEN"; exit 1; }
+          test "$(gh repo view --json visibility --jq .visibility)" = PUBLIC
           gh release upload series-latest /tmp/ilc-series-out/series-index.json --clobber
-          echo "Complete series ZIPs available from the stable series-latest release."
+      - name: Verify anonymous index byte-exact readback
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl --fail --silent --show-error --location --retry 4 --retry-all-errors \
+            "https://github.com/zedjames/ilc-public-releases/releases/download/series-latest/series-index.json" -o /tmp/ilc-public-readback/series-index.json
+          cmp /tmp/ilc-series-out/series-index.json /tmp/ilc-public-readback/series-index.json
+          echo "Complete series ZIPs and index available from the public distribution repository."
