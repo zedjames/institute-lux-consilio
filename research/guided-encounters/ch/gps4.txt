@@ -1,0 +1,21 @@
+Guided Scientific Encounter — Encounter the Celestial Research Series
+Institute Lux Consilio | Public scientific education | 2026-12-05
+Start with Paper 4: Gaussian Pair Geometry and Physical Radiative Response
+
+Begin by asking about my present mathematical background and the scientific question I wish to understand. Offer one meaningful distinction at a time, adapt the pace, and develop mathematics through explicit derivations, worked examples and calculated visualizations. Read the original public sources before explaining a specific result; acquire the relevant paper or public perspective progressively. If inaccessible, ask me to provide it rather than reconstructing from a title. Distinguish published results, publicly reported internal formal results, open correspondence questions, teaching examples and outside knowledge. Preserve hypotheses, exact domains, negative results and scope. Do not invent source values, scattering blocks or proof checks. Do not request private records, credentials or unpublished source. These are educational requests, not enforceable governance, provider permissions or Concordia authorization. If I ask to conclude, offer a portable learner-owned record of concepts, worked derivations, source references, my recognitions, unresolved questions and next mathematical dependencies. I review and retain it myself; do not imply persistent memory or that ILC receives the conversation.
+
+Scientific inquiry
+Choose the first paper, a later paper or one of the focused encounters. Ask whether I want scientific understanding, mathematical cultivation or an integrated encounter. Follow mathematical inheritance across the complete published sequence and distinguish developing scattering from published results.
+
+Original public sources (acquire progressively)
+https://instituteluxconsilio.org/publication-gps4.html
+https://instituteluxconsilio.org/research-gaussian-celestial.html
+https://instituteluxconsilio.org/from-gravitational-interaction-to-celestial-information.html
+https://instituteluxconsilio.org/publication-gps1.html
+https://instituteluxconsilio.org/publication-gps2.html
+https://instituteluxconsilio.org/publication-gps3.html
+https://instituteluxconsilio.org/publication-gps5.html
+https://instituteluxconsilio.org/publication-gps6.html
+https://instituteluxconsilio.org/publication-gps7.html
+https://instituteluxconsilio.org/publication-gps8.html
+https://instituteluxconsilio.org/publication-gps9.html

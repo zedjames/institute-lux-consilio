@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "series": "Gaussian Physical States & Celestial Representation",
+  "date": "2026-12-05",
+  "policy": "Optional provider-neutral public education. No provider is invoked and no learner data is collected by the encounter feature. Original research and governed source examination remain separate.",
+  "common": "Begin by asking about my present mathematical background and the scientific question I wish to understand. Offer one meaningful distinction at a time, adapt the pace, and develop mathematics through explicit derivations, worked examples and calculated visualizations. Read the original public sources before explaining a specific result; acquire the relevant paper or public perspective progressively. If inaccessible, ask me to provide it rather than reconstructing from a title. Distinguish published results, publicly reported internal formal results, open correspondence questions, teaching examples and outside knowledge. Preserve hypotheses, exact domains, negative results and scope. Do not invent source values, scattering blocks or proof checks. Do not request private records, credentials or unpublished source. These are educational requests, not enforceable governance, provider permissions or Concordia authorization. If I ask to conclude, offer a portable learner-owned record of concepts, worked derivations, source references, my recognitions, unresolved questions and next mathematical dependencies. I review and retain it myself; do not imply persistent memory or that ILC receives the conversation.",
+  "encounters": [
+    {
+      "id": "GSE-CH-01",
+      "title": "Encounter the Celestial Research Series",
+      "focus": "Choose the first paper, a later paper or one of the focused encounters. Ask whether I want scientific understanding, mathematical cultivation or an integrated encounter. Follow mathematical inheritance across the complete published sequence and distinguish developing scattering from published results.",
+      "sources": [
+        "research-gaussian-celestial.html",
+        "from-gravitational-interaction-to-celestial-information.html",
+        "publication-gps1.html",
+        "publication-gps2.html",
+        "publication-gps3.html",
+        "publication-gps4.html",
+        "publication-gps5.html",
+        "publication-gps6.html",
+        "publication-gps7.html",
+        "publication-gps8.html",
+        "publication-gps9.html"
+      ]
+    },
+    {
+      "id": "GSE-CH-02",
+      "title": "When Gravitational Interaction Becomes Scattering",
+      "focus": "Develop Hilbert and Bose Fock spaces, graph domains, self-adjoint extensions, unitary groups, strong wave limits and occupation-sector comparisons. Compare the original restricted, reduced zero-extension and actual chosen uncut constructions. Use the existing observatory as a declared independent benchmark, not as computed source scattering.",
+      "sources": [
+        "when-gravitational-interaction-becomes-scattering.html",
+        "research-ch-scattering-observatory.html",
+        "from-gravitational-interaction-to-celestial-information.html#quantum-dynamics",
+        "research-gaussian-celestial.html#direction-CH-D01"
+      ]
+    },
+    {
+      "id": "GSE-CH-03",
+      "title": "How Interactions Generate Geometry",
+      "focus": "Work through tangent spaces, symmetric derivatives, quotient normal responses and osculating closure. Derive dim Sym²(R⁶)=21, compare finite-packet dimensions 128,134,155,211 and common-profile 320,326,347,347, and examine the separate local 129-dimensional corner-curve carrier. Distinguish independent controls and generated directions; use the actual Paper IX artwork and its provenance.",
+      "sources": [
+        "publication-gps8.html",
+        "publication-gps9.html",
+        "from-gravitational-interaction-to-celestial-information.html#nonlinear-geometry",
+        "research-gaussian-celestial.html"
+      ]
+    },
+    {
+      "id": "GSE-CH-04",
+      "title": "What Quantum States Preserve",
+      "focus": "Explore the real-to-complex Bose observation, its source-response obstruction, and complementary covariance operators. Derive sum versus difference energy transformation laws; explain why faithful free-state representation and sufficient interacting-source information are separate requirements. Do not claim the full celestial algebra lacks this information.",
+      "sources": [
+        "publication-gps7.html",
+        "publication-gps8.html",
+        "what-must-a-celestial-dictionary-preserve.html#state-observable-interface",
+        "from-gravitational-interaction-to-celestial-information.html#state-and-observable"
+      ]
+    },
+    {
+      "id": "GSE-CH-05",
+      "title": "How Scattering Becomes Accessible Information",
+      "focus": "Develop spectral measures, total-energy packet tests, complex L1 response, two-sided spectral boundaries, Poisson regularization and the energy-local optical identity in the original restricted model. Distinguish tested convergence and almost-everywhere uniqueness from a pointwise on-shell value. Relate the open external-energy and distributional Mellin correspondence to the literature.",
+      "sources": [
+        "from-gravitational-interaction-to-celestial-information.html#spectral-determination",
+        "when-gravitational-interaction-becomes-scattering.html",
+        "research-gaussian-celestial.html#direction-CH-D01",
+        "https://doi.org/10.1007/JHEP07(2024)120"
+      ]
+    },
+    {
+      "id": "GSE-CH-06",
+      "title": "What Must a Celestial Dictionary Preserve?",
+      "focus": "Derive the factorization criterion N=R∘S on attained scattering data exactly when N is constant on S-fibers. Explore teaching examples of observation sufficiency, gauge equivalence, inverse problems and regularity. Compare CH-D02 to Health Paper III and the QG continuation research; do not claim equal complete S-matrices for physically distinct systems have been exhibited.",
+      "sources": [
+        "what-must-a-celestial-dictionary-preserve.html",
+        "from-gravitational-interaction-to-celestial-information.html#physical-reconstruction",
+        "research-gaussian-celestial.html#direction-CH-D02",
+        "publication-hfd3.html",
+        "research-relational-quantum-gravity.html"
+      ]
+    }
+  ],
+  "paper_entries": [
+    {
+      "id": "gps1",
+      "order": 1,
+      "title": "Closed Matter-Current Constraints and Gaussian Physical Moduli",
+      "href": "publication-gps1.html"
+    },
+    {
+      "id": "gps2",
+      "order": 2,
+      "title": "Pair-Generated Completion of Gaussian Physical States",
+      "href": "publication-gps2.html"
+    },
+    {
+      "id": "gps3",
+      "order": 3,
+      "title": "From Pair-Generated Fock Structure to Physical Particle Semantics",
+      "href": "publication-gps3.html"
+    },
+    {
+      "id": "gps4",
+      "order": 4,
+      "title": "Gaussian Pair Geometry and Physical Radiative Response",
+      "href": "publication-gps4.html"
+    },
+    {
+      "id": "gps5",
+      "order": 5,
+      "title": "Source-Aware Weyl-Reduced Celestial Representation",
+      "href": "publication-gps5.html"
+    },
+    {
+      "id": "gps6",
+      "order": 6,
+      "title": "The Physical Celestial Clebsch–Gordan Transform of a Radiative Bose Pair",
+      "href": "publication-gps6.html"
+    },
+    {
+      "id": "gps7",
+      "order": 7,
+      "title": "Dynamical Ill-Conditioning of a Faithful Celestial Representation",
+      "href": "publication-gps7.html"
+    },
+    {
+      "id": "gps8",
+      "order": 8,
+      "title": "Interaction Topologies of Celestial Radiative States",
+      "href": "publication-gps8.html"
+    },
+    {
+      "id": "gps9",
+      "order": 9,
+      "title": "From Interaction Topology to Nonlinear Gravitational Geometry",
+      "href": "publication-gps9.html"
+    }
+  ],
+  "placements": [
+    {
+      "page": "from-gravitational-interaction-to-celestial-information.html",
+      "ids": [
+        "GSE-CH-01",
+        "GSE-CH-02",
+        "GSE-CH-03",
+        "GSE-CH-04",
+        "GSE-CH-05",
+        "GSE-CH-06"
+      ]
+    },
+    {
+      "page": "when-gravitational-interaction-becomes-scattering.html",
+      "ids": [
+        "GSE-CH-02"
+      ]
+    },
+    {
+      "page": "research-ch-scattering-observatory.html",
+      "ids": [
+        "GSE-CH-02"
+      ]
+    },
+    {
+      "page": "what-must-a-celestial-dictionary-preserve.html",
+      "ids": [
+        "GSE-CH-06"
+      ]
+    }
+  ]
+}

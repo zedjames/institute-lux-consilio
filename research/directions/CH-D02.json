@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "id": "CH-D02",
+  "title": "Scattering Equivalence and Physical Reconstruction Sufficiency",
+  "stream": "CH — Celestial Holography and Physical Reconstruction",
+  "program_ids": [
+    "celestial"
+  ],
+  "program_relation": "adjacent_research_stream",
+  "overview": "Investigate which physical distinctions of an interacting gravitational system are determined by its scattering information and which further boundary or observable relationships are needed for a faithful celestial dictionary.",
+  "question": "Under what conditions does scattering equivalence imply equivalence of gravitational constitution, nonlinear geometry and relevant physical observables?",
+  "foundation": "Paper IX's exact local reconstruction and the developing CH-D01 scattering, spectral and source-observation results make this a precise inverse problem. For a declared physical class P, scattering data S and target observable N, a set-theoretic reconstruction N = R ∘ S exists on the image of S exactly when N is constant on the fibers of S. Regularity, physical equivalence and covariance require separate theorems.",
+  "limits": "The common physical scattering/geometric carrier is under construction. Existing finite observation obstructions do not establish physically inequivalent gravitational systems with identical complete S-matrices. No impossibility result for a complete celestial holographic dictionary is claimed.",
+  "next": "Specify the physical equivalence relation and common carrier; test descent of nonlinear geometry, covariance and kinetic observables through scattering fibers. Compare extra boundary observables and the subsequent celestial transformation, and establish qualified reconstruction or explicit counterexamples.",
+  "claims": [
+    {
+      "id": "CH-D02-C01",
+      "statement": "Investigate the factorization criterion for reconstruction from scattering: on attained scattering data a target observable is reconstructible as a function of those data exactly when it is constant on scattering fibers.",
+      "evidence": "hypothesis",
+      "scope": "The elementary abstract criterion is established by defining the factor on the image. Its physical instance and any continuous, analytic or covariant inverse remain to be established; the hypothesis concerns the proposed physical descent."
+    }
+  ],
+  "obligations": [
+    {
+      "id": "CH-D02-O01",
+      "question": "Declare the physical gravitational class and its gauge/observable equivalence relation."
+    },
+    {
+      "id": "CH-D02-O02",
+      "question": "Establish a common source-owned scattering and geometric observation carrier."
+    },
+    {
+      "id": "CH-D02-O03",
+      "question": "Classify the fibers of the complete scattering-data map on that declared class."
+    },
+    {
+      "id": "CH-D02-O04",
+      "question": "Determine whether the source-required nonlinear normal geometry descends through those fibers."
+    },
+    {
+      "id": "CH-D02-O05",
+      "question": "Determine whether covariance and independent kinetic observables descend through scattering data."
+    },
+    {
+      "id": "CH-D02-O06",
+      "question": "Investigate additional physically sourced boundary observables where reconstruction requires them."
+    },
+    {
+      "id": "CH-D02-O07",
+      "question": "Establish regularity, physical covariance and reconstruction of any attained inverse."
+    },
+    {
+      "id": "CH-D02-O08",
+      "question": "Determine whether the celestial transform retains the data required for physical reconstruction."
+    }
+  ],
+  "obstructions": [],
+  "relationships": [
+    {
+      "id": "CH-D02-R0001",
+      "kind": "related_question",
+      "standing": "research_question",
+      "target": "CH-D01",
+      "summary": "The constructed interaction and scattering comparisons supply prospective forward maps for the reconstruction question.",
+      "scope": "Related source and inverse inquiries; a common action-owned physical carrier remains under construction.",
+      "basis_ids": [
+        "CH-D02-O02",
+        "CH-D02-O03"
+      ]
+    },
+    {
+      "id": "CH-D02-R0002",
+      "kind": "related_question",
+      "standing": "research_question",
+      "target": "QG-D02",
+      "summary": "Both investigations distinguish physical ownership and continuation from the information retained by a declared representation.",
+      "scope": "Shared reconstruction and identity questions; no cross-geometry theorem or common scattering carrier is established.",
+      "basis_ids": [
+        "CH-D02-O01",
+        "CH-D02-O04"
+      ]
+    },
+    {
+      "id": "CH-D02-R0003",
+      "kind": "related_question",
+      "standing": "research_question",
+      "target": "EPC-D01",
+      "summary": "Constitutive identity and reconstruction sufficiency both ask which physical distinctions persist through changed descriptions.",
+      "scope": "Qualified related question about constitution and observable equivalence, not a formal bridge.",
+      "basis_ids": [
+        "CH-D02-O01",
+        "CH-D02-O06"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "id": "CH-D02-H0001",
+      "date": "2026-12-05",
+      "event": "registered",
+      "summary": "Registered a prospective inverse scattering and physical reconstruction investigation, distinct from the forward scattering construction. No equal-complete-S physical counterexample or complete holographic reconstruction is claimed.",
+      "affects": []
+    }
+  ],
+  "publication_status": "unpublished_direction",
+  "source_access": "mixed",
+  "disclosure": "public_summary",
+  "display": {
+    "featured": true,
+    "order": 7
+  }
+}
