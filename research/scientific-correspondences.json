@@ -51,7 +51,7 @@
     },
     {
       "id": "CH-EXT-04",
-      "date": "2026-12-03",
+      "date": "2026-12-05",
       "direction_id": "CH-D01",
       "topic": "Multiparticle celestial OPE and correlation functions",
       "references": [
@@ -61,28 +61,31 @@
       ],
       "basis_ids": [
         "CH-D01-C15",
-        "CH-D01-O13"
+        "CH-D01-C18",
+        "CH-D01-O13",
+        "CH-D01-O15"
       ],
       "standing": "prospective_interface",
-      "interface": "Faithful Bose-state and covariance-observable source representation",
-      "next": "Derive both celestial transformations and test recoverability from the operator algebra or correlators."
+      "interface": "Faithful joint Bose-state and covariance representation and all-occupation wave existence for a chosen uncut interaction",
+      "next": "Test the operator spectrum, multiparticle exchange, dual covariance information and correspondence with restricted scattering; do not infer a completed celestial OPE."
     },
     {
       "id": "CH-EXT-05",
-      "date": "2026-12-03",
+      "date": "2026-12-05",
       "direction_id": "CH-D01",
       "topic": "Celestial bootstrap",
       "references": [
         "https://doi.org/10.1103/PhysRevD.111.025017"
       ],
       "basis_ids": [
-        "CH-D01-C13",
-        "CH-D01-C14",
-        "CH-D01-O12"
+        "CH-D01-C21",
+        "CH-D01-C18",
+        "CH-D01-O14",
+        "CH-D01-O16"
       ],
       "standing": "active_inquiry",
-      "interface": "Uncut generator and deficiency equations",
-      "next": "Establish physical wave operators and scattering unitarity before testing partial-wave identities."
+      "interface": "Exact energy-local optical identity on the original restricted unitary comparison; distinct full-Fock wave maps",
+      "next": "Derive full comparison unitarity and momentum-resolved celestial conformal partial-wave identities on a qualified common carrier."
     },
     {
       "id": "CH-EXT-06",
@@ -119,7 +122,7 @@
     },
     {
       "id": "CH-EXT-08",
-      "date": "2026-12-03",
+      "date": "2026-12-05",
       "direction_id": "CH-D01",
       "topic": "Celestial topology and convergence",
       "references": [
@@ -128,11 +131,32 @@
       ],
       "basis_ids": [
         "CH-D01-X04",
-        "CH-D01-O10"
+        "CH-D01-O10",
+        "CH-D01-C19",
+        "CH-D01-C24",
+        "CH-D01-O16"
       ],
       "standing": "prospective_interface",
-      "interface": "Fixed-bank obstruction and proposed compactness extension; earlier strict interaction topology",
-      "next": "Compare test spaces and regular-amplitude prescription under source-specific convergence hypotheses."
+      "interface": "Fixed-bank obstruction, strict interaction topology and original L¹ spectral boundary with continuous positive-width regularization",
+      "next": "Identify external-energy distributional test spaces and rigorous Mellin transport; distinguish total-energy packets from resolved scattering amplitudes."
+    },
+    {
+      "id": "CH-EXT-09",
+      "date": "2026-12-05",
+      "direction_id": "CH-D02",
+      "topic": "Physical reconstruction and the flat-space holographic dictionary",
+      "references": [
+        "https://doi.org/10.1016/j.physrep.2026.08.001",
+        "https://doi.org/10.1103/PhysRevLett.133.241601"
+      ],
+      "basis_ids": [
+        "CH-D02-C01",
+        "CH-D02-O03",
+        "CH-D02-O07"
+      ],
+      "standing": "research_question",
+      "interface": "Celestial representation of scattering versus determination of source-derived nonlinear geometry",
+      "next": "Compare amplitude and correlation-function dictionaries by a declared physical observable sufficiency criterion on a common carrier."
     }
   ]
 }

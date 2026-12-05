@@ -146,6 +146,24 @@
       "kind": "scoped_realization",
       "href": "physical-significance-of-a-boundary.html#paper-xi-boundary-response",
       "scope": "A regular joined history supports seam cancellation while independently free external traces obstruct stationarity of the specified unaugmented action."
+    },
+    {
+      "id": "SY-R0013",
+      "date": "2026-12-05",
+      "principle_id": "SY-P05",
+      "basis_id": "CH-D01-C22",
+      "kind": "scoped_realization",
+      "href": "from-gravitational-interaction-to-celestial-information.html#normal-response",
+      "scope": "Local source-generated quadratic normal response in the canonical metric quotient; no independent normal particle coordinate is inferred."
+    },
+    {
+      "id": "SY-R0014",
+      "date": "2026-12-05",
+      "principle_id": "SY-P09",
+      "basis_id": "CH-D02-O03",
+      "kind": "motivates",
+      "href": "from-gravitational-interaction-to-celestial-information.html#reconstruction",
+      "scope": "Prospective scattering-fiber test of physical observable sufficiency, requiring a common physical carrier."
     }
   ],
   "policy": "Public scientific context only. Principle links do not assert universal physical laws or cross-program formal bridges. Preserve stable IDs and add qualified evidence as research develops."

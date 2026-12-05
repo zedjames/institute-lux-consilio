@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "id": "CH-D02",
+  "title": "Scattering Equivalence and Physical Reconstruction Sufficiency",
+  "stream": "CH — Celestial Holography and Scattering",
+  "program_ids": [
+    "celestial"
+  ],
+  "program_relation": "adjacent_research_stream",
+  "overview": "Study what qualified scattering information determines about the physical constitution and nonlinear geometry of its originating gravitational system. A faithful celestial encoding of scattering data and a faithful inverse from scattering data to physical observables are distinct mathematical correspondences.",
+  "question": "Under what conditions do complete scattering data and their celestial representation determine specified gravitational observables or the physical constitution up to the declared equivalences?",
+  "foundation": "Paper IX establishes exact source-specific nonlinear metric reconstruction from declared observations. Paper VIII establishes strict interaction-topology refinements. CH-D01 supplies related scattering constructions, weak spectral determination and exact observation obstructions. The proposed inverse inquiry asks whether a geometric target N factors through a qualified scattering-data map S; set-theoretically this requires N to be constant on every fiber of S.",
+  "limits": "The maps must first be defined on a common physical class, with matched asymptotic carriers, gauge equivalences, source observables and boundary conditions. No physically inequivalent gravitational systems with identical complete S-matrices have been constructed here; no impossibility theorem for a complete celestial dictionary is claimed. Factorization as a set map does not establish continuity, analyticity, covariance or physical realization.",
+  "next": "Establish the common physical source class and equivalences, construct the scattering and geometric observation maps, classify their fibers, test sufficiency for normal geometry and state/covariance/kinetic observables, and investigate additional boundary information and celestial transport.",
+  "claims": [
+    {
+      "id": "CH-D02-C01",
+      "statement": "Paper IX establishes exact local nonlinear metric reconstruction from six selected traces and the declared 347-dimensional common-profile observed closure.",
+      "evidence": "published",
+      "publication_id": "gps9",
+      "scope": "The fixed finite gravitational regulator and declared observer; this published result is a foundation for the prospective scattering inverse problem, not a theorem about scattering fibers."
+    }
+  ],
+  "obligations": [
+    {
+      "id": "CH-D02-O01",
+      "question": "Define the common source-owned physical class, asymptotic carriers, admissibility and gravitational equivalence relation."
+    },
+    {
+      "id": "CH-D02-O02",
+      "question": "Construct compatible scattering, geometric, state/covariance and kinetic observations on that class."
+    },
+    {
+      "id": "CH-D02-O03",
+      "question": "Classify fibers of the scattering-data map and test whether the nonlinear geometric target is constant on each fiber."
+    },
+    {
+      "id": "CH-D02-O04",
+      "question": "Test whether covariance and kinetic observations descend through the scattering fibers, keeping observable-dependent sufficiency distinct."
+    },
+    {
+      "id": "CH-D02-O05",
+      "question": "Investigate additional boundary observables and complete constraint/gauge reduction where required."
+    },
+    {
+      "id": "CH-D02-O06",
+      "question": "If factorization holds, establish continuity, analyticity and physical covariance of the reconstruction."
+    },
+    {
+      "id": "CH-D02-O07",
+      "question": "Establish whether the celestial transform preserves the scattering distinctions needed for the specified physical targets."
+    }
+  ],
+  "obstructions": [],
+  "relationships": [
+    {
+      "id": "CH-D02-R0001",
+      "kind": "requires",
+      "target": "CH-D01",
+      "summary": "The inverse-scattering inquiry requires a common source-owned physical scattering and geometry correspondence.",
+      "standing": "research_question",
+      "scope": "Related results exist in distinct models; the physical common carrier and its inverse remain to be established.",
+      "basis_ids": [
+        "CH-D02-O01",
+        "CH-D02-O02"
+      ]
+    },
+    {
+      "id": "CH-D02-R0002",
+      "kind": "related_question",
+      "target": "QG-D02",
+      "summary": "Reconstruction of physical identity from asymptotic information and continuation across representational boundaries share a question of preserved constitutive relationships.",
+      "standing": "research_question",
+      "scope": "No identification of the QG Einstein-scalar owner with the CH regulated scattering carrier is claimed.",
+      "basis_ids": [
+        "CH-D02-O01",
+        "CH-D02-O03"
+      ]
+    },
+    {
+      "id": "CH-D02-R0003",
+      "kind": "related_question",
+      "target": "QG-D01",
+      "summary": "The inverse-scattering problem and quantum observation inquiry both examine the information accessible through specified physical readouts.",
+      "standing": "research_question",
+      "scope": "The observation maps are different. Any transfer of representation-sufficiency machinery requires an explicit correspondence.",
+      "basis_ids": [
+        "CH-D02-O04"
+      ]
+    },
+    {
+      "id": "CH-D02-R0004",
+      "kind": "related_question",
+      "target": "EPC-D01",
+      "summary": "Scattering equivalence motivates a question about preservation of physical constitution under changes in representation.",
+      "standing": "research_question",
+      "scope": "The shared inquiry concerns constitutive distinguishability; no common physical carrier or cross-program bridge is established.",
+      "basis_ids": [
+        "CH-D02-O01",
+        "CH-D02-O05"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "id": "CH-D02-H0001",
+      "date": "2026-12-05",
+      "event": "registered",
+      "summary": "Registered a prospective reconstruction-sufficiency inquiry arising from the CH source scattering and normal-response investigations. Published geometric foundation retained; scattering equivalence and physical inverse remain open.",
+      "affects": []
+    }
+  ],
+  "publication_status": "unpublished_direction",
+  "source_access": "mixed",
+  "disclosure": "public_summary",
+  "display": {
+    "featured": true,
+    "order": 7
+  }
+}
