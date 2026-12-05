@@ -1,0 +1,34 @@
+name: Audit controlled public Pages artifact
+
+on:
+  pull_request:
+    paths:
+      - scripts/stage_public_site.py
+      - tests/test_stage_public_site.py
+      - .github/workflows/audit-public-pages.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Test disclosure-boundary and reference resolution
+        run: python3 -m unittest discover -s tests -p 'test_stage_public_site.py'
+      - name: Build candidate public projection without deploying
+        run: |
+          python3 scripts/stage_public_site.py --candidate \
+            --output /tmp/ilc-public-candidate --report /tmp/ilc-public-audit/report.json
+      - name: Save reviewable public-file inventory
+        uses: actions/upload-artifact@v4
+        with:
+          name: public-pages-disclosure-audit
+          path: /tmp/ilc-public-audit/report.json
+          if-no-files-found: error
+          retention-days: 7
