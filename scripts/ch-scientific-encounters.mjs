@@ -18,7 +18,7 @@ Begin with a few sentences about the central scientific question and one open qu
 export function chPrompt(id,paper=null){
  const record=chEncounters().find(x=>x.id===id);if(!record)throw Error("Unknown CH encounter "+id);
  const initial=paper?"Begin at Paper "+paper.order+": "+paper.title+". Acquire its complete manuscript via "+BASE+"publication-"+paper.id+".html and DOI https://doi.org/"+paper.doi+". Situate it within the full series; proceed to earlier dependencies as needed.\n\n":"";
- return "Guided Scientific Encounter — "+record.title+"\nInstitute Lux Consilio | Continuing scientific education | Guidance v1\n\n"+initial+common+"\n\nScientific focus\n"+record.focus+"\n\n"+record.guidance+"\n\nOriginal public entry sources\n"+record.sources.map(absolute).join("\n")+"\n";
+ return "Guided Scientific Encounter — "+record.title+"\nInstitute Lux Consilio | Continuing scientific education | Guidance v"+(record.guidance_version??1)+"\n\n"+initial+common+"\n\nScientific focus\n"+record.focus+"\n\n"+record.guidance+"\n\nOriginal public entry sources\n"+record.sources.map(absolute).join("\n")+"\n";
 }
 export function renderCHEncounter(id,paper=null){
  const r=chEncounters().find(x=>x.id===id);if(!r)throw Error("Unknown CH encounter "+id);
